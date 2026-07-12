@@ -11,6 +11,7 @@ env/
 # 환경 변수·비밀
 .env
 .env.*
+!.env.example
 
 # IDE
 .vscode/
@@ -23,3 +24,8 @@ Thumbs.db
 # Playwright
 playwright-report/
 test-results/
+
+# Chrome / browser profiles (never commit)
+%LOCALAPPDATA%/
+chrome-cdp-profile/
+/tmp/chrome-cdp-profile/

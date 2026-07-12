@@ -1,0 +1,15 @@
+{
+  "name": "블로그2 Cloud Agent",
+  "build": {
+    "dockerfile": "Dockerfile",
+    "context": "."
+  },
+  "install": "pip3 install -r requirements.txt && python3 -m playwright install chromium",
+  "terminals": [
+    {
+      "name": "chrome-cdp",
+      "command": "bash .cursor/start-chrome-cdp.sh",
+      "description": "네이버 블로그 자동화용 Chrome CDP 리스너 (포트 9222). Playwright 스크립트 실행 전에 항상 켜져 있어야 합니다."
+    }
+  ]
+}
