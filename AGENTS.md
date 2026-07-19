@@ -14,6 +14,7 @@ A collection of Python + Playwright scripts (`tmp_probe_*.py`, `tmp_apply_basici
   Verify with `curl -s http://127.0.0.1:9222/json/version`.
 - The scripts target `blogId=hsrw1011` on `blog.naver.com` / `admin.blog.naver.com` and require an interactive **Naver login** in the connected browser. That login cannot be automated here without account credentials, so the scripts cannot be fully exercised end-to-end in the cloud VM. To validate the toolchain without Naver, connect over CDP to any public page (this is exactly the core API the scripts use).
 - Lint/build: none configured (plain scripts). Syntax-check with `python3 -m py_compile tmp_*.py`.
+- Draft save (`tmp_apply_draft.py`) also needs a logged-in Naver session in the CDP browser; without login it exits with `not_logged_in`. It only clicks **저장(임시저장)**, never **발행**.
 
 ### Gotchas
 - `pip3 install` performs a user install (`~/.local`); the `playwright` CLI lands in `~/.local/bin` (not on PATH) — invoke it as `python3 -m playwright ...`.
