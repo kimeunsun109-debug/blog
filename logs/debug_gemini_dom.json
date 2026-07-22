@@ -1,0 +1,47 @@
+{
+  "imgs": [
+    {
+      "alt": "",
+      "src": "https://www.gstatic.com/lamda/images/gemini_sparkle_aurora_33f86dc0c0257da337c63.svg",
+      "w": 150,
+      "h": 150
+    },
+    {
+      "alt": "",
+      "src": "https://www.gstatic.com/lamda/images/gemini_sparkle_aurora_33f86dc0c0257da337c63.svg",
+      "w": 150,
+      "h": 150
+    },
+    {
+      "alt": "프로필 사진",
+      "src": "https://lh3.googleusercontent.com/a/default-user=s64-c",
+      "w": 64,
+      "h": 64
+    }
+  ],
+  "edits": [
+    {
+      "tag": "RICH-TEXTAREA",
+      "id": "",
+      "role": "",
+      "aria": ""
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "role": "textbox",
+      "aria": "Gemini 프롬프트 입력"
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "role": "",
+      "aria": ""
+    }
+  ],
+  "tools": [
+    "업로드 및 도구"
+  ],
+  "title": "Google Gemini",
+  "url": "https://gemini.google.com/app"
+}

@@ -1,0 +1,74 @@
+SuN 블로그 일일 자동 업무 설정
+==========================
+
+## 유일한 작업 폴더
+`C:\Users\user\OneDrive\Desktop\blog`
+
+## 매일 오전 7:00 자동 실행
+- Windows 작업 스케줄러: `SuN_Blog_Daily_7AM`
+- 실행 파일: `scripts/run_blog_daily.bat`
+- 작업 경로: 위 Desktop blog (이미 등록됨)
+
+### 수동 실행
+```
+scripts\run_blog_daily.bat
+```
+
+### 스케줄 재등록
+```
+powershell -ExecutionPolicy Bypass -File scripts\install_blog_daily_task.ps1
+```
+
+## 일일 업무 순서 (매일 07:00 자동)
+1. **오늘 글 2편 생성** — `blog_generate_post.py --dual`
+   - (A) 네이버 데이터랩 트렌드 검색어 글 1편
+   - (B) `블로그글 아이디어.md` 원하는 글 1편
+   → `posts/`, `images/` 폴더 저장
+2. **네이버 임시저장** — `naver_blog_automation.py --mode draft` (제목·본문·이미지 6장)
+   - `.env` 의 `BLOG_POST_MODE=draft` 일 때만 실행 (발행 안 함)
+3. **답글** — 내 글 댓글 이웃에게 답글 + 이웃 최신글 방문 (`reply-commenters`)
+4. **IT 이웃** — 댓글 + 공감(하트) (`visit-it-all`)
+5. **이웃신청** — 10명 (`apply --limit 10`)
+
+## 말투·이미지 (2026-07 업데이트)
+- 친근 대화체 + ㅋㅋ/헐/대박 등 사람 말투
+- 중요문장 = 굵게+파란색 (「」 기호 안 씀)
+- 실사 가능 → 아이폰 스냅 / 개념글 → 곰돌이 캐릭터
+
+## 로그
+- `logs/daily_run_YYYY-MM-DD.txt` — 일일 보고
+- `logs/latest_post.json` — 오늘 생성 글 (dual이면 posts[] 포함)
+- `logs/datalab_trends_YYYY-MM-DD.json` — 그날 뽑은 트렌드 키워드
+- `data/used_trends.json` — 이미 쓴 트렌드 키워드
+- `logs/naver_reply_log.jsonl` — 답글 기록
+- `logs/draft_log.jsonl` — 네이버 임시저장 기록
+
+## Chrome
+- 네이버 자동화: 포트 9222, 프로필 `%LOCALAPPDATA%\naver-blog-chrome-debug`
+- AI 이미지: 포트 9223, 프로필 `%LOCALAPPDATA%\ai-image-chrome-debug`
+
+## 주의
+- 글 **발행은 하지 않음** (`BLOG_POST_MODE=draft` 유지)
+- 네이버 에디터 **임시저장 자동 실행** — `posts/` HTML + `images/` 를 에디터에 넣고 저장
+- 같은 날 `--dual` 재실행 시 트렌드+아이디어 둘 다 있으면 스킵
+
+## 주간 정리 (매주 일요일 08:00 자동)
+- Windows 작업 스케줄러: `SuN_Blog_Weekly_Cleanup`
+- 실행 파일: `scripts/run_blog_weekly_cleanup.bat`
+- **7일 지난** `posts/` HTML, 연결 `images/`, 임시 로그·캐시 삭제
+- 보관: `latest_post.json`, `draft_log.jsonl`, 이웃/답글 jsonl 등
+
+### 수동 실행
+```
+scripts\run_blog_weekly_cleanup.bat
+```
+
+### 삭제 미리보기 (실제 삭제 안 함)
+```
+python scripts\blog_weekly_cleanup.py --dry-run
+```
+
+### 스케줄 재등록
+```
+powershell -ExecutionPolicy Bypass -File scripts\install_blog_weekly_cleanup_task.ps1
+```

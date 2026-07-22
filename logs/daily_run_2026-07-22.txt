@@ -1,0 +1,14 @@
+[07:00:03] === SuN 블로그 일일 업무 시작 ===
+[07:00:03] Chrome CDP(9222) 연결 OK
+[07:00:03] 실행: C:\Users\user\AppData\Local\Python\pythoncore-3.14-64\python.exe C:\Users\user\OneDrive\Desktop\blog\scripts\blog_generate_post.py --dual
+[07:06:16] 경고: 글 생성 종료코드 1
+[07:06:16] 오늘 글: 2026-07-22_02_Z폴드8_사전예약_사이트별장단점_임시저장용.html
+[07:06:16] 네이버 임시저장 (1/1) single: 2026-07-22_02_Z폴드8_사전예약_사이트별장단점_임시저장용.html + 이미지 6장
+[07:06:16] 실행: C:\Users\user\AppData\Local\Python\pythoncore-3.14-64\python.exe C:\Users\user\OneDrive\Desktop\blog\scripts\naver_blog_automation.py --mode draft --html C:\Users\user\OneDrive\Desktop\blog\posts\2026-07-22_02_Z폴드8_사전예약_사이트별장단점_임시저장용.html --images blog_zfold8_01_hero.png,blog_zfold8_02_unpacked.png,blog_zfold8_03_preorder.png,blog_zfold8_04_sites.png,blog_zfold8_05_tradein.png,blog_zfold8_06_closing.png
+[07:06:52] 경고: 임시저장 실패 — 2026-07-22_02_Z폴드8_사전예약_사이트별장단점_임시저장용.html (종료코드 1)
+[07:06:52] 임시저장 완료 — 실패 1/1편
+[07:06:52] 실행: C:\Users\user\AppData\Local\Python\pythoncore-3.14-64\python.exe C:\Users\user\OneDrive\Desktop\blog\scripts\naver_blog_automation.py --mode reply-commenters --limit 15
+[07:07:15] 실행: C:\Users\user\AppData\Local\Python\pythoncore-3.14-64\python.exe C:\Users\user\OneDrive\Desktop\blog\scripts\naver_blog_automation.py --mode visit-it-all
+[07:12:21] 실행: C:\Users\user\AppData\Local\Python\pythoncore-3.14-64\python.exe C:\Users\user\OneDrive\Desktop\blog\scripts\naver_blog_automation.py --mode apply --limit 10
+[07:15:13] 로컬 저장: 2026-07-22_02_Z폴드8_사전예약_사이트별장단점_임시저장용.html + 이미지 6장
+[07:15:13] === 일일 업무 완료 ===

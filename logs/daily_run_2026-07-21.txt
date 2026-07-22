@@ -1,0 +1,18 @@
+[07:00:16] === SuN 블로그 일일 업무 시작 ===
+[07:00:16] Chrome CDP(9222) 연결 OK
+[07:00:16] 실행: C:\Users\user\AppData\Local\Python\pythoncore-3.14-64\python.exe C:\Users\user\OneDrive\Desktop\blog\scripts\blog_generate_post.py --dual
+[07:07:00] 경고: 글 생성 종료코드 1
+[07:07:00] 오늘 글(trend): 2026-07-19_T_트렌드_제습기_임시저장용.html
+[07:07:00] 오늘 글(idea): 2026-07-19_14_우주_데이터센터_현실_임시저장용.html
+[07:07:00] 네이버 임시저장 (1/2) trend: 2026-07-19_T_트렌드_제습기_임시저장용.html + 이미지 6장
+[07:07:00] 실행: C:\Users\user\AppData\Local\Python\pythoncore-3.14-64\python.exe C:\Users\user\OneDrive\Desktop\blog\scripts\naver_blog_automation.py --mode draft --html C:\Users\user\OneDrive\Desktop\blog\posts\2026-07-19_T_트렌드_제습기_임시저장용.html --images blog_trend_0719_제습기_01_hero.png,blog_trend_0719_제습기_02_hands.png,blog_trend_0719_제습기_03_detail.png,blog_trend_0719_제습기_04_life.png,blog_trend_0719_제습기_05_tip.png,blog_trend_0719_제습기_06_night.png
+[07:07:50] 경고: 임시저장 실패 — 2026-07-19_T_트렌드_제습기_임시저장용.html (종료코드 1)
+[07:07:50] 네이버 임시저장 (2/2) idea: 2026-07-19_14_우주_데이터센터_현실_임시저장용.html + 이미지 6장
+[07:07:50] 실행: C:\Users\user\AppData\Local\Python\pythoncore-3.14-64\python.exe C:\Users\user\OneDrive\Desktop\blog\scripts\naver_blog_automation.py --mode draft --html C:\Users\user\OneDrive\Desktop\blog\posts\2026-07-19_14_우주_데이터센터_현실_임시저장용.html --images blog_spacedc_01_orbit.png,blog_spacedc_02_dc.png,blog_spacedc_03_rocket.png,blog_spacedc_04_solar.png,blog_spacedc_05_news.png,blog_spacedc_06_night.png
+[07:08:40] 경고: 임시저장 실패 — 2026-07-19_14_우주_데이터센터_현실_임시저장용.html (종료코드 1)
+[07:08:40] 임시저장 완료 — 실패 2/2편
+[07:08:40] 실행: C:\Users\user\AppData\Local\Python\pythoncore-3.14-64\python.exe C:\Users\user\OneDrive\Desktop\blog\scripts\naver_blog_automation.py --mode reply-commenters --limit 15
+[07:09:02] 실행: C:\Users\user\AppData\Local\Python\pythoncore-3.14-64\python.exe C:\Users\user\OneDrive\Desktop\blog\scripts\naver_blog_automation.py --mode visit-it-all
+[07:14:09] 실행: C:\Users\user\AppData\Local\Python\pythoncore-3.14-64\python.exe C:\Users\user\OneDrive\Desktop\blog\scripts\naver_blog_automation.py --mode apply --limit 10
+[07:17:10] 로컬 저장: 2026-07-19_14_우주_데이터센터_현실_임시저장용.html + 이미지 6장
+[07:17:10] === 일일 업무 완료 ===

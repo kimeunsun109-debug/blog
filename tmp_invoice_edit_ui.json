@@ -1,0 +1,58 @@
+{
+  "btns": [
+    {
+      "tag": "A",
+      "text": "상품 정보가 잘못 노출되고 있습니다. “네” 선택",
+      "cls": "wing-web-component",
+      "disabled": null
+    },
+    {
+      "tag": "BUTTON",
+      "text": "선택 송장수정",
+      "cls": "wing-web-component",
+      "disabled": true
+    },
+    {
+      "tag": "BUTTON",
+      "text": "엑셀 송장수정",
+      "cls": "wing-web-component",
+      "disabled": false
+    }
+  ],
+  "before": {
+    "recipient": "박인숙",
+    "trackingText": "462872829403",
+    "trackingHtml": "<div data-v-31b17f56=\"\" deliverytrackingmodal=\"[object Object]\" additionalinvoiceviewmodal=\"[object Object]\" style=\"position: relative; padding: 16px;\"><div><div style=\"position: relative; width: 170px;\"><div><span class=\"inline-field-value\">462872829403</span>\n                        &nbsp;\n                        <!----> <i data-wuic-props=\"name:ico icon:edit size:xs\" class=\"wing-web-component\" style=\"position: absolute; right: -5px; top: 3px;\"></i></div> <div style=\"text-align: center;\"><!----></div> <div style=\"margin-top: 15px;\"><!----></div></div></div> <!----></div>",
+    "inputsBefore": [
+      {
+        "type": "checkbox",
+        "v": "on",
+        "ph": ""
+      }
+    ]
+  },
+  "after": {
+    "trackingText": "462872829403",
+    "trackingHtml": "<div data-v-31b17f56=\"\" deliverytrackingmodal=\"[object Object]\" additionalinvoiceviewmodal=\"[object Object]\" style=\"position: relative; padding: 16px;\"><div><div style=\"position: relative; width: 170px;\"><div><span class=\"inline-field-value\">462872829403</span>\n                        &nbsp;\n                        <!----> <i data-wuic-props=\"name:ico icon:edit size:xs\" class=\"wing-web-component\" style=\"position: absolute; right: -5px; top: 3px;\"></i></div> <div style=\"text-align: center;\"><!----></div> <div style=\"margin-top: 15px;\"><!----></div></div></div> <!----></div>",
+    "rowInputs": [
+      {
+        "type": "checkbox",
+        "v": "on",
+        "ph": "",
+        "cls": ""
+      }
+    ],
+    "visibleTextInputs": [
+      {
+        "v": "",
+        "ph": "",
+        "cls": ""
+      }
+    ],
+    "selectedCount": "1",
+    "actionBtns": [
+      "선택 송장수정",
+      "엑셀 송장수정"
+    ]
+  }
+}

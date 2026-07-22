@@ -46,7 +46,16 @@ python tmp_apply_basicinfo.py
 Chrome에 네이버 로그인이 된 상태에서:
 
 ```bash
-# 기본 샘플 제목/본문으로 임시저장
+# HTML 글 + 이미지 임시저장 (일일 생성물, 권장)
+set DRAFT_HTML=posts\2026-07-19_T_트렌드_제습기_임시저장용.html
+python tmp_apply_draft.py
+
+# 또는 naver_blog_automation 직접 호출
+python scripts\naver_blog_automation.py --mode draft ^
+  --html posts\2026-07-19_T_트렌드_제습기_임시저장용.html ^
+  --images blog_trend_0719_제습기_01_hero.png,blog_trend_0719_제습기_02_hands.png
+
+# 기본 샘플 제목/본문으로 임시저장 (이미지 없음)
 python tmp_apply_draft.py
 
 # 제목·본문 지정

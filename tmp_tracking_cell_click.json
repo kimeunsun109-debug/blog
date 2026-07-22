@@ -1,0 +1,50 @@
+{
+  "url": "https://wing.coupang.com/tenants/sfl-portal/delivery/management",
+  "modals": [
+    {
+      "cls": "go-to-market-modal-trigger",
+      "text": "모바일 앱 다운로드",
+      "inputs": [],
+      "buttons": []
+    },
+    {
+      "cls": "delay-sms-modal-container",
+      "text": "",
+      "inputs": [
+        {
+          "tag": "SELECT",
+          "v": "",
+          "ph": null,
+          "type": "select-one",
+          "cls": ""
+        },
+        {
+          "tag": "SELECT",
+          "v": "RECEIPT",
+          "ph": null,
+          "type": "select-one",
+          "cls": ""
+        },
+        {
+          "tag": "SELECT",
+          "v": "WAITING",
+          "ph": null,
+          "type": "select-one",
+          "cls": ""
+        },
+        {
+          "tag": "SELECT",
+          "v": "INSTALLATION",
+          "ph": null,
+          "type": "select-one",
+          "cls": ""
+        }
+      ],
+      "buttons": [
+        "닫기",
+        "문자발송"
+      ]
+    }
+  ],
+  "visInputs": []
+}

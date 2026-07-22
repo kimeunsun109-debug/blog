@@ -1,0 +1,204 @@
+{
+  "title": "한진택배 - Welcome",
+  "inputs": [
+    {
+      "tag": "INPUT",
+      "type": "text",
+      "name": "",
+      "id": "",
+      "placeholder": "검색할 운송장 번호를 입력하세요",
+      "cls": "el-input__inner"
+    },
+    {
+      "tag": "INPUT",
+      "type": "text",
+      "name": "",
+      "id": "",
+      "placeholder": "",
+      "cls": "el-input__inner"
+    },
+    {
+      "tag": "INPUT",
+      "type": "text",
+      "name": "",
+      "id": "",
+      "placeholder": "",
+      "cls": "el-input__inner"
+    },
+    {
+      "tag": "INPUT",
+      "type": "text",
+      "name": "",
+      "id": "",
+      "placeholder": "",
+      "cls": "el-input__inner"
+    },
+    {
+      "tag": "INPUT",
+      "type": "text",
+      "name": "",
+      "id": "",
+      "placeholder": "",
+      "cls": "el-input__inner"
+    },
+    {
+      "tag": "INPUT",
+      "type": "text",
+      "name": "",
+      "id": "",
+      "placeholder": "시작일",
+      "cls": "el-range-input"
+    },
+    {
+      "tag": "INPUT",
+      "type": "text",
+      "name": "",
+      "id": "",
+      "placeholder": "종료일",
+      "cls": "el-range-input"
+    },
+    {
+      "tag": "INPUT",
+      "type": "text",
+      "name": "",
+      "id": "",
+      "placeholder": "",
+      "cls": "el-input__inner"
+    },
+    {
+      "tag": "INPUT",
+      "type": "text",
+      "name": "",
+      "id": "",
+      "placeholder": "",
+      "cls": "el-input__inner"
+    },
+    {
+      "tag": "INPUT",
+      "type": "checkbox",
+      "name": "",
+      "id": "",
+      "placeholder": "",
+      "cls": "el-checkbox__original"
+    },
+    {
+      "tag": "INPUT",
+      "type": "text",
+      "name": "",
+      "id": "",
+      "placeholder": "50",
+      "cls": "el-input__inner"
+    }
+  ],
+  "btns": [
+    {
+      "tag": "A",
+      "text": "n-Focus\n한진택배"
+    },
+    {
+      "tag": "A",
+      "text": "정보관리"
+    },
+    {
+      "tag": "A",
+      "text": "출고관리"
+    },
+    {
+      "tag": "A",
+      "text": "반품관리"
+    },
+    {
+      "tag": "A",
+      "text": "화물추적관리"
+    },
+    {
+      "tag": "A",
+      "text": "실적현황"
+    },
+    {
+      "tag": "A",
+      "text": "서비스관리"
+    },
+    {
+      "tag": "A",
+      "text": "부가서비스"
+    },
+    {
+      "tag": "BUTTON",
+      "text": "+연장"
+    },
+    {
+      "tag": "BUTTON",
+      "text": "검색"
+    },
+    {
+      "tag": "BUTTON",
+      "text": "즐겨찾기"
+    },
+    {
+      "tag": "BUTTON",
+      "text": "btn.회원정보"
+    },
+    {
+      "tag": "A",
+      "text": "홈"
+    },
+    {
+      "tag": "BUTTON",
+      "text": "이전"
+    },
+    {
+      "tag": "BUTTON",
+      "text": "다음"
+    },
+    {
+      "tag": "BUTTON",
+      "text": "모두닫기"
+    },
+    {
+      "tag": "BUTTON",
+      "text": "즐겨찾기 추가"
+    },
+    {
+      "tag": "BUTTON",
+      "text": "새창"
+    },
+    {
+      "tag": "BUTTON",
+      "text": "도움말"
+    },
+    {
+      "tag": "BUTTON",
+      "text": "검색"
+    },
+    {
+      "tag": "BUTTON",
+      "text": "초기화"
+    },
+    {
+      "tag": "BUTTON",
+      "text": "리사이즈"
+    },
+    {
+      "tag": "BUTTON",
+      "text": "엑셀파일로 다운로드"
+    },
+    {
+      "tag": "BUTTON",
+      "text": "처음 페이지"
+    },
+    {
+      "tag": "BUTTON",
+      "text": "이전 페이지"
+    },
+    {
+      "tag": "BUTTON",
+      "text": "다음 페이지"
+    },
+    {
+      "tag": "BUTTON",
+      "text": "마지막 페이지"
+    }
+  ],
+  "body": "n-Focus\n한진택배\n정보관리\n출고관리\n반품관리\n화물추적관리\n실적현황\n서비스관리\n부가서비스\n7007585\n239분 57초   \n+연장\n검색\n검색\n즐겨찾기\nbtn.회원정보\n홈\n고객정보 화물추적\n이전\n다음\n모두닫기\n고객정보 화물추적\n즐겨찾기 추가\nHOME\n정보관리\n고객정보 화물추적\n새창\n도움말\n보내는 분 보내는 분 연락처 출고/반품번호 운송장 번호 기간\n~\n받는 분 받는 분 연락처 복수건 조회\n검색\n초기화\n리사이즈\nTotal\n0\n엑셀파일로 다운로드\n순번\t운송장 번호\n\t고객출고번호\n\t출고/집하\n\t완료일\n\t배송상태\t보내는 분\t보내는 분 전화\t받는 분\t받는 분 전화\t수량\t지불조건\n데이터 없음\n처음 페이지\n \n이전 페이지\n  \n다음 페이지\n \n마지막 페이지\nCOPYRIGHT 2021. HANJIN TRANSPORTATION CO., LTD. ALL RIGHTS RESERVED.\n홈데코(7007585) 계약 만료일(2027.03.20)"
+}

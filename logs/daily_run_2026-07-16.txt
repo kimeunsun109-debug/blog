@@ -1,0 +1,9 @@
+[07:00:18] === SuN 블로그 일일 업무 시작 ===
+[07:00:18] Chrome CDP(9222) 연결 OK
+[07:00:18] 실행: C:\Users\user\AppData\Local\Python\pythoncore-3.14-64\python.exe C:\Users\user\OneDrive\Desktop\blog\scripts\blog_generate_post.py
+[07:05:18] 오늘 글: 2026-07-16_11_집안일_주는로봇_시대_임시저장용.html
+[07:05:18] 실행: C:\Users\user\AppData\Local\Python\pythoncore-3.14-64\python.exe C:\Users\user\OneDrive\Desktop\blog\scripts\naver_blog_automation.py --mode reply-commenters --limit 15
+[07:05:40] 실행: C:\Users\user\AppData\Local\Python\pythoncore-3.14-64\python.exe C:\Users\user\OneDrive\Desktop\blog\scripts\naver_blog_automation.py --mode visit-it-all
+[07:11:30] 실행: C:\Users\user\AppData\Local\Python\pythoncore-3.14-64\python.exe C:\Users\user\OneDrive\Desktop\blog\scripts\naver_blog_automation.py --mode apply --limit 10
+[07:15:06] 폴더 저장 완료: 2026-07-16_11_집안일_주는로봇_시대_임시저장용.html + 이미지 6장
+[07:15:06] === 일일 업무 완료 ===

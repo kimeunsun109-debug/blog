@@ -1,0 +1,42 @@
+{
+  "url": "https://wing.coupang.com/resources/20260720150805/sfl-portal/deliveryManagement-d5f5cf5.js",
+  "extracts": {
+    "saveInvoiceNumber.{0,400}": [
+      "saveInvoiceNumber\",data:t,transformResponse:c.d}).then(function(t){t.data&&t.data.success?l()({method:\"post\",url:\"/tenants/sfl-portal/order/partner/receiptReturnByPartner\",data:[e.item].map(function(e){return e.cancelId})}).then(function(t){e.isLoading=!1,t.data&&t.data.success?(e.hasFailure=!1,e.successRegistered=!0,e.successShippedOutCountPlus()):(e.alertMessage=e.$t(\"stopshipment.shippedOutModal.failEnterInvoic"
+    ],
+    "apply/add-invoice.{0,400}": [
+      "apply/add-invoice\",method:\"POST\",responseType:\"blob\",data:e}).then(function(e){if(200===e.status){var n=new Blob([e.data],{type:\"application/pdf\"}),r=URL.createObjectURL(n),i=document.createElement(\"a\");i.href=r,i.style.display=\"none\";var o=e.headers[\"content-disposition\"],a=decodeURI(o.match(/filename[^;=\\n]*=((['\"]).*?\\2|[^;\\n]*)/)[1].replace(/['\"]/g,\"\"));i.setAttribute(\"download\",a),document.body.appendChild(i)"
+    ],
+    "applyInvoices.{0,500}": [
+      "applyInvoices\",value:function(e,t,n){var r=[];return e.filter(function(e){return!!t[e.shipmentBoxId]}).forEach(function(e){var t=[];e.splitItems&&e.splitItems.length>0&&e.splitItems.filter(function(e){return null!==e.shipmentBoxId&&\"\"!==e.shipmentBoxId}).forEach(function(e,n){return t.push({seq:n,shipmentBoxId:e.shipmentBoxId,deliverCode:e.deliverCode,deliverName:e.deliverName,invoiceNumber:e.invoiceNumber})}),r.push({orderId:e.orderId,shipmentBoxId:e.shipmentBoxId,deliverCode:e.deliverCode,deliverName:e.del",
+      "applyInvoices:function(e){var t=this;St.a.clearError(this.deliveryDataList,this.selectedItems).then(function(){return St.a.validateApplyInvoices(t.deliveryDataList,t.selectedItems)}).then(function(e){return St.a.publishApplyResult(t.deliveryDataList,t.selectedItems,e.data)}).then(function(){return St.a.breakForError(t.deliveryDataList,t.selectedItems)}).then(function(){return St.a.splitDeliveries(t.deliveryDataList,t.selectedItems)}).then(function(e){return St.a.publishApplyResult(t.deliveryDataList,t.select",
+      "applyInvoices(t.deliveryDataList,t.selectedItems,e)}).then(function(e){return St.a.publishApplyResult(t.deliveryDataList,t.selectedItems,e.data)}).then(function(e){return St.a.publishApplyInvoiceResult(t,e,t.$store.getters.searchCondition.deliveryStatus)}).then(function(){return St.a.calculateFailures(t.deliveryDataList,t.selectedItems)}).then(function(e){return t._failuresHandler(e)}).catch(this._catchHandler)},applyPCP:function(e){var t=this;St.a.clearError(this.deliveryDataList,this.selectedItems).then(fu",
+      "applyInvoices(\"INSTRUCT\"!==e._fixedDeliveryStatus())}}},[\"INSTRUCT\"===e._fixedDeliveryStatus()?n(\"LocaleText\",[e._v(\"APPLY_INVOICE_NEW\")]):n(\"LocaleText\",[e._v(\"APPLY_INVOICE_MODIFY\")])],1)],1),e._v(\" \"),e.isClsPilotSeller()&&\"DEPARTURE\"===e._fixedDeliveryStatus()?n(\"span\",[n(\"button\",{staticClass:\"wing-web-component\",attrs:{type:\"button\",\"data-wuic-props\":\"name:btn\",disabled:!e.isClsPilotSeller()||0===e.selectedItemCount||null===e.getSelectedClsDeliveries()||0===e.getSelectedClsDeliveries().length},on:{clic"
+    ],
+    "applySingleOrderNormalInvoices.{0,800}": [
+      "applySingleOrderNormalInvoices\",value:function(e,t){var n=[];return n.push({orderId:e.orderId,shipmentBoxId:e.shipmentBoxId,deliverCode:e.deliverCode,invoiceNumber:e.invoiceNumber}),l.a.post(\"\".concat(u,\"/apply/invoice?isModify=\")+t,n,c.a)}},{key:\"breakForInvoiceError\",value:function(e){var t=this;return e.filter(function(e){return!e.success||(!!t.isNotEmpty(e.errorKey)||(!!t.isNotEmpty(e.errorMessage)||null!==e.splitItems&&0!==e.splitItems.length&&e.splitItems.filter(function(e){return t.isNotEmpty(e.errorMessage)||t.isNotEmpty(e.errorKey)}).length>0))}).length>0?Promise.reject():Promise.resolve()}},{key:\"arrangeShipment\",value:function(e,t){var n=t.map(function(t){return{shipmentBoxId:t.shipmentBoxId,deliveryCompanyType:e.deliveryCompanyType,deliveryCompanyCode:t.deliveryCompanyCode,returnReceiptName:e.returnReceiptN"
+    ],
+    "validateApplyInvoices.{0,500}": [
+      "validateApplyInvoices\",value:function(e,t){var n=[];return e.filter(function(e){return!!t[e.shipmentBoxId]}).forEach(function(e){var t=[];e.splitItems&&e.splitItems.length>0&&e.splitItems.forEach(function(e,n){t.push({seq:n,deliverCode:e.deliverCode,deliverName:e.deliverName,invoiceNumber:e.invoiceNumber,plannedShippingDate:e.updatedPlannedShippingDate})}),n.push({orderId:e.orderId,shipmentBoxId:e.shipmentBoxId,deliverCode:e.deliverCode,deliverName:e.deliverName,invoiceNumber:e.invoiceNumber,plannedShippingDate:e.up",
+      "validateApplyInvoices(t.deliveryDataList,t.selectedItems)}).then(function(e){return St.a.publishApplyResult(t.deliveryDataList,t.selectedItems,e.data)}).then(function(){return St.a.breakForError(t.deliveryDataList,t.selectedItems)}).then(function(){return St.a.splitDeliveries(t.deliveryDataList,t.selectedItems)}).then(function(e){return St.a.publishApplyResult(t.deliveryDataList,t.selectedItems,e.data)}).then(function(){return St.a.applyInvoices(t.deliveryDataList,t.selectedItems,e)}).then(function(e){return St.a.pu"
+    ],
+    "/update/apply[^\\\"'`]{0,80}": [
+      "/update/apply/add-invoice",
+      "/update/apply/global"
+    ]
+  },
+  "snippets_save": [
+    "topShipmentResponseItemDtos.map(function(e){return e.paymentId}),deliveryCode:this.deliveryCode.name,invoiceNumber:this.invoiceNumber};return l()({method:\"post\",url:\"/tenants/sfl-portal/order/partner/saveInvoiceNumber\",data:t,transformResponse:c.d}).then(function(t){t.data&&t.data.success?l()({method:\"post\",url:\"/tenants/sfl-portal/order/partner/receiptReturnByPartner\",data:[e.item].map(function(e){return e.cancelId})}).then(function(t){e.isLoading=!1,t.data&&t.data.success?(e.hasFailure=!1,e.successRegistered=!0,e.successShippedOutCountPlus()):(e.alertMessage=e.$t(\"stopshipment.shippedOutModal.failEnterInvoiceMessage\"),e.hasFailure=!0)}).catch(function(t){e.isLoading=!1,e.alertMessage=e.$t("
+  ],
+  "snippets_apply": [
+    "tedClsDeliveries.map(function(e){return e.orderId}).filter(Boolean).map(String);0!==t.length&&u.a.post(\"/tenants/sfl-portal/delivery/management/download/init\",{orderIds:t,reason:e}).catch(function(){})},downloadByPortal:function(e){var t=this;u()({url:\"/tenants/sfl-portal/delivery/management/update/apply/add-invoice\",method:\"POST\",responseType:\"blob\",data:e}).then(function(e){if(200===e.status){var n=new Blob([e.data],{type:\"application/pdf\"}),r=URL.createObjectURL(n),i=document.createElement(\"a\");i.href=r,i.style.display=\"none\";var o=e.headers[\"content-disposition\"],a=decodeURI(o.match(/filename[^;=\\n]*=((['\"]).*?\\2|[^;\\n]*)/)[1].replace(/['\"]/g,\"\"));i.setAttribute(\"download\",a),document.body.appendChild(i),i.click(),i.remove(),window.URL.revokeObjectURL(r)}else Object(d.alert)({type:\"error\",title:t._localeText(\"요청을 처리할 수 없습니다\")})}).catch(function(e){Object(d.alert)({type:\"error\",title:"
+  ],
+  "postish": [
+    "applyInvoices",
+    "saveInvoiceNumber",
+    "apply/add-invoice",
+    "applyInvoices",
+    "applyInvoices",
+    "applyInvoices"
+  ]
+}

@@ -1,0 +1,272 @@
+{
+  "ok": 245,
+  "wrong": [],
+  "missing": [],
+  "no_reprint": [
+    {
+      "orderId": "27101702573857",
+      "name": "김선기",
+      "zip": "22368",
+      "tracking": "462872829462",
+      "status": "DELIVERING",
+      "box": 710759142965280,
+      "deliverCode": "HANJIN",
+      "deliverName": "한진택배",
+      "addr": "인천광역시 중구 영종대로27번길 39 312-204 ( 운서동, 창보밀레시티 창보주택 )"
+    },
+    {
+      "orderId": "11101705793287",
+      "name": "조승희",
+      "zip": "14274",
+      "tracking": "462872829646",
+      "status": "DELIVERING",
+      "box": 710813144727592,
+      "deliverCode": "HANJIN",
+      "deliverName": "한진택배",
+      "addr": "경기도 광명시 광명로848번길 42 201동 1307호 ( 광명동, 광명호반써밋그랜드에비뉴 )"
+    },
+    {
+      "orderId": "7101707793940",
+      "name": "구다연",
+      "zip": "22376",
+      "tracking": "462872829926",
+      "status": "DELIVERING",
+      "box": 710847642877966,
+      "deliverCode": "HANJIN",
+      "deliverName": "한진택배",
+      "addr": "인천광역시 중구 운서동 3092-3 더예스클라우드 A동 708호"
+    },
+    {
+      "orderId": "22101738850328",
+      "name": "채채",
+      "zip": "07248",
+      "tracking": "462874503092",
+      "status": "DELIVERING",
+      "box": 711369867165740,
+      "deliverCode": "HANJIN",
+      "deliverName": "한진택배",
+      "addr": "서울특별시 영등포구 영등포동7가 94-64 영등포 리버텔 1107호"
+    },
+    {
+      "orderId": "32101739045341",
+      "name": "이수잔",
+      "zip": "21353",
+      "tracking": "462874503103",
+      "status": "DELIVERING",
+      "box": 711371221925950,
+      "deliverCode": "HANJIN",
+      "deliverName": "한진택배",
+      "addr": "인천광역시 부평구 장제로160번길 19-17 마스터큐브 1402호 ( 부평동 )"
+    },
+    {
+      "orderId": "26101739012897",
+      "name": "YUDI",
+      "zip": "53266",
+      "tracking": "462874503114",
+      "status": "DELIVERING",
+      "box": 711371410685968,
+      "deliverCode": "HANJIN",
+      "deliverName": "한진택배",
+      "addr": "경상남도 거제시 장평로6길 23 103 동 303 호 (장평동, 대한아파트) ( 장평동, 대한아파트 )"
+    },
+    {
+      "orderId": "2101738986506",
+      "name": "김석원",
+      "zip": "12141",
+      "tracking": "462874503125",
+      "status": "DELIVERING",
+      "box": 711371658117192,
+      "deliverCode": "HANJIN",
+      "deliverName": "한진택배",
+      "addr": "경기도 남양주시 호평동 295-13 GTS MOTORS"
+    },
+    {
+      "orderId": "10101739186879",
+      "name": "Thanh Son",
+      "zip": "47008",
+      "tracking": "462874503136",
+      "status": "DELIVERING",
+      "box": 711373260439585,
+      "deliverCode": "HANJIN",
+      "deliverName": "한진택배",
+      "addr": "부산광역시 사상구 주례동 92-262 내제조표92-25호 제2층 제201호"
+    },
+    {
+      "orderId": "11101739310212",
+      "name": "이희재",
+      "zip": "08703",
+      "tracking": "462874503140",
+      "status": "DELIVERING",
+      "box": 711375336652863,
+      "deliverCode": "HANJIN",
+      "deliverName": "한진택배",
+      "addr": "서울특별시 관악구 관천로21길 10 골든리버 302호 ( 신림동 )"
+    },
+    {
+      "orderId": "17101739419379",
+      "name": "황혜경",
+      "zip": "49483",
+      "tracking": "462876128153",
+      "status": "DELIVERING",
+      "box": 711377312137282,
+      "deliverCode": "HANJIN",
+      "deliverName": "한진택배",
+      "addr": "부산광역시 사하구 장평로 87 304/1901 ( 장림동, 장림 협성르네상스 타운 )"
+    },
+    {
+      "orderId": "32101740326940",
+      "name": "현다운",
+      "zip": "11745",
+      "tracking": "462876128164",
+      "status": "DELIVERING",
+      "box": 711392914849856,
+      "deliverCode": "HANJIN",
+      "deliverName": "한진택배",
+      "addr": "경기도 의정부시 능곡로 8 409동 801호 (신곡주공푸르미아파트) ( 신곡동, 신곡주공푸르미 )"
+    },
+    {
+      "orderId": "25101740436105",
+      "name": "박하영",
+      "zip": "55018",
+      "tracking": "462876128175",
+      "status": "DELIVERING",
+      "box": 711395435659281,
+      "deliverCode": "HANJIN",
+      "deliverName": "한진택배",
+      "addr": "전라북도 전주시 덕진구 인후동1가 858-1 아중대우아파트 109동 1307호"
+    },
+    {
+      "orderId": "22101740637190",
+      "name": "강선경",
+      "zip": "43008",
+      "tracking": "462876128186",
+      "status": "DELIVERING",
+      "box": 711397625086002,
+      "deliverCode": "HANJIN",
+      "deliverName": "한진택배",
+      "addr": "대구광역시 달성군 구지면 국가산단대로64길 63 107동 1101호 ( 대구국가산단 ZOOM 파크 )"
+    },
+    {
+      "orderId": "14101740715122",
+      "name": "홍수민",
+      "zip": "10071",
+      "tracking": "462876128190",
+      "status": "DELIVERING",
+      "box": 711399382564866,
+      "deliverCode": "HANJIN",
+      "deliverName": "한진택배",
+      "addr": "경기도 김포시 구래동 6872-2 LH 한가람마을 2단지 204동 706호"
+    },
+    {
+      "orderId": "2101740774207",
+      "name": "류가영",
+      "zip": "17779",
+      "tracking": "462876128201",
+      "status": "DELIVERING",
+      "box": 711401483812900,
+      "deliverCode": "HANJIN",
+      "deliverName": "한진택배",
+      "addr": "경기도 평택시 서정동 304-1 서정트인자리애2차 1804호"
+    },
+    {
+      "orderId": "16101740958337",
+      "name": "장하연",
+      "zip": "55079",
+      "tracking": "462876128212",
+      "status": "DELIVERING",
+      "box": 711403048386577,
+      "deliverCode": "HANJIN",
+      "deliverName": "한진택배",
+      "addr": "전라북도 전주시 완산구 효자동2가 1383 전주효천 대방노블랜드 에코파크 113동 801호"
+    },
+    {
+      "orderId": "22101740939511",
+      "name": "안가희",
+      "zip": "03760",
+      "tracking": "462876188552",
+      "status": "DELIVERING",
+      "box": 711404096962586,
+      "deliverCode": "HANJIN",
+      "deliverName": "한진택배",
+      "addr": "서울특별시 서대문구 대현동 11-1 이화여자대학교 아산공학관 3층"
+    },
+    {
+      "orderId": "12101741104283",
+      "name": "전성범",
+      "zip": "02598",
+      "tracking": "462877847493",
+      "status": "DELIVERING",
+      "box": 711405606944797,
+      "deliverCode": "HANJIN",
+      "deliverName": "한진택배",
+      "addr": "서울특별시 동대문구 답십리동 1003 래미안위브 306동 604호"
+    },
+    {
+      "orderId": "27101741066720",
+      "name": "오승연",
+      "zip": "41954",
+      "tracking": "462877847504",
+      "status": "DELIVERING",
+      "box": 711405669744671,
+      "deliverCode": "HANJIN",
+      "deliverName": "한진택배",
+      "addr": "대구광역시 중구 대봉동 777 대봉서한포레스트 101동 2203호"
+    },
+    {
+      "orderId": "29101741263021",
+      "name": "이은주",
+      "zip": "28124",
+      "tracking": "462877847515",
+      "status": "DELIVERING",
+      "box": 711409033691194,
+      "deliverCode": "HANJIN",
+      "deliverName": "한진택배",
+      "addr": "충청북도 청주시 청원구 오창읍 각리 645-1 코아루아파트 306-1706"
+    },
+    {
+      "orderId": "17101741318659",
+      "name": "권도영",
+      "zip": "34181",
+      "tracking": "462877847526",
+      "status": "DELIVERING",
+      "box": 711411051053072,
+      "deliverCode": "HANJIN",
+      "deliverName": "한진택배",
+      "addr": "대전광역시 유성구 유성대로646번길 81 은하빌 206호 ( 구암동 )"
+    },
+    {
+      "orderId": "26101742277061",
+      "name": "황인건",
+      "zip": "07587",
+      "tracking": "462878163296",
+      "status": "DELIVERING",
+      "box": 711425991229503,
+      "deliverCode": "HANJIN",
+      "deliverName": "한진택배",
+      "addr": "서울특별시 강서구 등촌동 701 미주진로아파트 102동 1105호"
+    },
+    {
+      "orderId": "12101742411052",
+      "name": "이지원",
+      "zip": "02453",
+      "tracking": "462878163300",
+      "status": "DELIVERING",
+      "box": 711428621090863,
+      "deliverCode": "HANJIN",
+      "deliverName": "한진택배",
+      "addr": "서울특별시 동대문구 회기로21가길 21 4층 ( 회기동 )"
+    },
+    {
+      "orderId": "25101742510136",
+      "name": "조가영",
+      "zip": "12748",
+      "tracking": "462878163311",
+      "status": "DELIVERING",
+      "box": 711429568872469,
+      "deliverCode": "HANJIN",
+      "deliverName": "한진택배",
+      "addr": "경기도 광주시 사기막길95번길 59 인덕학교 ( 탄벌동 )"
+    }
+  ],
+  "conflicts": []
+}

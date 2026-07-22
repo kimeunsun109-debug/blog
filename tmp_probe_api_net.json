@@ -1,0 +1,262 @@
+{
+  "order": {
+    "orderId": 10101720039820,
+    "shipmentBoxId": 711052543000613,
+    "invoiceNumber": "462872830630",
+    "deliveryStatusCode": "DELIVERING",
+    "receiverName": "이도현"
+  },
+  "options": [
+    {
+      "u": "/tenants/sfl-portal/delivery/management/dashboard/updateInvoice",
+      "status": 200,
+      "allow": null
+    },
+    {
+      "u": "/tenants/sfl-portal/delivery/management/dashboard/invoice",
+      "status": 200,
+      "allow": null
+    },
+    {
+      "u": "/tenants/sfl-portal/delivery/management/invoice/update",
+      "status": 200,
+      "allow": null
+    },
+    {
+      "u": "/tenants/sfl-portal/delivery/management/dashboard/modifyInvoice",
+      "status": 200,
+      "allow": null
+    },
+    {
+      "u": "/tenants/sfl-portal/delivery/management/dashboard/saveInvoice",
+      "status": 200,
+      "allow": null
+    },
+    {
+      "u": "/tenants/sfl-portal/delivery/management/dashboard/invoices",
+      "status": 200,
+      "allow": null
+    },
+    {
+      "u": "/tenants/sfl-portal/vendor-inventory/delivery/invoices",
+      "status": 200,
+      "allow": null
+    }
+  ],
+  "js": {
+    "scriptCount": 8,
+    "hits": [
+      {
+        "src": "ng.coupang.com/resources/20260720150805/sfl-portal/deliveryManagement-d5f5cf5.js",
+        "sample": [
+          "invoiceNumber",
+          "e.invoiceNumber",
+          "validateApplyInvoices",
+          "validateApplyGlobalInvoices",
+          "invoices",
+          "applyGlobalInvoices",
+          "applyInvoices",
+          "/apply/invoice",
+          "publishApplyInvoiceResult",
+          "validateSingleOrderApplyPcpInvoices",
+          "validateSingleOrderApplyNormalInvoices",
+          "validateSingleOrderApplyGlobalInvoices",
+          "applySingleOrderGlobalInvoices",
+          "applySingleOrderPcpInvoices",
+          "applySingleOrderNormalInvoices",
+          "breakForInvoiceError",
+          "/tenants/sfl-portal/delivery/management/invoice_print_key",
+          "printInvoice",
+          "/invoice/print",
+          "getInvoiceTrackingUrl",
+          "e.mostProgressedInvoice",
+          "e.mostProgressedInvoice.trackingUrl",
+          "e.mostProgressedInvoice.returnStatusCode",
+          "/tenants/sfl-portal/order/partner/haveInvoiceNumber",
+          "_clearInvoiceNumberFormat",
+          "invoiceNumberTitle",
+          "송장",
+          "countryAndCourierAndInvoiceTitle",
+          "this.liteData.invoiceNumber",
+          "_openInvoiceTrackingPopup"
+        ]
+      },
+      {
+        "src": "ng.coupang.com/resources/20260720150805/sfl-portal/deliveryManagement-d5f5cf5.js",
+        "paths": [
+          "tenants/sfl-portal/delivery/management/invoice_print_key",
+          "tenants/sfl-portal/order/partner/haveInvoiceNumber",
+          "tenants/sfl-portal/order/partner/saveInvoiceNumber",
+          "tenants/sfl-portal/collection/invoice/add",
+          "tenants/sfl-portal/exchange/saveReturnInvoice",
+          "tenants/sfl-portal/delivery/management/update/apply/add-invoice"
+        ]
+      }
+    ]
+  },
+  "captured": [
+    {
+      "method": "GET",
+      "url": "https://wing.coupang.com/tenants/sfl-portal/delivery/management",
+      "post": ""
+    },
+    {
+      "method": "GET",
+      "url": "https://wing.coupang.com/resources/20260720150805/sfl-portal/deliveryManagement-d5f5cf5.css",
+      "post": ""
+    },
+    {
+      "method": "GET",
+      "url": "https://wing.coupang.com/resources/20260720150805/sfl-portal/deliveryManagement-d5f5cf5.js",
+      "post": ""
+    },
+    {
+      "method": "GET",
+      "url": "https://wing.coupang.com/tenants/sfl-portal/delivery/management/dashboard/delay/count?refreshCache=true",
+      "post": ""
+    },
+    {
+      "method": "GET",
+      "url": "https://wing.coupang.com/tenants/sfl-portal/delivery/management/dashboard/count-by-status?deliveryStatusCode=ACCEPT%2CINSTRUCT%2CDEPARTURE%2CDELIVERING%2CFINAL_DELIVERY&from=20260621&to=20260721",
+      "post": ""
+    },
+    {
+      "method": "GET",
+      "url": "https://wing.coupang.com/tenants/sfl-portal/delivery/management/countryList",
+      "post": ""
+    },
+    {
+      "method": "GET",
+      "url": "https://wing.coupang.com/tenants/sfl-portal/delivery/management/countryDeliveryMap",
+      "post": ""
+    },
+    {
+      "method": "GET",
+      "url": "https://wing.coupang.com/tenants/sfl-portal/delivery/management/isFujiMvpVendor",
+      "post": ""
+    },
+    {
+      "method": "GET",
+      "url": "https://wing.coupang.com/tenants/sfl-portal/delivery/management/long-term-undelivered/list?paidFrom=20260421&paidTo=20260621&statusCodes=C%2CD&vendorItemId=&orderId=&customerName=&goodsflowStatusCodes=D%2CE&page=1&countPerPage=100&usePaging=true&lastIncompleteDeliverySrl=&limit=100&mockingTestMode=false",
+      "post": ""
+    },
+    {
+      "method": "GET",
+      "url": "https://wing.coupang.com/tenants/sfl-portal/delivery/management/dashboard/search?condition=%7B%22nextShipmentBoxId%22%3Anull%2C%22startDate%22%3A%222026-06-21%22%2C%22endDate%22%3A%222026-07-21%22%2C%22deliveryStatus%22%3A%22ACCEPT%22%2C%22deliveryMethod%22%3Anull%2C%22detailConditionKey%22%3A%22NAME%22%2C%22detailConditionValue%22%3Anull%2C%22selectedComplexConditionKey%22%3Anull%2C%22deliverCode%22%3Anull%2C%22storePickupStatus%22%3Anull%2C%22isEsdToday%22%3Anull%2C%22isEsdIn5d%22%3Anull%2C%22",
+      "post": ""
+    },
+    {
+      "method": "GET",
+      "url": "https://wing.coupang.com/tenants/sfl-portal/delivery/management/dashboard/search?condition=%7B%22nextShipmentBoxId%22%3A711462024429648%2C%22startDate%22%3A%222026-06-21%22%2C%22endDate%22%3A%222026-07-21%22%2C%22deliveryStatus%22%3A%22ACCEPT%22%2C%22deliveryMethod%22%3Anull%2C%22detailConditionKey%22%3A%22NAME%22%2C%22detailConditionValue%22%3Anull%2C%22selectedComplexConditionKey%22%3Anull%2C%22deliverCode%22%3Anull%2C%22storePickupStatus%22%3Anull%2C%22isEsdToday%22%3Anull%2C%22isEsdIn5d%22%3",
+      "post": ""
+    },
+    {
+      "method": "POST",
+      "url": "https://wing.coupang.com/tenants/sfl-portal/delivery/management/dashboard/find-raw-piv-and-inventory-name",
+      "post": "[90124627772,94214344499,5241710268]"
+    },
+    {
+      "method": "POST",
+      "url": "https://wing.coupang.com/tenants/sfl-portal/delivery/management/download/init",
+      "post": "{\"orderIds\":[\"15101743082898\",\"22101743471955\",\"28101743536442\",\"24101743633171\",\"6101743995822\",\"26101744035887\",\"21101743990757\",\"23101744218603\",\"27101744212361\",\"22101744415906\"],\"reason\":\"ClsDeliveryList\"}"
+    },
+    {
+      "method": "GET",
+      "url": "https://wing.coupang.com/tenants/sfl-portal/delivery/management/dashboard/search?condition=%7B%22nextShipmentBoxId%22%3Anull%2C%22startDate%22%3A%222026-06-21%22%2C%22endDate%22%3A%222026-07-21%22%2C%22deliveryStatus%22%3A%22DELIVERING%22%2C%22deliveryMethod%22%3Anull%2C%22detailConditionKey%22%3A%22ORDER_ID%22%2C%22detailConditionValue%22%3A%2210101720039820%22%2C%22selectedComplexConditionKey%22%3Anull%2C%22deliverCode%22%3Anull%2C%22storePickupStatus%22%3Anull%2C%22isEsdToday%22%3Afalse%2C%22",
+      "post": ""
+    },
+    {
+      "method": "OPTIONS",
+      "url": "https://wing.coupang.com/tenants/sfl-portal/delivery/management/dashboard/updateInvoice",
+      "post": ""
+    },
+    {
+      "method": "OPTIONS",
+      "url": "https://wing.coupang.com/tenants/sfl-portal/delivery/management/dashboard/invoice",
+      "post": ""
+    },
+    {
+      "method": "OPTIONS",
+      "url": "https://wing.coupang.com/tenants/sfl-portal/delivery/management/invoice/update",
+      "post": ""
+    },
+    {
+      "method": "OPTIONS",
+      "url": "https://wing.coupang.com/tenants/sfl-portal/delivery/management/dashboard/modifyInvoice",
+      "post": ""
+    },
+    {
+      "method": "OPTIONS",
+      "url": "https://wing.coupang.com/tenants/sfl-portal/delivery/management/dashboard/saveInvoice",
+      "post": ""
+    },
+    {
+      "method": "OPTIONS",
+      "url": "https://wing.coupang.com/tenants/sfl-portal/delivery/management/dashboard/invoices",
+      "post": ""
+    },
+    {
+      "method": "OPTIONS",
+      "url": "https://wing.coupang.com/tenants/sfl-portal/vendor-inventory/delivery/invoices",
+      "post": ""
+    },
+    {
+      "method": "GET",
+      "url": "https://wing.coupang.com/resources/20260720150805/sfl-portal/deliveryManagement-d5f5cf5.js",
+      "post": ""
+    },
+    {
+      "method": "GET",
+      "url": "https://wing.coupang.com/tenants/sfl-portal/delivery/management/dashboard/search?condition=%7B%22nextShipmentBoxId%22%3Anull%2C%22startDate%22%3A%222026-06-21%22%2C%22endDate%22%3A%222026-07-21%22%2C%22deliveryStatus%22%3A%22DELIVERING%22%2C%22deliveryMethod%22%3Anull%2C%22detailConditionKey%22%3A%22NAME%22%2C%22detailConditionValue%22%3Anull%2C%22selectedComplexConditionKey%22%3Anull%2C%22deliverCode%22%3Anull%2C%22storePickupStatus%22%3Anull%2C%22isEsdToday%22%3Afalse%2C%22isEsdIn5d%22%3Afalse",
+      "post": ""
+    },
+    {
+      "method": "GET",
+      "url": "https://wing.coupang.com/tenants/sfl-portal/delivery/management/dashboard/search?condition=%7B%22nextShipmentBoxId%22%3Anull%2C%22startDate%22%3A%222026-06-21%22%2C%22endDate%22%3A%222026-07-21%22%2C%22deliveryStatus%22%3A%22DELIVERING%22%2C%22deliveryMethod%22%3Anull%2C%22detailConditionKey%22%3A%22NAME%22%2C%22detailConditionValue%22%3Anull%2C%22selectedComplexConditionKey%22%3Anull%2C%22deliverCode%22%3Anull%2C%22storePickupStatus%22%3Anull%2C%22isEsdToday%22%3Afalse%2C%22isEsdIn5d%22%3Afalse",
+      "post": ""
+    },
+    {
+      "method": "GET",
+      "url": "https://wing.coupang.com/tenants/sfl-portal/delivery/management/dashboard/search?condition=%7B%22nextShipmentBoxId%22%3A710806094004235%2C%22startDate%22%3A%222026-06-21%22%2C%22endDate%22%3A%222026-07-21%22%2C%22deliveryStatus%22%3A%22DELIVERING%22%2C%22deliveryMethod%22%3Anull%2C%22detailConditionKey%22%3A%22NAME%22%2C%22detailConditionValue%22%3Anull%2C%22selectedComplexConditionKey%22%3Anull%2C%22deliverCode%22%3Anull%2C%22storePickupStatus%22%3Anull%2C%22isEsdToday%22%3Afalse%2C%22isEsdIn5d",
+      "post": ""
+    },
+    {
+      "method": "POST",
+      "url": "https://wing.coupang.com/tenants/sfl-portal/delivery/management/dashboard/find-raw-piv-and-inventory-name",
+      "post": "[3050674457,3054198844,3062442984,3113758823,3420233888,3466785422,3544633545,74719344456,92077019856,91533377770,79014428664,79014428718,93782547518,89659578707,4976220373,80187680120,70077246998,71366486511,93924054545]"
+    },
+    {
+      "method": "GET",
+      "url": "https://wing.coupang.com/tenants/sfl-portal/delivery/management/dashboard/search?condition=%7B%22nextShipmentBoxId%22%3A710942597611546%2C%22startDate%22%3A%222026-06-21%22%2C%22endDate%22%3A%222026-07-21%22%2C%22deliveryStatus%22%3A%22DELIVERING%22%2C%22deliveryMethod%22%3Anull%2C%22detailConditionKey%22%3A%22NAME%22%2C%22detailConditionValue%22%3Anull%2C%22selectedComplexConditionKey%22%3Anull%2C%22deliverCode%22%3Anull%2C%22storePickupStatus%22%3Anull%2C%22isEsdToday%22%3Afalse%2C%22isEsdIn5d",
+      "post": ""
+    },
+    {
+      "method": "POST",
+      "url": "https://wing.coupang.com/tenants/sfl-portal/delivery/management/dashboard/find-raw-piv-and-inventory-name",
+      "post": "[3133761041,93361778664,94268375222,89949965495]"
+    },
+    {
+      "method": "GET",
+      "url": "https://wing.coupang.com/tenants/sfl-portal/delivery/management/dashboard/search?condition=%7B%22nextShipmentBoxId%22%3A711046020841504%2C%22startDate%22%3A%222026-06-21%22%2C%22endDate%22%3A%222026-07-21%22%2C%22deliveryStatus%22%3A%22DELIVERING%22%2C%22deliveryMethod%22%3Anull%2C%22detailConditionKey%22%3A%22NAME%22%2C%22detailConditionValue%22%3Anull%2C%22selectedComplexConditionKey%22%3Anull%2C%22deliverCode%22%3Anull%2C%22storePickupStatus%22%3Anull%2C%22isEsdToday%22%3Afalse%2C%22isEsdIn5d",
+      "post": ""
+    },
+    {
+      "method": "POST",
+      "url": "https://wing.coupang.com/tenants/sfl-portal/delivery/management/dashboard/find-raw-piv-and-inventory-name",
+      "post": "[3085898489,94200550125]"
+    },
+    {
+      "method": "GET",
+      "url": "https://wing.coupang.com/tenants/sfl-portal/delivery/management/dashboard/search?condition=%7B%22nextShipmentBoxId%22%3A711148168953910%2C%22startDate%22%3A%222026-06-21%22%2C%22endDate%22%3A%222026-07-21%22%2C%22deliveryStatus%22%3A%22DELIVERING%22%2C%22deliveryMethod%22%3Anull%2C%22detailConditionKey%22%3A%22NAME%22%2C%22detailConditionValue%22%3Anull%2C%22selectedComplexConditionKey%22%3Anull%2C%22deliverCode%22%3Anull%2C%22storePickupStatus%22%3Anull%2C%22isEsdToday%22%3Afalse%2C%22isEsdIn5d",
+      "post": ""
+    },
+    {
+      "method": "POST",
+      "url": "https://wing.coupang.com/tenants/sfl-portal/delivery/management/dashboard/find-raw-piv-and-inventory-name",
+      "post": "[4055853140,88539251406]"
+    }
+  ],
+  "found_at": 3,
+  "unique_oids": 151,
+  "target_in_seen": true
+}

@@ -1,0 +1,1810 @@
+{
+  "ok": 155,
+  "by_issue": {
+    "missing_but_best_taken": 2,
+    "wrong_but_best_taken": 76,
+    "wrong": 1
+  },
+  "problems": [
+    {
+      "orderId": "26101738047627",
+      "name": "강효주",
+      "addr": "전라남도 목포시 영산로609번길 5 107동903호 ( 석현동, 우진아트빌 )",
+      "tracking": "",
+      "status": "INSTRUCT",
+      "box": 711355539537929,
+      "issue": "missing_but_best_taken",
+      "best": "462872831536",
+      "owners": [
+        {
+          "orderId": "26101737109146",
+          "name": "곽은서",
+          "addr": "경기도 의정부시 가금로34번길 23 가능 현대힐스테이트 101동303호 ( 가능동, 힐스테이트 녹양역 )",
+          "tracking": "462872831536",
+          "status": "DELIVERING",
+          "box": 711339131387935
+        }
+      ]
+    },
+    {
+      "orderId": "22101738347320",
+      "name": "정한별",
+      "addr": "경기도 광주시 초월읍 도평리 259 대주 피오레 101동 103호",
+      "tracking": "",
+      "status": "INSTRUCT",
+      "box": 711360253902875,
+      "issue": "missing_but_best_taken",
+      "best": "462872831540",
+      "owners": [
+        {
+          "orderId": "10101737472317",
+          "name": "김지연",
+          "addr": "경상남도 진주시 진주대로856번길 7-2 1층 ( 주약동 )",
+          "tracking": "462872831540",
+          "status": "DELIVERING",
+          "box": 711345242488877
+        }
+      ]
+    },
+    {
+      "orderId": "22101721981518",
+      "name": "김현아",
+      "addr": "대구광역시 달서구 성서서로 330 102동 1401호 ( 이곡동, 성서청남타운 )",
+      "tracking": "462872830781",
+      "status": "DEPARTURE",
+      "box": 711085149536282,
+      "issue": "wrong_but_best_taken",
+      "best": "462872830766",
+      "score": 0.9,
+      "owners": [
+        {
+          "orderId": "6101721777304",
+          "name": "박현영"
+        }
+      ],
+      "cur_reprint": [
+        {
+          "name": "이정미",
+          "addr": "경기도 성남시 분당구 이매동"
+        }
+      ]
+    },
+    {
+      "orderId": "28101716417394",
+      "name": "김규연",
+      "addr": "대구광역시 수성구 만촌동 1039-4 수성 아크로타워 A동 2108호",
+      "tracking": "462872830361",
+      "status": "DELIVERING",
+      "box": 711377249222720,
+      "issue": "wrong",
+      "best": "462872830346",
+      "score": 0.9,
+      "cands": [
+        [
+          "462872830346",
+          0.9
+        ]
+      ]
+    },
+    {
+      "orderId": "8101716440190",
+      "name": "박지현",
+      "addr": "경기도 안양시 동안구 매곡로 23 104동 2901호 ( 비산동, 평촌엘프라우드 )",
+      "tracking": "462872830383",
+      "status": "DELIVERING",
+      "box": 710992253976595,
+      "issue": "wrong_but_best_taken",
+      "best": "462872830372",
+      "score": 0.9,
+      "owners": [
+        {
+          "orderId": "14101716429597",
+          "name": "곽경아"
+        }
+      ],
+      "cur_reprint": [
+        {
+          "name": "김홍원",
+          "addr": "경기도 화성시 동탄구 목동"
+        }
+      ]
+    },
+    {
+      "orderId": "25101716594117",
+      "name": "지유나",
+      "addr": "서울특별시 은평구 응암로21가길 22 703호 ( 응암동, 자선메르시안아파트 )",
+      "tracking": "462872830416",
+      "status": "DELIVERING",
+      "box": 710994086969392,
+      "issue": "wrong_but_best_taken",
+      "best": "462872830394",
+      "score": 0.9,
+      "owners": [
+        {
+          "orderId": "16101716377303",
+          "name": "김홍원"
+        }
+      ],
+      "cur_reprint": [
+        {
+          "name": "한인경",
+          "addr": "전남광주통합특별시 광산구 첨단중앙로152번길 17 6"
+        }
+      ]
+    },
+    {
+      "orderId": "24101716738227",
+      "name": "한인경",
+      "addr": "광주광역시 광산구 첨단중앙로152번길 17-6 1동 913호 ( 쌍암동 )",
+      "tracking": "462872830431",
+      "status": "DELIVERING",
+      "box": 710997555675148,
+      "issue": "wrong_but_best_taken",
+      "best": "462872830416",
+      "score": 0.5714285714285714,
+      "owners": [
+        {
+          "orderId": "25101716594117",
+          "name": "지유나"
+        }
+      ],
+      "cur_reprint": [
+        {
+          "name": "나예린",
+          "addr": "서울특별시 송파구 백제고분로39길 9 14"
+        }
+      ]
+    },
+    {
+      "orderId": "31101717123078",
+      "name": "나예린",
+      "addr": "서울특별시 송파구 백제고분로39길 9-14 202호 ( 석촌동 )",
+      "tracking": "462872830453",
+      "status": "DELIVERING",
+      "box": 711002618118196,
+      "issue": "wrong_but_best_taken",
+      "best": "462872830431",
+      "score": 0.9,
+      "owners": [
+        {
+          "orderId": "24101716738227",
+          "name": "한인경"
+        }
+      ],
+      "cur_reprint": [
+        {
+          "name": "이혜인",
+          "addr": "서울특별시 관악구 봉천로23가길 15 2"
+        }
+      ]
+    },
+    {
+      "orderId": "25101717341915",
+      "name": "이혜인",
+      "addr": "서울특별시 관악구 봉천로23가길 15-2 헤렌하우스 304호 ( 봉천동 )",
+      "tracking": "462872830475",
+      "status": "DELIVERING",
+      "box": 711006946607175,
+      "issue": "wrong_but_best_taken",
+      "best": "462872830453",
+      "score": 0.9,
+      "owners": [
+        {
+          "orderId": "31101717123078",
+          "name": "나예린"
+        }
+      ],
+      "cur_reprint": [
+        {
+          "name": "조민",
+          "addr": "경상남도 창원시 의창구 천주로 6 6"
+        }
+      ]
+    },
+    {
+      "orderId": "7101717784433",
+      "name": "조민",
+      "addr": "경상남도 창원시 의창구 천주로 6-6 2층 ( 서상동 )",
+      "tracking": "462872830490",
+      "status": "DELIVERING",
+      "box": 711015092043785,
+      "issue": "wrong_but_best_taken",
+      "best": "462872830475",
+      "score": 0.9,
+      "owners": [
+        {
+          "orderId": "25101717341915",
+          "name": "이혜인"
+        }
+      ],
+      "cur_reprint": [
+        {
+          "name": "김지연",
+          "addr": "서울특별시 송파구 올림픽로 435"
+        }
+      ]
+    },
+    {
+      "orderId": "13101718227924",
+      "name": "김지연",
+      "addr": "서울특별시 송파구 올림픽로 435 206동 1601호 ( 신천동, 파크리오 )",
+      "tracking": "462872830512",
+      "status": "DELIVERING",
+      "box": 711021924466702,
+      "issue": "wrong_but_best_taken",
+      "best": "462872830490",
+      "score": 0.9,
+      "owners": [
+        {
+          "orderId": "7101717784433",
+          "name": "조민"
+        }
+      ],
+      "cur_reprint": [
+        {
+          "name": "김효영",
+          "addr": "서울특별시 구로구 고척로1길 56"
+        }
+      ]
+    },
+    {
+      "orderId": "31101718906532",
+      "name": "김효영",
+      "addr": "서울특별시 구로구 고척로1길 56 2층 ( 오류동 )",
+      "tracking": "462872830534",
+      "status": "DELIVERING",
+      "box": 711033475579944,
+      "issue": "wrong_but_best_taken",
+      "best": "462872830512",
+      "score": 0.9,
+      "owners": [
+        {
+          "orderId": "13101718227924",
+          "name": "김지연"
+        }
+      ],
+      "cur_reprint": [
+        {
+          "name": "박소윤",
+          "addr": "대구광역시 달서구 송현로2길 109"
+        }
+      ]
+    },
+    {
+      "orderId": "14101719296094",
+      "name": "박소윤",
+      "addr": "대구광역시 달서구 송현로2길 109 2층 ( 송현동 )",
+      "tracking": "462872830556",
+      "status": "DELIVERING",
+      "box": 711039532253187,
+      "issue": "wrong_but_best_taken",
+      "best": "462872830534",
+      "score": 0.9,
+      "owners": [
+        {
+          "orderId": "31101718906532",
+          "name": "김효영"
+        }
+      ],
+      "cur_reprint": [
+        {
+          "name": "정철희",
+          "addr": "충청남도 예산군 삽교읍 목리"
+        }
+      ]
+    },
+    {
+      "orderId": "26101719564770",
+      "name": "정철희",
+      "addr": "충청남도 예산군 삽교읍 목리 894 원목마을 이지더원 2차 아파트 203동 1302호",
+      "tracking": "462872830571",
+      "status": "DELIVERING",
+      "box": 711043772727333,
+      "issue": "wrong_but_best_taken",
+      "best": "462872830556",
+      "score": 0.9,
+      "owners": [
+        {
+          "orderId": "14101719296094",
+          "name": "박소윤"
+        }
+      ],
+      "cur_reprint": [
+        {
+          "name": "김채은",
+          "addr": "대구광역시 달서구 와룡로 70"
+        }
+      ]
+    },
+    {
+      "orderId": "24101719572110",
+      "name": "박서연",
+      "addr": "서울특별시 중구 다산로 258 b동 1211호 ( 흥인동 )",
+      "tracking": "462872830582",
+      "status": "DELIVERING",
+      "box": 711044489822215,
+      "issue": "wrong_but_best_taken",
+      "best": "462872830560",
+      "score": 0.9,
+      "owners": [
+        {
+          "orderId": "19101719307625",
+          "name": "아트웨이"
+        }
+      ],
+      "cur_reprint": [
+        {
+          "name": "강한솔",
+          "addr": "경기도 남양주시 다산중앙로123번길 29"
+        }
+      ]
+    },
+    {
+      "orderId": "29101719609071",
+      "name": "김채은",
+      "addr": "대구광역시 달서구 와룡로 70 101동2602호 ( 본리동, 달서푸르지오시그니처 )",
+      "tracking": "462872830593",
+      "status": "DELIVERING",
+      "box": 711044976394269,
+      "issue": "wrong_but_best_taken",
+      "best": "462872830571",
+      "score": 0.9,
+      "owners": [
+        {
+          "orderId": "26101719564770",
+          "name": "정철희"
+        }
+      ],
+      "cur_reprint": [
+        {
+          "name": "우현일",
+          "addr": "경기도 화성시 병점구 반월동"
+        }
+      ]
+    },
+    {
+      "orderId": "1101719582127",
+      "name": "강한솔",
+      "addr": "경기도 남양주시 다산중앙로123번길 29 3401동 1301호 ( 다산동, 다산역자연앤푸르지오 )",
+      "tracking": "462872830604",
+      "status": "DELIVERING",
+      "box": 711045140037679,
+      "issue": "wrong_but_best_taken",
+      "best": "462872830582",
+      "score": 0.9,
+      "owners": [
+        {
+          "orderId": "24101719572110",
+          "name": "박서연"
+        }
+      ],
+      "cur_reprint": [
+        {
+          "name": "이성재",
+          "addr": "경기도 파주시 금촌동"
+        }
+      ]
+    },
+    {
+      "orderId": "27101719858805",
+      "name": "이성재",
+      "addr": "경기도 파주시 금촌동 1003 쇠재마을뜨란채 509동 1602호",
+      "tracking": "462872830626",
+      "status": "DELIVERING",
+      "box": 711049346924575,
+      "issue": "wrong_but_best_taken",
+      "best": "462872830604",
+      "score": 0.9,
+      "owners": [
+        {
+          "orderId": "1101719582127",
+          "name": "강한솔"
+        }
+      ],
+      "cur_reprint": [
+        {
+          "name": "고유라",
+          "addr": "경기도 평택시 팽성읍 안정순환로104번길 46"
+        }
+      ]
+    },
+    {
+      "orderId": "10101720039820",
+      "name": "이도현",
+      "addr": "경기도 용인시 기흥구 기흥역로58번길 78 기흥역더샵오피스텔 201동 2204호 ( 구갈동, 기흥역 더샵 )",
+      "tracking": "462872830630",
+      "status": "DELIVERING",
+      "box": 711052543000613,
+      "issue": "wrong_but_best_taken",
+      "best": "462872830615",
+      "score": 0.9,
+      "owners": [
+        {
+          "orderId": "11101719644241",
+          "name": "우현일"
+        }
+      ],
+      "cur_reprint": [
+        {
+          "name": "김지현",
+          "addr": "서울특별시 용산구 원효로 231 3"
+        }
+      ]
+    },
+    {
+      "orderId": "20101720139395",
+      "name": "고유라",
+      "addr": "경기도 평택시 팽성읍 안정순환로104번길 46 오딧세이이글오피스텔 1101호",
+      "tracking": "462872830641",
+      "status": "DELIVERING",
+      "box": 711053855735853,
+      "issue": "wrong_but_best_taken",
+      "best": "462872830626",
+      "score": 0.9,
+      "owners": [
+        {
+          "orderId": "27101719858805",
+          "name": "이성재"
+        }
+      ],
+      "cur_reprint": [
+        {
+          "name": "김가은",
+          "addr": "인천광역시 연수구 송도국제대로 261"
+        }
+      ]
+    },
+    {
+      "orderId": "6101720276402",
+      "name": "김지현",
+      "addr": "서울특별시 용산구 원효로 231-3 1404호 ( 원효로1가 )",
+      "tracking": "462872830652",
+      "status": "DELIVERING",
+      "box": 711056573628463,
+      "issue": "wrong_but_best_taken",
+      "best": "462872830630",
+      "score": 0.9,
+      "owners": [
+        {
+          "orderId": "10101720039820",
+          "name": "이도현"
+        }
+      ],
+      "cur_reprint": [
+        {
+          "name": "김민서",
+          "addr": "경상남도 통영시 미수동"
+        }
+      ]
+    },
+    {
+      "orderId": "21101720188950",
+      "name": "김가은",
+      "addr": "인천광역시 연수구 송도국제대로 261 더샵 센트럴시티214동 3503호 3,4,5라인 ( 송도동, 송도 더샵 센트럴시티 )",
+      "tracking": "462872830663",
+      "status": "DELIVERING",
+      "box": 711056787619884,
+      "issue": "wrong_but_best_taken",
+      "best": "462872830641",
+      "score": 0.9,
+      "owners": [
+        {
+          "orderId": "20101720139395",
+          "name": "고유라"
+        }
+      ],
+      "cur_reprint": [
+        {
+          "name": "강수진",
+          "addr": "전남광주통합특별시 동구 동명동"
+        }
+      ]
+    },
+    {
+      "orderId": "20101720419207",
+      "name": "김민서",
+      "addr": "경상남도 통영시 미수동 695 미수휴먼시아 미수휴먼시아 207동 202호",
+      "tracking": "462872830674",
+      "status": "DELIVERING",
+      "box": 711059463520264,
+      "issue": "wrong_but_best_taken",
+      "best": "462872830652",
+      "score": 0.9,
+      "owners": [
+        {
+          "orderId": "6101720276402",
+          "name": "김지현"
+        }
+      ],
+      "cur_reprint": [
+        {
+          "name": "김초은",
+          "addr": "전북특별자치도 김제시 요촌길 7"
+        }
+      ]
+    },
+    {
+      "orderId": "15101720974783",
+      "name": "김초은",
+      "addr": "전북특별자치도 김제시 요촌길 7 203동 406호 ( 검산동, 2차 부영아파트 )",
+      "tracking": "462872830696",
+      "status": "DELIVERING",
+      "box": 711068326150177,
+      "issue": "wrong_but_best_taken",
+      "best": "462872830674",
+      "score": 0.9,
+      "owners": [
+        {
+          "orderId": "20101720419207",
+          "name": "김민서"
+        }
+      ],
+      "cur_reprint": [
+        {
+          "name": "박근혜",
+          "addr": "울산광역시 울주군 온산읍 온덕4길 26"
+        }
+      ]
+    },
+    {
+      "orderId": "18101721163117",
+      "name": "박수연",
+      "addr": "경기도 안산시 단원구 원시동 770-3 신안산비즈스타복합지식산업센터 E-1015호",
+      "tracking": "462872830700",
+      "status": "DELIVERING",
+      "box": 711071555665996,
+      "issue": "wrong_but_best_taken",
+      "best": "462872830685",
+      "score": 0.9,
+      "owners": [
+        {
+          "orderId": "21101720811980",
+          "name": "강수진"
+        }
+      ],
+      "cur_reprint": [
+        {
+          "name": "정상오",
+          "addr": "경기도 부천시 소사구 범박동"
+        }
+      ]
+    },
+    {
+      "orderId": "4101721391884",
+      "name": "박근혜",
+      "addr": "울산광역시 울주군 온산읍 온덕4길 26 아로니아 303호",
+      "tracking": "462872830711",
+      "status": "DELIVERING",
+      "box": 711075263528987,
+      "issue": "wrong_but_best_taken",
+      "best": "462872830696",
+      "score": 0.9,
+      "owners": [
+        {
+          "orderId": "15101720974783",
+          "name": "김초은"
+        }
+      ],
+      "cur_reprint": [
+        {
+          "name": "최세라",
+          "addr": "충청남도 아산시 영인면 토정로 224 7"
+        }
+      ]
+    },
+    {
+      "orderId": "10101721364792",
+      "name": "정상오",
+      "addr": "경기도 부천시 소사구 범박동 부천범박힐스테이트4단지아파트 (401~411동) 408동 1301호",
+      "tracking": "462872830722",
+      "status": "DELIVERING",
+      "box": 711075754180608,
+      "issue": "wrong_but_best_taken",
+      "best": "462872830700",
+      "score": 0.9,
+      "owners": [
+        {
+          "orderId": "18101721163117",
+          "name": "박수연"
+        }
+      ],
+      "cur_reprint": [
+        {
+          "name": "박경미",
+          "addr": "경기도 시흥시 은행로 208"
+        }
+      ]
+    },
+    {
+      "orderId": "1101721481527",
+      "name": "최세라",
+      "addr": "충청남도 아산시 영인면 토정로 224-7 단독주택",
+      "tracking": "462872830733",
+      "status": "DELIVERING",
+      "box": 711076983095302,
+      "issue": "wrong_but_best_taken",
+      "best": "462872830711",
+      "score": 0.9,
+      "owners": [
+        {
+          "orderId": "4101721391884",
+          "name": "박근혜"
+        }
+      ],
+      "cur_reprint": [
+        {
+          "name": "신지희",
+          "addr": "경기도 수원시 장안구 정자동"
+        }
+      ]
+    },
+    {
+      "orderId": "8101721581693",
+      "name": "박경미",
+      "addr": "경기도 시흥시 은행로 208 201동803호 ( 대야동, 우성아파트 )",
+      "tracking": "462872830744",
+      "status": "DELIVERING",
+      "box": 711077977161740,
+      "issue": "wrong_but_best_taken",
+      "best": "462872830722",
+      "score": 0.9,
+      "owners": [
+        {
+          "orderId": "10101721364792",
+          "name": "정상오"
+        }
+      ],
+      "cur_reprint": [
+        {
+          "name": "박현영",
+          "addr": "부산광역시 북구 산성로 28"
+        }
+      ]
+    },
+    {
+      "orderId": "3101721773374",
+      "name": "신지희",
+      "addr": "경기도 수원시 장안구 정자동 870-1 백설마을 현대.코오롱아파트 584-205",
+      "tracking": "462872830755",
+      "status": "DELIVERING",
+      "box": 711081185918990,
+      "issue": "wrong_but_best_taken",
+      "best": "462872830733",
+      "score": 0.9,
+      "owners": [
+        {
+          "orderId": "1101721481527",
+          "name": "최세라"
+        }
+      ],
+      "cur_reprint": [
+        {
+          "name": "이현주",
+          "addr": "서울특별시 종로구 비봉길 68 39"
+        }
+      ]
+    },
+    {
+      "orderId": "6101721777304",
+      "name": "박현영",
+      "addr": "부산광역시 북구 산성로 28 103동 1201호 ( 화명동, 화명푸르지오 헤리센트 )",
+      "tracking": "462872830766",
+      "status": "DELIVERING",
+      "box": 711081294856193,
+      "issue": "wrong_but_best_taken",
+      "best": "462872830744",
+      "score": 0.9,
+      "owners": [
+        {
+          "orderId": "8101721581693",
+          "name": "박경미"
+        }
+      ],
+      "cur_reprint": [
+        {
+          "name": "김현아",
+          "addr": "대구광역시 달서구 성서서로 330"
+        }
+      ]
+    },
+    {
+      "orderId": "27101721965577",
+      "name": "이현주",
+      "addr": "서울특별시 종로구 비봉길 68-39 F-101 ( 구기동, 데스떼빌리지 )",
+      "tracking": "462872830770",
+      "status": "DELIVERING",
+      "box": 711084952403974,
+      "issue": "wrong_but_best_taken",
+      "best": "462872830755",
+      "score": 0.9,
+      "owners": [
+        {
+          "orderId": "3101721773374",
+          "name": "신지희"
+        }
+      ],
+      "cur_reprint": [
+        {
+          "name": "유한빈",
+          "addr": "경기도 성남시 분당구 정자동"
+        }
+      ]
+    },
+    {
+      "orderId": "14101722001237",
+      "name": "유한빈",
+      "addr": "경기도 성남시 분당구 정자동 28-1 로얄팰리스 c동 2105호",
+      "tracking": "462872830792",
+      "status": "DELIVERING",
+      "box": 711086856585228,
+      "issue": "wrong_but_best_taken",
+      "best": "462872830770",
+      "score": 0.9,
+      "owners": [
+        {
+          "orderId": "27101721965577",
+          "name": "이현주"
+        }
+      ],
+      "cur_reprint": [
+        {
+          "name": "이희원",
+          "addr": "경기도 수원시 팔달구 동말로47번길 39 1"
+        }
+      ]
+    },
+    {
+      "orderId": "23101722181934",
+      "name": "이정미",
+      "addr": "경기도 성남시 분당구 이매동 101 이매촌삼성아파트 1013동 701호",
+      "tracking": "462877826854",
+      "status": "DELIVERING",
+      "box": 711089138286635,
+      "issue": "wrong_but_best_taken",
+      "best": "462872830781",
+      "score": 0.9,
+      "owners": [
+        {
+          "orderId": "22101721981518",
+          "name": "김현아"
+        }
+      ],
+      "cur_reprint": []
+    },
+    {
+      "orderId": "24101722225281",
+      "name": "이희원",
+      "addr": "경기도 수원시 팔달구 동말로47번길 39-1 101호 ( 화서동 )",
+      "tracking": "462872830814",
+      "status": "DELIVERING",
+      "box": 711089629036549,
+      "issue": "wrong_but_best_taken",
+      "best": "462872830792",
+      "score": 0.9,
+      "owners": [
+        {
+          "orderId": "14101722001237",
+          "name": "유한빈"
+        }
+      ],
+      "cur_reprint": [
+        {
+          "name": "김인호",
+          "addr": "충청남도 천안시 서북구 성정동"
+        }
+      ]
+    },
+    {
+      "orderId": "23101722277379",
+      "name": "김인호",
+      "addr": "충청남도 천안시 서북구 성정동 1453 스위스캐슬 1212호",
+      "tracking": "462872830836",
+      "status": "DELIVERING",
+      "box": 711090824331297,
+      "issue": "wrong_but_best_taken",
+      "best": "462872830814",
+      "score": 0.9,
+      "owners": [
+        {
+          "orderId": "24101722225281",
+          "name": "이희원"
+        }
+      ],
+      "cur_reprint": [
+        {
+          "name": "홍성자",
+          "addr": "대전광역시 서구 도안동로31번길 27 23"
+        }
+      ]
+    },
+    {
+      "orderId": "6101722507935",
+      "name": "홍성자",
+      "addr": "대전광역시 서구 도안동로31번길 27-23 J house 302호 ( 도안동 )",
+      "tracking": "462872830851",
+      "status": "DELIVERING",
+      "box": 711094754361393,
+      "issue": "wrong_but_best_taken",
+      "best": "462872830836",
+      "score": 0.9,
+      "owners": [
+        {
+          "orderId": "23101722277379",
+          "name": "김인호"
+        }
+      ],
+      "cur_reprint": [
+        {
+          "name": "이윤지",
+          "addr": "부산광역시 사하구 장림동"
+        }
+      ]
+    },
+    {
+      "orderId": "29101722914444",
+      "name": "이윤지",
+      "addr": "부산광역시 사하구 장림동 1154 두산위브더제니스 센트럴사하 113-1705",
+      "tracking": "462872830873",
+      "status": "DELIVERING",
+      "box": 711100894822431,
+      "issue": "wrong_but_best_taken",
+      "best": "462872830851",
+      "score": 0.9,
+      "owners": [
+        {
+          "orderId": "6101722507935",
+          "name": "홍성자"
+        }
+      ],
+      "cur_reprint": [
+        {
+          "name": "진주희",
+          "addr": "충청북도 단양군 단성면 설마로 170"
+        }
+      ]
+    },
+    {
+      "orderId": "22101723024306",
+      "name": "진주희",
+      "addr": "충청북도 단양군 단성면 설마로 170 .",
+      "tracking": "462872830895",
+      "status": "DELIVERING",
+      "box": 711102601920550,
+      "issue": "wrong_but_best_taken",
+      "best": "462872830873",
+      "score": 1.0,
+      "owners": [
+        {
+          "orderId": "29101722914444",
+          "name": "이윤지"
+        }
+      ],
+      "cur_reprint": [
+        {
+          "name": "박주하",
+          "addr": "경기도 부천시 원미구 부천로167번길 22"
+        }
+      ]
+    },
+    {
+      "orderId": "29101723550897",
+      "name": "박주하",
+      "addr": "경기도 부천시 원미구 부천로167번길 22 경기도 부천시 부천로 167번길22 네오팰리스 403호 문앞 ( 춘의동, 네오팰리스 )",
+      "tracking": "462872830910",
+      "status": "DELIVERING",
+      "box": 711112550891558,
+      "issue": "wrong_but_best_taken",
+      "best": "462872830895",
+      "score": 0.9,
+      "owners": [
+        {
+          "orderId": "22101723024306",
+          "name": "진주희"
+        }
+      ],
+      "cur_reprint": [
+        {
+          "name": "NGUYEN SY PHUC",
+          "addr": "경기도 평택시 서탄면 수월암4길 52 7"
+        }
+      ]
+    },
+    {
+      "orderId": "21101723684365",
+      "name": "NGUYEN SY PHUC",
+      "addr": "경기도 평택시 서탄면 수월암4길 52-7 고광산업(주)",
+      "tracking": "462872830932",
+      "status": "DELIVERING",
+      "box": 711113574334510,
+      "issue": "wrong_but_best_taken",
+      "best": "462872830910",
+      "score": 0.9,
+      "owners": [
+        {
+          "orderId": "29101723550897",
+          "name": "박주하"
+        }
+      ],
+      "cur_reprint": [
+        {
+          "name": "김세흔",
+          "addr": "서울특별시 은평구 진관동"
+        }
+      ]
+    },
+    {
+      "orderId": "2101723710294",
+      "name": "김세흔",
+      "addr": "서울특별시 은평구 진관동 25 은평뉴타운구파발아파트 구파발 래미안 923동 702호",
+      "tracking": "462872830954",
+      "status": "DELIVERING",
+      "box": 711114237034512,
+      "issue": "wrong_but_best_taken",
+      "best": "462872830932",
+      "score": 0.9,
+      "owners": [
+        {
+          "orderId": "21101723684365",
+          "name": "NGUYEN SY PHUC"
+        }
+      ],
+      "cur_reprint": [
+        {
+          "name": "전은율",
+          "addr": "서울특별시 강동구 올림픽로78길 60"
+        }
+      ]
+    },
+    {
+      "orderId": "3101723843504",
+      "name": "전은율",
+      "addr": "서울특별시 강동구 올림픽로78길 60 강동밀레니얼중흥s-클래스 103동 1901호 ( 천호동 )",
+      "tracking": "462872830976",
+      "status": "DELIVERING",
+      "box": 711117277872168,
+      "issue": "wrong_but_best_taken",
+      "best": "462872830954",
+      "score": 0.9,
+      "owners": [
+        {
+          "orderId": "2101723710294",
+          "name": "김세흔"
+        }
+      ],
+      "cur_reprint": [
+        {
+          "name": "양혜현",
+          "addr": "경기도 남양주시 화도읍 마석우리"
+        }
+      ]
+    },
+    {
+      "orderId": "15101723963778",
+      "name": "양혜현",
+      "addr": "경기도 남양주시 화도읍 마석우리 531 주공아파트 202동 706호 / 문 앞 배송 금지, 경비실 보관 요청",
+      "tracking": "462872830991",
+      "status": "DELIVERING",
+      "box": 711118624161851,
+      "issue": "wrong_but_best_taken",
+      "best": "462872830976",
+      "score": 0.9,
+      "owners": [
+        {
+          "orderId": "3101723843504",
+          "name": "전은율"
+        }
+      ],
+      "cur_reprint": [
+        {
+          "name": "양윤성",
+          "addr": "전남광주통합특별시 화순군 화순읍 광덕로 170"
+        }
+      ]
+    },
+    {
+      "orderId": "22101724333136",
+      "name": "양윤성",
+      "addr": "전라남도 화순군 화순읍 광덕로 170 105동 1201호 ( 화순 부영아파트 )",
+      "tracking": "462872831013",
+      "status": "DELIVERING",
+      "box": 711124445872181,
+      "issue": "wrong_but_best_taken",
+      "best": "462872830991",
+      "score": 0.5714285714285714,
+      "owners": [
+        {
+          "orderId": "15101723963778",
+          "name": "양혜현"
+        }
+      ],
+      "cur_reprint": [
+        {
+          "name": "문형인",
+          "addr": "전북특별자치도 전주시 완산구 서신동"
+        }
+      ]
+    },
+    {
+      "orderId": "26101724378672",
+      "name": "문형인",
+      "addr": "전북특별자치도 전주시 완산구 서신동 927-9 SK쉐르빌 202호",
+      "tracking": "462872831035",
+      "status": "DELIVERING",
+      "box": 711126496854064,
+      "issue": "wrong_but_best_taken",
+      "best": "462872831013",
+      "score": 0.9,
+      "owners": [
+        {
+          "orderId": "22101724333136",
+          "name": "양윤성"
+        }
+      ],
+      "cur_reprint": [
+        {
+          "name": "김진숙",
+          "addr": "부산광역시 서구 서대신동3가"
+        }
+      ]
+    },
+    {
+      "orderId": "3101724656783",
+      "name": "김진숙",
+      "addr": "부산광역시 서구 서대신동3가 360-5 한우리4차 103호",
+      "tracking": "462872831050",
+      "status": "DELIVERING",
+      "box": 711129898467334,
+      "issue": "wrong_but_best_taken",
+      "best": "462872831035",
+      "score": 0.9,
+      "owners": [
+        {
+          "orderId": "26101724378672",
+          "name": "문형인"
+        }
+      ],
+      "cur_reprint": [
+        {
+          "name": "전미숙",
+          "addr": "충청남도 서산시 중앙로 149"
+        }
+      ]
+    },
+    {
+      "orderId": "31101724966108",
+      "name": "TANI MD TAREQ HASAN",
+      "addr": "부산광역시 부산진구 중앙대로680번길 45-8 Room 406 ( 부전동 )",
+      "tracking": "462872831061",
+      "status": "DELIVERING",
+      "box": 711134650712083,
+      "issue": "wrong_but_best_taken",
+      "best": "462872831046",
+      "score": 0.9,
+      "owners": [
+        {
+          "orderId": "22101724515992",
+          "name": "이유정"
+        }
+      ],
+      "cur_reprint": [
+        {
+          "name": "김하나",
+          "addr": "경기도 수원시 권선구 효원로256번길 7"
+        }
+      ]
+    },
+    {
+      "orderId": "11101725036736",
+      "name": "전미숙",
+      "addr": "충청남도 서산시 중앙로 149 4층 478 ( 석림동 )",
+      "tracking": "462872831072",
+      "status": "DELIVERING",
+      "box": 711136798179356,
+      "issue": "wrong_but_best_taken",
+      "best": "462872831050",
+      "score": 0.9,
+      "owners": [
+        {
+          "orderId": "3101724656783",
+          "name": "김진숙"
+        }
+      ],
+      "cur_reprint": [
+        {
+          "name": "이미주",
+          "addr": "경상남도 김해시 김해대로2324번길 54 27"
+        }
+      ]
+    },
+    {
+      "orderId": "6101725285173",
+      "name": "김하나",
+      "addr": "경기도 수원시 권선구 효원로256번길 7 611호 ( 권선동 )",
+      "tracking": "462872831083",
+      "status": "DELIVERING",
+      "box": 711140174479404,
+      "issue": "wrong_but_best_taken",
+      "best": "462872831061",
+      "score": 0.9,
+      "owners": [
+        {
+          "orderId": "31101724966108",
+          "name": "TANI MD TAREQ HASAN"
+        }
+      ],
+      "cur_reprint": [
+        {
+          "name": "김정희",
+          "addr": "서울특별시 강서구 마곡동"
+        }
+      ]
+    },
+    {
+      "orderId": "13101725341609",
+      "name": "이미주",
+      "addr": "경상남도 김해시 김해대로2324번길 54-27 이편한세상봉황역아파트106동 1301호 ( 봉황동, 봉황역e편한세상아파트 )",
+      "tracking": "462872831094",
+      "status": "DELIVERING",
+      "box": 711141004967938,
+      "issue": "wrong_but_best_taken",
+      "best": "462872831072",
+      "score": 0.9,
+      "owners": [
+        {
+          "orderId": "11101725036736",
+          "name": "전미숙"
+        }
+      ],
+      "cur_reprint": [
+        {
+          "name": "김희권",
+          "addr": "인천광역시 미추홀구 구월로8번길 18 62"
+        }
+      ]
+    },
+    {
+      "orderId": "32101725603486",
+      "name": "김정희",
+      "addr": "서울특별시 강서구 마곡동 1187 한솔코지빌 2층 201호",
+      "tracking": "462872831116",
+      "status": "DELIVERING",
+      "box": 711145941745727,
+      "issue": "wrong_but_best_taken",
+      "best": "462872831083",
+      "score": 0.9,
+      "owners": [
+        {
+          "orderId": "6101725285173",
+          "name": "김하나"
+        }
+      ],
+      "cur_reprint": [
+        {
+          "name": "최영은",
+          "addr": "부산광역시 영도구 중복길 270"
+        }
+      ]
+    },
+    {
+      "orderId": "32101725604504",
+      "name": "김희권",
+      "addr": "인천광역시 미추홀구 구월로8번길 18-62 106동1901호 ( 주안동 )",
+      "tracking": "462872831120",
+      "status": "DELIVERING",
+      "box": 711146340237342,
+      "issue": "wrong_but_best_taken",
+      "best": "462872831094",
+      "score": 0.9,
+      "owners": [
+        {
+          "orderId": "13101725341609",
+          "name": "이미주"
+        }
+      ],
+      "cur_reprint": [
+        {
+          "name": "김연주",
+          "addr": "경상남도 김해시 활천로58번길 5"
+        }
+      ]
+    },
+    {
+      "orderId": "27101726062238",
+      "name": "최영은",
+      "addr": "부산광역시 영도구 중복길 270 영광그린파크 101호 ( 신선동2가, 영광그린파크 )",
+      "tracking": "462872831142",
+      "status": "DELIVERING",
+      "box": 711153567006754,
+      "issue": "wrong_but_best_taken",
+      "best": "462872831116",
+      "score": 0.9,
+      "owners": [
+        {
+          "orderId": "32101725603486",
+          "name": "김정희"
+        }
+      ],
+      "cur_reprint": [
+        {
+          "name": "이가령",
+          "addr": "강원특별자치도 강릉시 회산동"
+        }
+      ]
+    },
+    {
+      "orderId": "1101726063436",
+      "name": "김연주",
+      "addr": "경상남도 김해시 활천로58번길 5 더테라스아파트5차 502호 ( 삼정동 )",
+      "tracking": "462872831153",
+      "status": "DELIVERING",
+      "box": 711153688559660,
+      "issue": "wrong_but_best_taken",
+      "best": "462872831120",
+      "score": 0.9,
+      "owners": [
+        {
+          "orderId": "32101725604504",
+          "name": "김희권"
+        }
+      ],
+      "cur_reprint": [
+        {
+          "name": "차미정",
+          "addr": "울산광역시 중구 함월10길 18"
+        }
+      ]
+    },
+    {
+      "orderId": "18101726300259",
+      "name": "이가령",
+      "addr": "강원특별자치도 강릉시 회산동 192 (강릉시 관솔길12번길 10-2) 송이원룸 203호",
+      "tracking": "462872831175",
+      "status": "DELIVERING",
+      "box": 711158402940998,
+      "issue": "wrong_but_best_taken",
+      "best": "462872831142",
+      "score": 0.9,
+      "owners": [
+        {
+          "orderId": "27101726062238",
+          "name": "최영은"
+        }
+      ],
+      "cur_reprint": [
+        {
+          "name": "김정경",
+          "addr": "부산광역시 수영구 남천동"
+        }
+      ]
+    },
+    {
+      "orderId": "8101726647049",
+      "name": "차미정",
+      "addr": "울산광역시 중구 함월10길 18 이지빌 301호 ( 성안동 )",
+      "tracking": "462872831186",
+      "status": "DELIVERING",
+      "box": 711163511619627,
+      "issue": "wrong_but_best_taken",
+      "best": "462872831153",
+      "score": 0.9,
+      "owners": [
+        {
+          "orderId": "1101726063436",
+          "name": "김연주"
+        }
+      ],
+      "cur_reprint": [
+        {
+          "name": "황윤희",
+          "addr": "경기도 부천시 원미구 중동"
+        }
+      ]
+    },
+    {
+      "orderId": "29101726761777",
+      "name": "김정경",
+      "addr": "부산광역시 수영구 남천동 599 더샵 남천프레스티지 202동 501호",
+      "tracking": "462872831201",
+      "status": "DELIVERING",
+      "box": 711165923344493,
+      "issue": "wrong_but_best_taken",
+      "best": "462872831175",
+      "score": 0.9,
+      "owners": [
+        {
+          "orderId": "18101726300259",
+          "name": "이가령"
+        }
+      ],
+      "cur_reprint": [
+        {
+          "name": "이수지",
+          "addr": "부산광역시 기장군 기장읍 청강로 6"
+        }
+      ]
+    },
+    {
+      "orderId": "16101726843906",
+      "name": "이수지",
+      "addr": "부산광역시 기장군 기장읍 청강로 6 청강2주공아파트 201동203호 ( 청강주공아파트 )",
+      "tracking": "462872831234",
+      "status": "DELIVERING",
+      "box": 711167156453391,
+      "issue": "wrong_but_best_taken",
+      "best": "462872831201",
+      "score": 0.9,
+      "owners": [
+        {
+          "orderId": "29101726761777",
+          "name": "김정경"
+        }
+      ],
+      "cur_reprint": [
+        {
+          "name": "정세진",
+          "addr": "서울특별시 노원구 하계동"
+        }
+      ]
+    },
+    {
+      "orderId": "4101726872247",
+      "name": "김경아",
+      "addr": "경기도 과천시 원문동 4 래미안 슈르 312동503호",
+      "tracking": "462872831245",
+      "status": "DELIVERING",
+      "box": 711167483723794,
+      "issue": "wrong_but_best_taken",
+      "best": "462872831212",
+      "score": 0.9,
+      "owners": [
+        {
+          "orderId": "28101726831033",
+          "name": "황윤희"
+        }
+      ],
+      "cur_reprint": [
+        {
+          "name": "김세은",
+          "addr": "서울특별시 마포구 상수동"
+        }
+      ]
+    },
+    {
+      "orderId": "32101727413708",
+      "name": "정세진",
+      "addr": "서울특별시 노원구 하계동 288 하계2차현대아파트 205동 904호",
+      "tracking": "462872831260",
+      "status": "DELIVERING",
+      "box": 711176987901982,
+      "issue": "wrong_but_best_taken",
+      "best": "462872831234",
+      "score": 0.9,
+      "owners": [
+        {
+          "orderId": "16101726843906",
+          "name": "이수지"
+        }
+      ],
+      "cur_reprint": [
+        {
+          "name": "장지연",
+          "addr": "부산광역시 북구 화명동"
+        }
+      ]
+    },
+    {
+      "orderId": "12101727571694",
+      "name": "김세은",
+      "addr": "서울특별시 마포구 상수동 93-89 상수 아뜨리에 315호",
+      "tracking": "462872831271",
+      "status": "DELIVERING",
+      "box": 711179512856642,
+      "issue": "wrong_but_best_taken",
+      "best": "462872831245",
+      "score": 0.9,
+      "owners": [
+        {
+          "orderId": "4101726872247",
+          "name": "김경아"
+        }
+      ],
+      "cur_reprint": [
+        {
+          "name": "방유진",
+          "addr": "서울특별시 성동구 행당동"
+        }
+      ]
+    },
+    {
+      "orderId": "32101727709853",
+      "name": "장지연",
+      "addr": "부산광역시 북구 화명동 1170-1 화명동대림타운 103동 1201호",
+      "tracking": "462872831293",
+      "status": "DELIVERING",
+      "box": 711180871909412,
+      "issue": "wrong_but_best_taken",
+      "best": "462872831260",
+      "score": 0.9,
+      "owners": [
+        {
+          "orderId": "32101727413708",
+          "name": "정세진"
+        }
+      ],
+      "cur_reprint": [
+        {
+          "name": "박정민",
+          "addr": "부산광역시 동래구 온천동"
+        }
+      ]
+    },
+    {
+      "orderId": "24101727787657",
+      "name": "방유진",
+      "addr": "서울특별시 성동구 행당동 377 서울숲 더샵 102동 3902호",
+      "tracking": "462872831304",
+      "status": "DELIVERING",
+      "box": 711182272741425,
+      "issue": "wrong_but_best_taken",
+      "best": "462872831271",
+      "score": 0.9,
+      "owners": [
+        {
+          "orderId": "12101727571694",
+          "name": "김세은"
+        }
+      ],
+      "cur_reprint": [
+        {
+          "name": "최지영",
+          "addr": "전남광주통합특별시 광산구 장덕로137번길 39"
+        }
+      ]
+    },
+    {
+      "orderId": "11101727801291",
+      "name": "박정민",
+      "addr": "부산광역시 동래구 온천동 1241-3 대동오피스텔 207호",
+      "tracking": "462872831326",
+      "status": "DELIVERING",
+      "box": 711183115796504,
+      "issue": "wrong_but_best_taken",
+      "best": "462872831293",
+      "score": 0.9,
+      "owners": [
+        {
+          "orderId": "32101727709853",
+          "name": "장지연"
+        }
+      ],
+      "cur_reprint": [
+        {
+          "name": "Fernandez Enjo Nicole",
+          "addr": "서울특별시 강동구 구천면로 391"
+        }
+      ]
+    },
+    {
+      "orderId": "19101728037439",
+      "name": "Fernandez Enjo Nicole",
+      "addr": "서울특별시 강동구 구천면로 391 동아파크 502호 ( 명일동 )",
+      "tracking": "462872831352",
+      "status": "DELIVERING",
+      "box": 711188534902816,
+      "issue": "wrong_but_best_taken",
+      "best": "462872831326",
+      "score": 0.9,
+      "owners": [
+        {
+          "orderId": "11101727801291",
+          "name": "박정민"
+        }
+      ],
+      "cur_reprint": [
+        {
+          "name": "김봉진",
+          "addr": "충청북도 음성군 금왕읍 금석리"
+        }
+      ]
+    },
+    {
+      "orderId": "2101727994555",
+      "name": "박수현",
+      "addr": "경상북도 경산시 계양동 690 초원전원아파트1단지 1동410호",
+      "tracking": "462872831363",
+      "status": "DELIVERING",
+      "box": 711188761395220,
+      "issue": "wrong_but_best_taken",
+      "best": "462872831330",
+      "score": 0.9,
+      "owners": [
+        {
+          "orderId": "21101727856714",
+          "name": "최지영"
+        }
+      ],
+      "cur_reprint": [
+        {
+          "name": "이선재",
+          "addr": "세종특별자치시 조치원읍 섭골길 84 3"
+        }
+      ]
+    },
+    {
+      "orderId": "8101728108816",
+      "name": "김봉진",
+      "addr": "충청북도 음성군 금왕읍 금석리 482 음성금왕시티프라디움 105동1702호",
+      "tracking": "462872831385",
+      "status": "DELIVERING",
+      "box": 711190048948233,
+      "issue": "wrong_but_best_taken",
+      "best": "462872831352",
+      "score": 0.9,
+      "owners": [
+        {
+          "orderId": "19101728037439",
+          "name": "Fernandez Enjo Nicole"
+        }
+      ],
+      "cur_reprint": [
+        {
+          "name": "김승현",
+          "addr": "충청북도 음성군 대소읍 성본산단4로 41"
+        }
+      ]
+    },
+    {
+      "orderId": "28101728317258",
+      "name": "이선재",
+      "addr": "세종특별자치시 조치원읍 섭골길 84-3 뉴파라다이스 401호",
+      "tracking": "462872831396",
+      "status": "DELIVERING",
+      "box": 711191613538305,
+      "issue": "wrong_but_best_taken",
+      "best": "462872831363",
+      "score": 0.9,
+      "owners": [
+        {
+          "orderId": "2101727994555",
+          "name": "박수현"
+        }
+      ],
+      "cur_reprint": [
+        {
+          "name": "김문규",
+          "addr": "서울특별시 성북구 서경로 28"
+        }
+      ]
+    },
+    {
+      "orderId": "31101728431486",
+      "name": "김승현",
+      "addr": "충청북도 음성군 대소읍 성본산단4로 41 푸르지오 더 퍼스트 308-2202 ( 음성푸르지오 더퍼스트 )",
+      "tracking": "462872831411",
+      "status": "DELIVERING",
+      "box": 711197066051611,
+      "issue": "wrong_but_best_taken",
+      "best": "462872831385",
+      "score": 0.9,
+      "owners": [
+        {
+          "orderId": "8101728108816",
+          "name": "김봉진"
+        }
+      ],
+      "cur_reprint": [
+        {
+          "name": "김예리",
+          "addr": "울산광역시 울주군 언양읍 유니스트길 50"
+        }
+      ]
+    },
+    {
+      "orderId": "18101728453186",
+      "name": "김문규",
+      "addr": "서울특별시 성북구 서경로 28 태영아파트 103동 502호 ( 정릉동, 태영아파트 )",
+      "tracking": "462872831422",
+      "status": "DELIVERING",
+      "box": 711198559207430,
+      "issue": "wrong_but_best_taken",
+      "best": "462872831396",
+      "score": 0.9,
+      "owners": [
+        {
+          "orderId": "28101728317258",
+          "name": "이선재"
+        }
+      ],
+      "cur_reprint": [
+        {
+          "name": "김미래",
+          "addr": "대구광역시 동구 신천동"
+        }
+      ]
+    },
+    {
+      "orderId": "29101729072687",
+      "name": "김예리",
+      "addr": "울산광역시 울주군 언양읍 유니스트길 50 UNIST 306동 205호 택배 보관소 / U-SURF 숭실대학교 김예리",
+      "tracking": "462872831444",
+      "status": "DELIVERING",
+      "box": 711204343152656,
+      "issue": "wrong_but_best_taken",
+      "best": "462872831411",
+      "score": 0.9,
+      "owners": [
+        {
+          "orderId": "31101728431486",
+          "name": "김승현"
+        }
+      ],
+      "cur_reprint": [
+        {
+          "name": "유채린",
+          "addr": "서울특별시 동작구 사당동"
+        }
+      ]
+    },
+    {
+      "orderId": "12101729371366",
+      "name": "김미래",
+      "addr": "대구광역시 동구 신천동 285-1 서한 코보스카운티 1413호",
+      "tracking": "462872831455",
+      "status": "DELIVERING",
+      "box": 711210726883345,
+      "issue": "wrong_but_best_taken",
+      "best": "462872831422",
+      "score": 0.9,
+      "owners": [
+        {
+          "orderId": "18101728453186",
+          "name": "김문규"
+        }
+      ],
+      "cur_reprint": [
+        {
+          "name": "차하현",
+          "addr": "서울특별시 송파구 잠실동"
+        }
+      ]
+    },
+    {
+      "orderId": "2101729841141",
+      "name": "유채린",
+      "addr": "서울특별시 동작구 사당동 279-43 크레센도빌 502호",
+      "tracking": "462872831470",
+      "status": "DELIVERING",
+      "box": 711220013088775,
+      "issue": "wrong_but_best_taken",
+      "best": "462872831444",
+      "score": 0.9,
+      "owners": [
+        {
+          "orderId": "29101729072687",
+          "name": "김예리"
+        }
+      ],
+      "cur_reprint": [
+        {
+          "name": "김은정",
+          "addr": "경기도 의정부시 민락동"
+        }
+      ]
+    },
+    {
+      "orderId": "12101730287272",
+      "name": "차하현",
+      "addr": "서울특별시 송파구 잠실동 27 잠실주공아파트 526동 608호",
+      "tracking": "462872831481",
+      "status": "DELIVERING",
+      "box": 711227332132880,
+      "issue": "wrong_but_best_taken",
+      "best": "462872831455",
+      "score": 0.9,
+      "owners": [
+        {
+          "orderId": "12101729371366",
+          "name": "김미래"
+        }
+      ],
+      "cur_reprint": [
+        {
+          "name": "박서현",
+          "addr": "울산광역시 남구 은월로2번길 39"
+        }
+      ]
+    },
+    {
+      "orderId": "26101735973805",
+      "name": "김은정",
+      "addr": "경기도 의정부시 민락동 576 민락1차 청구아파트 101동 201호",
+      "tracking": "462872831503",
+      "status": "DELIVERING",
+      "box": 711319057350677,
+      "issue": "wrong_but_best_taken",
+      "best": "462872831470",
+      "score": 0.9,
+      "owners": [
+        {
+          "orderId": "2101729841141",
+          "name": "유채린"
+        }
+      ],
+      "cur_reprint": [
+        {
+          "name": "곽은서",
+          "addr": "경기도 의정부시 가금로34번길 23"
+        }
+      ]
+    },
+    {
+      "orderId": "6101737111789",
+      "name": "박서현",
+      "addr": "울산광역시 남구 은월로2번길 39 서강파크 2차 아파트 C동 502호 ( 옥동, 서강파크아파트 )",
+      "tracking": "462872831514",
+      "status": "DELIVERING",
+      "box": 711338456137776,
+      "issue": "wrong_but_best_taken",
+      "best": "462872831481",
+      "score": 0.9,
+      "owners": [
+        {
+          "orderId": "12101730287272",
+          "name": "차하현"
+        }
+      ],
+      "cur_reprint": [
+        {
+          "name": "김지연",
+          "addr": "경상남도 진주시 진주대로856번길 7 2"
+        }
+      ]
+    },
+    {
+      "orderId": "26101737109146",
+      "name": "곽은서",
+      "addr": "경기도 의정부시 가금로34번길 23 가능 현대힐스테이트 101동303호 ( 가능동, 힐스테이트 녹양역 )",
+      "tracking": "462872831536",
+      "status": "DELIVERING",
+      "box": 711339131387935,
+      "issue": "wrong_but_best_taken",
+      "best": "462872831503",
+      "score": 0.9,
+      "owners": [
+        {
+          "orderId": "26101735973805",
+          "name": "김은정"
+        }
+      ],
+      "cur_reprint": [
+        {
+          "name": "강효주",
+          "addr": "전남광주통합특별시 목포시 영산로609번길 5"
+        }
+      ]
+    },
+    {
+      "orderId": "10101737472317",
+      "name": "김지연",
+      "addr": "경상남도 진주시 진주대로856번길 7-2 1층 ( 주약동 )",
+      "tracking": "462872831540",
+      "status": "DELIVERING",
+      "box": 711345242488877,
+      "issue": "wrong_but_best_taken",
+      "best": "462872831514",
+      "score": 0.9,
+      "owners": [
+        {
+          "orderId": "6101737111789",
+          "name": "박서현"
+        }
+      ],
+      "cur_reprint": [
+        {
+          "name": "정한별",
+          "addr": "경기도 광주시 초월읍 도평리"
+        }
+      ]
+    }
+  ]
+}

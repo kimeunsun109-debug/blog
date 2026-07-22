@@ -1,0 +1,10 @@
+[07:00:16] === SuN 블로그 일일 업무 시작 ===
+[07:00:16] Chrome CDP(9222) 연결 OK
+[07:00:16] 실행: C:\Users\user\AppData\Local\Python\pythoncore-3.14-64\python.exe C:\Users\user\OneDrive\Desktop\blog\scripts\blog_generate_post.py --dual
+[07:11:03] 오늘 글(trend): 2026-07-17_T_트렌드_비데_임시저장용.html
+[07:11:03] 오늘 글(idea): 2026-07-17_12_전기차_배터리_10년_수명_임시저장용.html
+[07:11:03] 실행: C:\Users\user\AppData\Local\Python\pythoncore-3.14-64\python.exe C:\Users\user\OneDrive\Desktop\blog\scripts\naver_blog_automation.py --mode reply-commenters --limit 15
+[07:11:24] 실행: C:\Users\user\AppData\Local\Python\pythoncore-3.14-64\python.exe C:\Users\user\OneDrive\Desktop\blog\scripts\naver_blog_automation.py --mode visit-it-all
+[07:16:31] 실행: C:\Users\user\AppData\Local\Python\pythoncore-3.14-64\python.exe C:\Users\user\OneDrive\Desktop\blog\scripts\naver_blog_automation.py --mode apply --limit 10
+[07:19:16] 폴더 저장 완료: 2026-07-17_12_전기차_배터리_10년_수명_임시저장용.html + 이미지 6장
+[07:19:16] === 일일 업무 완료 ===

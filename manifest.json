@@ -1,0 +1,7 @@
+{
+  "name": "SuN 가전IT 큐레이션",
+  "short_name": "SuN Blog",
+  "start_url": "/",
+  "display": "standalone",
+  "theme_color": "#E8837A"
+}

@@ -1,0 +1,265 @@
+{
+  "visibleInputs": [
+    {
+      "tag": "INPUT",
+      "type": "checkbox",
+      "ph": "",
+      "val": "on",
+      "text": "",
+      "cls": "",
+      "w": 24
+    },
+    {
+      "tag": "INPUT",
+      "type": "checkbox",
+      "ph": "",
+      "val": "on",
+      "text": "",
+      "cls": "",
+      "w": 24
+    },
+    {
+      "tag": "INPUT",
+      "type": "checkbox",
+      "ph": "",
+      "val": "on",
+      "text": "",
+      "cls": "",
+      "w": 24
+    },
+    {
+      "tag": "INPUT",
+      "type": "checkbox",
+      "ph": "",
+      "val": "on",
+      "text": "",
+      "cls": "",
+      "w": 24
+    },
+    {
+      "tag": "INPUT",
+      "type": "checkbox",
+      "ph": "",
+      "val": "on",
+      "text": "",
+      "cls": "",
+      "w": 24
+    },
+    {
+      "tag": "INPUT",
+      "type": "checkbox",
+      "ph": "",
+      "val": "on",
+      "text": "",
+      "cls": "",
+      "w": 24
+    },
+    {
+      "tag": "INPUT",
+      "type": "checkbox",
+      "ph": "",
+      "val": "on",
+      "text": "",
+      "cls": "",
+      "w": 24
+    },
+    {
+      "tag": "INPUT",
+      "type": "checkbox",
+      "ph": "",
+      "val": "on",
+      "text": "",
+      "cls": "",
+      "w": 24
+    },
+    {
+      "tag": "INPUT",
+      "type": "checkbox",
+      "ph": "",
+      "val": "on",
+      "text": "",
+      "cls": "",
+      "w": 24
+    },
+    {
+      "tag": "INPUT",
+      "type": "checkbox",
+      "ph": "",
+      "val": "on",
+      "text": "",
+      "cls": "",
+      "w": 24
+    },
+    {
+      "tag": "INPUT",
+      "type": "checkbox",
+      "ph": "",
+      "val": "on",
+      "text": "",
+      "cls": "",
+      "w": 24
+    },
+    {
+      "tag": "TEXTAREA",
+      "type": "textarea",
+      "ph": "현재 페이지에 대한 피드백을 적어주세요.",
+      "val": "",
+      "text": "",
+      "cls": "wing-top-help-rating-comment wing-layout-textarea",
+      "w": 468
+    }
+  ],
+  "visibleSelects": [
+    {
+      "w": 121,
+      "h": 32,
+      "opts": [
+        "10개씩 보기",
+        "20개씩 보기",
+        "30개씩 보기",
+        "40개씩 보기",
+        "50개씩 보기"
+      ]
+    },
+    {
+      "w": 176,
+      "h": 32,
+      "opts": [
+        "택배사 선택",
+        "CJ 대한통운",
+        "롯데택배",
+        "한진택배",
+        "우체국"
+      ]
+    },
+    {
+      "w": 120,
+      "h": 32,
+      "opts": [
+        "택배사 선택",
+        "CJ 대한통운",
+        "롯데택배",
+        "한진택배",
+        "우체국"
+      ]
+    },
+    {
+      "w": 120,
+      "h": 32,
+      "opts": [
+        "택배사 선택",
+        "CJ 대한통운",
+        "롯데택배",
+        "한진택배",
+        "우체국"
+      ]
+    },
+    {
+      "w": 120,
+      "h": 32,
+      "opts": [
+        "택배사 선택",
+        "CJ 대한통운",
+        "롯데택배",
+        "한진택배",
+        "우체국"
+      ]
+    },
+    {
+      "w": 120,
+      "h": 32,
+      "opts": [
+        "택배사 선택",
+        "CJ 대한통운",
+        "롯데택배",
+        "한진택배",
+        "우체국"
+      ]
+    },
+    {
+      "w": 120,
+      "h": 32,
+      "opts": [
+        "택배사 선택",
+        "CJ 대한통운",
+        "롯데택배",
+        "한진택배",
+        "우체국"
+      ]
+    },
+    {
+      "w": 120,
+      "h": 32,
+      "opts": [
+        "택배사 선택",
+        "CJ 대한통운",
+        "롯데택배",
+        "한진택배",
+        "우체국"
+      ]
+    },
+    {
+      "w": 120,
+      "h": 32,
+      "opts": [
+        "택배사 선택",
+        "CJ 대한통운",
+        "롯데택배",
+        "한진택배",
+        "우체국"
+      ]
+    },
+    {
+      "w": 120,
+      "h": 32,
+      "opts": [
+        "택배사 선택",
+        "CJ 대한통운",
+        "롯데택배",
+        "한진택배",
+        "우체국"
+      ]
+    },
+    {
+      "w": 120,
+      "h": 32,
+      "opts": [
+        "택배사 선택",
+        "CJ 대한통운",
+        "롯데택배",
+        "한진택배",
+        "우체국"
+      ]
+    },
+    {
+      "w": 120,
+      "h": 32,
+      "opts": [
+        "택배사 선택",
+        "CJ 대한통운",
+        "롯데택배",
+        "한진택배",
+        "우체국"
+      ]
+    }
+  ],
+  "dropdowns": [
+    {
+      "cls": "wing-top-main-top-bar-locale-selector-wrapper",
+      "text": ""
+    },
+    {
+      "cls": "selected",
+      "text": ""
+    },
+    {
+      "cls": "selected-amount",
+      "text": "0   선택됨"
+    },
+    {
+      "cls": "wing-top-main-footer-locale-selector-wrapper",
+      "text": ""
+    }
+  ],
+  "searchParentSnippet": ""
+}

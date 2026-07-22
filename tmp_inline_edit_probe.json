@@ -1,0 +1,38 @@
+{
+  "texts": [
+    "",
+    "6101700515777",
+    "N",
+    "한진택배\n택배사 선택\nCJ 대한통운\n롯데택배\n한진택배\n우체국\n로젠택배\nCJ대한통운특송\n대한통운\n업체직송\n경동택배\n대신택배\n우체국 EMS\nGSM NtoN\n에어보이익스프레스\nCVS택배",
+    "462872829414  ",
+    "2026.07.20\n당일출고 필요",
+    "등록상품명: 57-500 clover 크로바 로터리커터 45mm,단일상품 1개\n노출상품명: 57-500 clover 크로바 로터리커터 45mm, 로터리커터45mm, 1개\n(수량: ",
+    "김민서\n0504-3473-8519",
+    "부산광역시 수영구 남천동 151 남천동 코오롱 하늘채 골든비치 109동801호",
+    "배송지시",
+    "2026.07.18 17:31",
+    "710724581883919",
+    "김민서",
+    "배송지연안내",
+    "반품접수"
+  ],
+  "selects": [
+    {
+      "v": "[object Object]",
+      "text": "한진택배",
+      "optCount": 209,
+      "name": "",
+      "cls": "",
+      "idx": 0
+    }
+  ],
+  "trackingInputs": [
+    {
+      "type": "checkbox",
+      "v": "on",
+      "ph": "",
+      "cls": ""
+    }
+  ],
+  "htmlRow": "<tr data-v-31b17f56=\"\" class=\"selected\"><td data-v-31b17f56=\"\" rowspan=\"1\" class=\"checkbox-wrapper fixed-col\" style=\"left: 0px; z-index: 3;\"><span data-v-31b17f56=\"\" data-wuic-props=\"name:check\" class=\"wing-web-component\"><input data-v-31b17f56=\"\" type=\"checkbox\"> <label data-v-31b17f56=\"\"></label></span></td> <td data-v-31b17f56=\"\" rowspan=\"1\" class=\"fixed-col text-center width-112\" style=\"left: 62px; z-index: 3;\"><div data-v-31b17f56=\"\" deliverytrackingmodal=\"[object Object]\" additionalinvoiceviewmodal=\"[object Object]\" style=\"position: relative; text-align: center;\"><div><button type=\"button\" data-wuic-props=\"name:btn-lnk font:2\" class=\"wing-web-component\">\n                6101700515777\n              </button></div> <!----></div></td><td data-v-31b17f56=\"\" rowspan=\"1\" class=\"fixed-col text-center width-86\" style=\"left: 176px; z-index: 3;\"><div data-v-31b17f56=\"\" deliverytrackingmodal=\"[object Object]\" additionalinvoiceviewmodal=\"[object Object]\" style=\"position: relative; text-align: center;\"><div><div style=\"text-align: center;\"><span>\n                        N\n                   </span></div></div> <!----></div></td><!----><!----><!----><td data-v-31b17f56=\"\" rowspan=\"1\" class=\"\" style=\"width: 149px; padding: 0px;\"><div data-v-31b17f56=\"\" deliverytrackingmodal=\"[object Object]\" additionalinvoiceviewmodal=\"[object Object]\" style=\"position: relative; padding: 16px;\"><div><span data-v-e6aff826=\"\" data-wuic-props=\"name:dropdown size:m \" class=\"wing-web-component\" style=\"width: 120px;\"><span data-v-e6aff826=\"\" data-wuic-partial=\"dropdown\"><label data-v-e6aff826=\"\" data-wuic-partial=\"label\" data-wuic-attrs=\"selection:true\">\n        한진택배\n      </label> <span data-v-e6aff826=\"\" data-wuic-partial=\"arrow\"></span> <select data-v-e6aff826=\"\" required=\"required\"><option data-v-e6aff826=\"\">택배사 선택</option> <option data-v-e6aff826=\"\" value=\"[object Object]\">\n        CJ 대한통운\n      </option><option data-v-e6aff826=\"\" value=\"[object Object]\">\n        롯데택배\n      </option><option data-v-e6aff826=\"\" value=\"[object Object]\">\n        한진택배\n      </option><option data-v-e6aff826=\"\" value=\"[object Object]\">\n        우체국\n      </option><option data-v-e6aff826=\"\" value=\"[object Object]\">\n        로젠택배\n      </option><option data-v-e6aff826=\"\" value=\"[object Object]\">\n        CJ대한통운특송\n      </option><option data-v-e6aff826=\"\" value=\"[object Object]\">\n        대한통운\n      </option><option data-v-e6aff826=\"\" value=\"[object Object]\">\n        업체직송\n      </option><option data-v-e6aff826=\"\" value=\"[object Object]\">\n        경동택배\n      </option><option data-v-e6aff826=\"\" value=\"[object Object]\">\n        대신택배\n      </option><option data-v-e6aff826=\"\" value=\"[object Object]\">\n        우체국 EMS\n      </option><option data-v-e6aff826=\"\" value=\"[object Object]\">\n        GSM NtoN\n      </option><option data-v-e6aff826=\"\" value=\"[object Object]\">\n        에어보이익스프레스\n      </option><option data-v-e6aff826=\"\" value=\"[object Object]\">\n        CVS택배\n      </option><option data-v-e6aff826=\"\" value="
+}

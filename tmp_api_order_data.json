@@ -1,0 +1,14 @@
+{
+  "6101700515777": {
+    "status": 500,
+    "body": "{\"timestamp\":\"2026-07-20T19:20:19.741085502+09:00\",\"status\":500,\"error\":\"Internal Server Error\",\"code\":null,\"message\":\"No static resource tenants/sfl-portal/order/info/detail.\",\"path\":\"/tenants/sfl-portal/order/info/detail\"}"
+  },
+  "6101705897008": {
+    "status": 500,
+    "body": "{\"timestamp\":\"2026-07-20T19:20:21.624016657+09:00\",\"status\":500,\"error\":\"Internal Server Error\",\"code\":null,\"message\":\"No static resource tenants/sfl-portal/order/info/detail.\",\"path\":\"/tenants/sfl-portal/order/info/detail\"}"
+  },
+  "1101706248138": {
+    "status": 500,
+    "body": "{\"timestamp\":\"2026-07-20T19:20:23.352282069+09:00\",\"status\":500,\"error\":\"Internal Server Error\",\"code\":null,\"message\":\"No static resource tenants/sfl-portal/order/info/detail.\",\"path\":\"/tenants/sfl-portal/order/info/detail\"}"
+  }
+}

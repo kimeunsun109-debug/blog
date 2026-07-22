@@ -1,0 +1,153 @@
+{
+  "date": "2026-07-16",
+  "picked": {
+    "keyword": "비데",
+    "rank": 1,
+    "category": "생활건강",
+    "score": 124,
+    "used_before": false
+  },
+  "candidates": [
+    {
+      "keyword": "비데",
+      "rank": 1,
+      "category": "생활건강",
+      "score": 124,
+      "used_before": false
+    },
+    {
+      "keyword": "선풍기",
+      "rank": 1,
+      "category": "디지털가전",
+      "score": 124,
+      "used_before": false
+    },
+    {
+      "keyword": "제습기",
+      "rank": 2,
+      "category": "디지털가전",
+      "score": 123,
+      "used_before": false
+    },
+    {
+      "keyword": "텀블러",
+      "rank": 2,
+      "category": "생활건강",
+      "score": 123,
+      "used_before": false
+    },
+    {
+      "keyword": "빨래건조대",
+      "rank": 3,
+      "category": "생활건강",
+      "score": 122,
+      "used_before": false
+    },
+    {
+      "keyword": "정수기",
+      "rank": 3,
+      "category": "디지털가전",
+      "score": 122,
+      "used_before": false
+    },
+    {
+      "keyword": "냉장고",
+      "rank": 4,
+      "category": "디지털가전",
+      "score": 121,
+      "used_before": false
+    },
+    {
+      "keyword": "식기건조대",
+      "rank": 4,
+      "category": "생활건강",
+      "score": 121,
+      "used_before": false
+    },
+    {
+      "keyword": "에어컨",
+      "rank": 5,
+      "category": "디지털가전",
+      "score": 120,
+      "used_before": false
+    },
+    {
+      "keyword": "안마의자",
+      "rank": 6,
+      "category": "생활건강",
+      "score": 119,
+      "used_before": false
+    },
+    {
+      "keyword": "음식물처리기",
+      "rank": 6,
+      "category": "디지털가전",
+      "score": 119,
+      "used_before": false
+    },
+    {
+      "keyword": "멀티탭",
+      "rank": 7,
+      "category": "생활건강",
+      "score": 118,
+      "used_before": false
+    },
+    {
+      "keyword": "창문형에어컨",
+      "rank": 7,
+      "category": "디지털가전",
+      "score": 118,
+      "used_before": false
+    },
+    {
+      "keyword": "냉감패드",
+      "rank": 8,
+      "category": "가구인테리어",
+      "score": 117,
+      "used_before": false
+    },
+    {
+      "keyword": "벽걸이에어컨",
+      "rank": 8,
+      "category": "디지털가전",
+      "score": 117,
+      "used_before": false
+    },
+    {
+      "keyword": "스타벅스텀블러",
+      "rank": 9,
+      "category": "생활건강",
+      "score": 116,
+      "used_before": false
+    },
+    {
+      "keyword": "여름이불",
+      "rank": 9,
+      "category": "가구인테리어",
+      "score": 116,
+      "used_before": false
+    },
+    {
+      "keyword": "캐리어냉난방기",
+      "rank": 9,
+      "category": "디지털가전",
+      "score": 116,
+      "used_before": false
+    },
+    {
+      "keyword": "모기장",
+      "rank": 10,
+      "category": "생활건강",
+      "score": 115,
+      "used_before": false
+    },
+    {
+      "keyword": "이동식에어컨",
+      "rank": 10,
+      "category": "디지털가전",
+      "score": 115,
+      "used_before": false
+    }
+  ],
+  "source": "https://datalab.naver.com/shoppingInsight/sCategory.naver"
+}

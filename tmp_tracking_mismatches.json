@@ -1,0 +1,38 @@
+{
+  "total_rows": 99,
+  "ok": 96,
+  "mismatches": [
+    {
+      "orderId": "6101700515777",
+      "recipient": "김민서",
+      "tracking": "462872829414",
+      "status": "배송지시",
+      "orderer": "김민서",
+      "tab": "배송지시",
+      "expected": "462872830652",
+      "current": "462872829414"
+    },
+    {
+      "orderId": "6101705897008",
+      "recipient": "이수민",
+      "tracking": "462872829672",
+      "status": "배송지시",
+      "orderer": "이수민",
+      "tab": "배송지시",
+      "expected": "462872831374",
+      "current": "462872829672"
+    },
+    {
+      "orderId": "1101706248138",
+      "recipient": "김하나",
+      "tracking": "462872829775",
+      "status": "배송지시",
+      "orderer": "김하나",
+      "tab": "배송지시",
+      "expected": "462872831061",
+      "current": "462872829775"
+    }
+  ],
+  "missing_in_excel_count": 0,
+  "missing_in_excel_sample": []
+}

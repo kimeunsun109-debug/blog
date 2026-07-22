@@ -10,6 +10,8 @@
 
 환경 변수 (선택):
   CDP_URL, BLOG_ID, DRAFT_TITLE, DRAFT_CONTENT, DRAFT_FILE
+  DRAFT_HTML — posts/*.html 경로 (제목·본문·이미지 자동 처리, 권장)
+  DRAFT_IMAGES — 쉼표 구분 이미지 파일명 (DRAFT_HTML 없을 때만)
   DRAFT_FILE 이 있으면 파일에서 제목/본문을 읽습니다.
   (첫 줄이 '# 제목' 형태면 제목으로, 나머지는 본문)
 """
@@ -18,6 +20,7 @@ from __future__ import annotations
 
 import json
 import os
+import subprocess
 import sys
 from pathlib import Path
 
@@ -25,6 +28,8 @@ from playwright.sync_api import Frame, Page, sync_playwright
 
 CDP = os.environ.get("CDP_URL", "http://127.0.0.1:9222").strip()
 BLOG_ID = os.environ.get("BLOG_ID", "hsrw1011").strip()
+ROOT = Path(__file__).resolve().parent
+SCRIPTS = ROOT / "scripts"
 
 DEFAULT_TITLE = "SuN 임시저장 테스트"
 DEFAULT_CONTENT = (
@@ -82,10 +87,14 @@ def _editor_root(page: Page) -> Page | Frame:
     # /postwrite 등 iframe 없이 렌더되는 경우
     if page.locator(".se-section-documentTitle, .se-title-text, .se-component").count():
         return page
-    # mainFrame 이름으로 폴백
+    # mainFrame 이름으로 폴백 (에디터 마크업이 로드된 경우만)
     named = page.frame(name="mainFrame")
     if named is not None:
-        return named
+        try:
+            if named.locator(".se-section-documentTitle, .se-title-text, .se-component").count():
+                return named
+        except Exception:
+            pass
     raise RuntimeError("SmartEditor frame not found (로그인·글쓰기 권한을 확인하세요)")
 
 
@@ -178,7 +187,7 @@ def _set_title(root: Page | Frame, title: str) -> dict:
             return (node && (node.innerText || node.textContent) || '').trim();
         }"""
     )
-    return {"ok": bool(current), "via": "keyboard", "current": current, "api": api}
+    return {"ok": current == title, "via": "keyboard", "current": current, "api": api}
 
 
 def _set_body(root: Page | Frame, content: str) -> dict:
@@ -197,11 +206,14 @@ def _set_body(root: Page | Frame, content: str) -> dict:
             try {
                 const ok = document.execCommand('insertText', false, text);
                 const body = document.querySelector('.se-content, .se-main-container');
+                const bodyText = ((body && body.innerText) || '').trim();
+                const snippet = text.trim().slice(0, 80);
                 return {
                     ok: !!ok,
                     via: 'insertText',
-                    preview: ((body && body.innerText) || '').trim().slice(0, 120),
-                    length: ((body && body.innerText) || '').trim().length,
+                    preview: bodyText.slice(0, 120),
+                    length: bodyText.length,
+                    matched: snippet.length > 0 && bodyText.includes(snippet),
                 };
             } catch (e) {
                 return { ok: false, error: String(e) };
@@ -209,7 +221,7 @@ def _set_body(root: Page | Frame, content: str) -> dict:
         }""",
         content,
     )
-    if inserted and inserted.get("ok") and inserted.get("length", 0) > 0:
+    if inserted and inserted.get("ok") and inserted.get("matched"):
         return inserted
 
     # 폴백: 줄 단위 키보드 입력
@@ -222,14 +234,20 @@ def _set_body(root: Page | Frame, content: str) -> dict:
             host.wait_for_timeout(80)
 
     preview = root.evaluate(
-        """() => {
+        """(text) => {
             const body = document.querySelector('.se-content, .se-main-container');
             const t = ((body && body.innerText) || '').trim();
-            return { preview: t.slice(0, 120), length: t.length };
-        }"""
+            const snippet = text.trim().slice(0, 80);
+            return {
+                preview: t.slice(0, 120),
+                length: t.length,
+                matched: snippet.length > 0 && t.includes(snippet),
+            };
+        }""",
+        content,
     )
     return {
-        "ok": (preview or {}).get("length", 0) > 0,
+        "ok": (preview or {}).get("matched", False),
         "via": "keyboard",
         "preview": (preview or {}).get("preview"),
         "length": (preview or {}).get("length", 0),
@@ -306,7 +324,40 @@ def _login_hint(page: Page) -> bool:
     return True
 
 
+def _run_html_draft(html_path: Path, image_names: list[str]) -> int:
+    """HTML + 이미지 임시저장은 scripts/naver_blog_automation.py 에 위임."""
+    cmd = [
+        sys.executable,
+        str(SCRIPTS / "naver_blog_automation.py"),
+        "--mode",
+        "draft",
+        "--html",
+        str(html_path),
+    ]
+    if image_names:
+        cmd.extend(["--images", ",".join(image_names)])
+    return subprocess.call(cmd, cwd=str(SCRIPTS))
+
+
 def main() -> int:
+    draft_html = os.environ.get("DRAFT_HTML", "").strip()
+    if draft_html:
+        html_path = Path(draft_html)
+        if not html_path.is_file():
+            print(
+                json.dumps(
+                    {"ok": False, "error": f"DRAFT_HTML not found: {html_path}"},
+                    ensure_ascii=False,
+                )
+            )
+            return 1
+        imgs = [
+            x.strip()
+            for x in os.environ.get("DRAFT_IMAGES", "").split(",")
+            if x.strip()
+        ]
+        return _run_html_draft(html_path, imgs)
+
     title, content = _load_post()
     url = _write_url(BLOG_ID)
 
@@ -332,10 +383,16 @@ def main() -> int:
             )
             return 1
 
-        # 에디터 로드 대기
+        # 에디터 로드 대기 (#mainFrame 노드만으로는 부족 — 내부 SmartEditor 마크업 필요)
         try:
-            page.wait_for_selector(
-                "#mainFrame, .se-component, .se-title-text",
+            page.wait_for_function(
+                """() => {
+                    const sel = '.se-component, .se-title-text, .se-section-documentTitle';
+                    if (document.querySelector(sel)) return true;
+                    const f = document.querySelector('#mainFrame');
+                    if (f && f.contentDocument && f.contentDocument.querySelector(sel)) return true;
+                    return false;
+                }""",
                 timeout=30000,
             )
         except Exception:
@@ -364,7 +421,7 @@ def main() -> int:
         body_result = _set_body(root, content)
         page.wait_for_timeout(800)
 
-        if not title_result.get("ok") and not title_result.get("current"):
+        if title_result.get("current") != title:
             print(
                 json.dumps(
                     {

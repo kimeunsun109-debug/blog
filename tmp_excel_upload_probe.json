@@ -1,0 +1,198 @@
+{
+  "overlay": [
+    {
+      "cls": "wing-main-header-wrap",
+      "text": "Coupang Wing\n판매자교육\n|\n온라인문의\n|\n도움말\n|\n3\n김은선\n님",
+      "inputs": [],
+      "buttons": [
+        "Coupang Wing",
+        "도움말"
+      ],
+      "links": [
+        "판매자교육 -> https://marketplace.coupang.com/mba?utm_source=wing_topfunnel&utm_medium=non_paid",
+        "온라인문의 -> https://wing.coupang.com/partner/qna/faq/list",
+        "[아이템위너 아님] 자동가격조정의 시작가격이 높은 상품 -> https://wing.coupang.com/tenants/seller-price-management/?searchInputValue=&searchInputType=KEYWORD&itemWinnerStatus=LOSE_NOT_SUPPRESSED&salesMethod=ALL&autoPriceStatus=AP_ON&salesStatus=ON_SALE&alarmStatus=ALL&listingDate.startDate=&listingDate.endDate=&searchPresets&isTopGMV&page=1&pageSize=20&sortingType=MY_VI_SALES_DESC&rf=ap_nudge_wing_bell_v1_B",
+        "쿠팡CS 미처리건 (1개월 이내) -> https://wing.coupang.com/tenants/cs/csinquiry?source=bell_notification",
+        "[노출제한] 상품검증을 통해 상품 노출 제한을 해제하기. -> https://wing.coupang.com/vendor-inventory/list?exposureStatus=FIX_TO_BOOST_V3&exposureStatuses=NON_VALID_VARIATION_V2",
+        "판매자정보 -> https://wing.coupang.com/tenants/wing-account/vendor/basicinfo",
+        "계정정보 -> https://wing.coupang.com/tenants/wing-account/vendor/account",
+        "담당자 관리 -> https://wing.coupang.com/tenants/wing-account/vendor/manager",
+        "비밀번호 변경 -> https://wing.coupang.com/tenants/wing-account/user/password/update",
+        "추가판매정보 -> https://wing.coupang.com/tenants/wing-account/vendor/salesinfo",
+        "판매자점수 -> https://wing.coupang.com/tenants/hermes/sellerrating/",
+        "배송달력 관리 -> https://wing.coupang.com/tenants/sfl-portal/vendor/calendar",
+        "SMS/이메일 수신관리 -> https://wing.coupang.com/tenants/hermes/seller/subscription",
+        "주소록/배송정보 관리 -> https://wing.coupang.com/tenants/sfl-portal/address/list"
+      ]
+    },
+    {
+      "cls": "wing-side-menu ps ps--active-y",
+      "text": "상품관리\n브랜드 관리\n판매 성장\n가격관리\n로켓그로스\n주문/배송\n배송 관리\n출고중지 요청\n반품 관리\n교환 관리\n주문조회\n문자 발송 내역\n정산\n셀러월렛 빠른정산\n문의/리뷰\n마이샵\n프로모션\n광고센터\n라이브 & 숏츠\n비즈니스 인사이트\n판매자정보\n공지사항\n온라인문의\n관련사이트\n쿠팡 마켓플레이스 \n쿠팡 로켓그로스 \n쿠팡광고 \n쿠팡 라이브 \n윤리경영제보 \n기타 서비스\n쿠팡 API \n모바일 앱 다운로드 \nDownload for Android Download for iOS",
+      "inputs": [],
+      "buttons": [],
+      "links": [
+        "상품관리 -> https://wing.coupang.com/tenants/sfl-portal/delivery/management#none",
+        " -> https://wing.coupang.com/tenants/seller-web/vendor-inventory/formV2",
+        " -> https://wing.coupang.com/tenants/seller-web/vendor-inventory/excel-upload/request",
+        " -> https://wing.coupang.com/tenants/seller-web/integrator-converter/user-info",
+        " -> https://wing.coupang.com/vendor-inventory/list",
+        " -> https://wing.coupang.com/tenants/hermes/compliance-center/",
+        " -> https://wing.coupang.com/tenants/seller-web/post-matching/page/inventory-list",
+        " -> https://wing.coupang.com/tenants/rfm/badge-management/main",
+        " -> https://wing.coupang.com/tenants/hermes/seller/notification",
+        "브랜드 관리 -> https://wing.coupang.com/front/seller-web/listing-seller-client/brand-management",
+        "판매 성장 -> https://wing.coupang.com/tenants/sfl-portal/delivery/management#none",
+        " -> https://wing.coupang.com/tenants/hermes/seller-growth/best",
+        "가격관리 -> https://wing.coupang.com/tenants/seller-price-management?rf=menu",
+        "로켓그로스 -> https://wing.coupang.com/tenants/sfl-portal/delivery/management#none",
+        " -> https://wing.coupang.com/tenants/rfm/rfm-home/view",
+        " -> https://wing.coupang.com/tenants/rfm-inventory/management/list",
+        " -> https://wing.coupang.com/tenants/rfm-inbound/inbound/list",
+        " -> https://wing.coupang.com/tenants/rfm/goldfish/vendor-return/mgt",
+        " -> https://wing.coupang.com/tenants/rfm/c-return/main",
+        " -> https://wing.coupang.com/tenants/rfm/bundle/registration",
+        " -> https://wing.coupang.com/tenants/rfm-ss/campaign/list",
+        "주문/배송 -> https://wing.coupang.com/tenants/sfl-portal/delivery/management#none",
+        "배송 관리 -> https://wing.coupang.com/tenants/sfl-portal/delivery/management",
+        "출고중지 요청 -> https://wing.coupang.com/tenants/sfl-portal/stop-shipment/list",
+        "반품 관리 -> https://wing.coupang.com/tenants/sfl-portal/return-delivery/list",
+        "교환 관리 -> https://wing.coupang.com/tenants/sfl-portal/exchange/list",
+        "주문조회 -> https://wing.coupang.com/tenants/sfl-portal/order/info",
+        "문자 발송 내역 -> https://wing.coupang.com/tenants/sfl-portal/sms-history/inquiry",
+        "정산 -> https://wing.coupang.com/tenants/sfl-portal/delivery/management#none",
+        " -> https://wing.coupang.com/tenants/rfm/settlements/home",
+        " -> https://wing.coupang.com/tenants/msf/wing/view/payment-report-view",
+        " -> https://wing.coupang.com/tenants/finance/wing/contentsurl/sales-report",
+        " -> https://sellerwallet.coupangpay.com/",
+        " -> https://wing.coupang.com/tenants/finance/wing/contentsurl/proportion-sales",
+        " -> https://wing.coupang.com/tenants/finance/wing/contentsurl/favorablefee/refund/list",
+        " -> https://wing.coupang.com/tenants/finance/wing/contentsurl/taxinvoice",
+        " -> https://wing.coupang.com/tenants/finance/wing/contentsurl/consignment/taxinvoice",
+        " -> https://wing.coupang.com/tenants/finance/wing/contentsurl/payments-pending",
+        " -> https://wing.coupang.com/tenants/msf/wing/view/additional-payment-report-view",
+        " -> https://wing.coupang.com/tenants/live/ui/livefee",
+        "셀러월렛 빠른정산 -> https://sellerwallet.coupangpay.com/",
+        "문의/리뷰 -> https://wing.coupang.com/tenants/sfl-portal/delivery/management#none",
+        " -> https://wing.coupang.com/tenants/cs/product/inquiries",
+        " -> https://wing.coupang.com/tenants/cs/csinquiry",
+        " -> https://wing.coupang.com/tenants/cs/product/review",
+        "마이샵 -> https://wing.coupang.com/tenants/sfl-portal/delivery/management#none",
+        " -> https://wing.coupang.com/tenants/store/#/store-setting",
+        " -> https://wing.coupang.com/tenants/store/#/page-setting",
+        " -> https://wing.coupang.com/tenants/store/#/benefit/create",
+        " -> https://wing.coupang.com/tenants/store/#/dashboard",
+        " -> https://wing.coupang.com/tenants/store#/brandzone",
+        " -> https://wing.coupang.com/tenants/store/#/btc",
+        "프로모션 -> https://wing.coupang.com/tenants/sfl-portal/delivery/management#none",
+        " -> https://wing.coupang.com/front/seller-promotion-platform/fep/targets",
+        " -> https://wing.coupang.com/front/seller-promotion-platform/sfc/coupon/coupons",
+        " -> https://wing.coupang.com/front/seller-promotion-platform/sfc/products",
+        "광고센터 -> https://advertising.coupang.com/relay/wing/home?from=WING_LNB",
+        "라이브 & 숏츠 -> https://wing.coupang.com/tenants/sfl-portal/delivery/management#none",
+        " -> https://wing.coupang.com/tenants/live/ui",
+        " -> https://wing.coupang.com/tenants/live/ui/data_report",
+        " -> https://wing.coupang.com/tenants/live/ui/marketplace/finder",
+        " -> https://wing.coupang.com/tenants/live/ui/video_manage",
+        " -> https://wing.coupang.com/tenants/live/ui/marketplace/choicelive/products",
+        " -> https://wing.coupang.com/tenants/live/ui/marketplace/sharedlive/newoffer",
+        " -> https://wing.coupang.com/tenants/live/ui/create_web/live",
+        " -> https://wing.coupang.com/tenants/live/ui/marketplace/offers",
+        " -> https://wing.coupang.com/tenants/live/ui/marketplace",
+        " -> https://wing.coupang.com/tenants/live/ui/vendor_profile",
+        " -> https://wing.coupang.com/tenants/live/ui/marketplace/faq",
+        "비즈니스 인사이트 -> https://wing.coupang.com/tenants/sfl-portal/delivery/management#none",
+        " -> https://wing.coupang.com/tenants/business-insight/sales-analysis",
+        " -> https://wing.coupang.com/tenants/business-insight/traffic-analysis",
+        " -> https://wing.coupang.com/tenants/business-insight/category-analysis",
+        "판매자정보 -> https://wing.coupang.com/tenants/sfl-portal/delivery/management#none",
+        " -> https://wing.coupang.com/tenants/wing-account/vendor/basicinfo",
+        " -> https://wing.coupang.com/tenants/wing-account/vendor/account",
+        " -> https://wing.coupang.com/tenants/wing-account/vendor/manager",
+        " -> https://wing.coupang.com/tenants/wing-account/user/password/update",
+        " -> https://wing.coupang.com/tenants/wing-account/vendor/salesinfo",
+        " -> https://wing.coupang.com/tenants/hermes/sellerrating/",
+        " -> https://wing.coupang.com/tenants/sfl-portal/vendor/calendar",
+        " -> https://wing.coupang.com/tenants/hermes/seller/subscription",
+        " -> https://wing.coupang.com/tenants/sfl-portal/address/list",
+        "공지사항 -> https://wing.coupang.com/tenants/wing-account/partner/notices",
+        "온라인문의 -> https://wing.coupang.com/partner/qna/faq/list",
+        "쿠팡 마켓플레이스 -> https://marketplace.coupang.com/",
+        "쿠팡 로켓그로스 -> https://marketplace.coupang.com/rocket-growth?utm_source=wing&utm_medium=leftbar&utm_id=RG",
+        "쿠팡광고 -> https://ads.coupang.com/?utm_source=wing&utm_medium=referral&utm_campaign=left_bar&auth=wing",
+        "쿠팡 라이브 -> https://live.coupang.com/",
+        "윤리경영제보 -> https://ethics.coupang.com/",
+        "쿠팡 API -> https://developers.coupangcorp.com/hc/ko",
+        "모바일 앱 다운로드 -> https://wing.coupang.com/tenants/sfl-portal/delivery/management#",
+        "Download for Android -> https://play.google.com/store/apps/details?id=com.coupang.wing",
+        "Download for iOS -> https://apps.apple.com/kr/app/id1569143887",
+        "로그아웃 -> "
+      ]
+    },
+    {
+      "cls": "wing-web-component",
+      "text": "엑셀 대량배송\n※ 엑셀 파일을 업로드 하세요.\n파일 업로드\t\n파일선택 등록하기\n다운로드 받은 엑셀 파일에서 발송처리 할 데이터 작성 후 등록해 주세요.\n엑셀 대량배송 작성가이드 \n등록 전에 한번 더 확인해 주세요.\n- 필수정보(번호, 주문번호, 택배사, 운송장번호, 분리배송Y/N)가 제대로 입력되었는지 확인해주세요.\n- 파일 형식은 XLSX 혹은 CSV 만 가능합니다.\n- 주문번호당 운송장번호 가 기입이 되어야 합니다.\n송장번호 수정은 ‘배송지시 ‘상태에서만 가능하며, 수정하실 목록만 업로드 바랍니다.\n배송정보가 기재된 엑셀파일 선택 후 하단 ‘등록하기’를 눌러 배송처리를 완료하세요.\n닫기",
+      "inputs": [
+        {
+          "tag": "INPUT",
+          "v": "",
+          "ph": "",
+          "type": "file",
+          "cls": "",
+          "accept": ".xlsx,.csv"
+        },
+        {
+          "tag": "INPUT",
+          "v": "",
+          "ph": "선택된 파일 없음",
+          "type": "text",
+          "cls": "selectedFileNameHolder",
+          "accept": ""
+        }
+      ],
+      "buttons": [
+        "파일선택",
+        "등록하기",
+        "엑셀 대량배송 작성가이드",
+        "닫기"
+      ],
+      "links": []
+    },
+    {
+      "cls": "wing-web-component",
+      "text": "선택물품 배송\n※ 등록 성공건의 경우 배송처리가 잘 반영되었는지 확인해주세요.\n※ 등록 실패건 있는 경우 실패 사유를 확인하신 후 재업로드 하세요.\n주문번호\t묶음배송번호\t실패 사유\n6101700515777\t710724581883919\t이미 저장된 송장번호가 있어, 송장번호 등록이 불가능합니다. (동일송장번호 업로드 조건 : 수취인정보 동일)",
+      "inputs": [],
+      "buttons": [],
+      "links": []
+    },
+    {
+      "cls": "",
+      "text": "페이지 별점을 주세요!\n현재 페이지에 대한 여러분의 피드백이 시스템 개선에 큰 도움이 됩니다.\n\n소중한 의견 감사합니다.\n\n* 보내주신 글에는 답변을 드리지 않습니다. 문의는 온라인문의 를 이용해주세요.\n\n닫기\n등록",
+      "inputs": [
+        {
+          "tag": "TEXTAREA",
+          "v": "",
+          "ph": "현재 페이지에 대한 피드백을 적어주세요.",
+          "type": "textarea",
+          "cls": "wing-top-help-rating-comment wing-layout-textarea",
+          "accept": ""
+        }
+      ],
+      "buttons": [
+        "닫기",
+        "등록"
+      ],
+      "links": [
+        "온라인문의 -> https://wing.coupang.com/partner/qna/faq/list"
+      ]
+    },
+    {
+      "cls": "",
+      "text": "페이지 별점주기",
+      "inputs": [],
+      "buttons": [
+        "페이지 별점주기"
+      ],
+      "links": []
+    }
+  ]
+}
