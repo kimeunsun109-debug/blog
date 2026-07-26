@@ -1,25 +1,39 @@
 {
-  "date": "2026-07-03",
+  "date": "2026-07-26",
   "items": [
     {
-      "title": "[KB국민은행] 제8회 FUTURE FINANCE A.I. CHALLENGE",
-      "org": "국민은행",
+      "title": "[울산광역시] AI 지역문제해결 창업경진대회",
+      "org": "울산광역시",
+      "deadline": "2026-08-07",
+      "url": "https://linkareer.com/activity/337848",
+      "source": "linkareer"
+    },
+    {
+      "title": "키친에이드 x 빠나나 AI 광고 챌린지",
+      "org": "키친에이드 / 빠나나AI",
+      "deadline": "2026-08-14",
+      "url": "https://linkareer.com/activity/337834",
+      "source": "linkareer"
+    },
+    {
+      "title": "[추가모집안내] 피지컬 AI 제조 AX 캠퍼스 1기",
+      "org": "KG ICT",
+      "deadline": "2026-06-26",
+      "url": "https://linkareer.com/activity/322111",
+      "source": "linkareer"
+    },
+    {
+      "title": "제2회 매일유업 대학생 AI 영상 공모전",
+      "org": "매일유업",
+      "deadline": "2026-08-17",
+      "url": "https://linkareer.com/activity/334947",
+      "source": "linkareer"
+    },
+    {
+      "title": "아이허브 AI 공모전",
+      "org": "아이허브",
       "deadline": "2026-08-03",
-      "url": "https://linkareer.com/activity/332933",
-      "source": "linkareer"
-    },
-    {
-      "title": "2026년 보훈 공공데이터·AI 활용 아이디어 공모전",
-      "org": "국가보훈부, 독립기념관, 보훈복지의료공단",
-      "deadline": "2026-07-31",
-      "url": "https://linkareer.com/activity/332857",
-      "source": "linkareer"
-    },
-    {
-      "title": "2026 CHAI 대학생 AI 광고 공모전",
-      "org": "차이커뮤니케이션",
-      "deadline": "2026-07-30",
-      "url": "https://linkareer.com/activity/329016",
+      "url": "https://linkareer.com/activity/332919",
       "source": "linkareer"
     },
     {
@@ -30,17 +44,10 @@
       "source": "linkareer"
     },
     {
-      "title": "[U+ x YouTube] 유쓰 AI 쇼츠 페스티벌",
-      "org": "LG유플러스",
-      "deadline": "2026-07-31",
-      "url": "https://linkareer.com/activity/326635",
-      "source": "linkareer"
-    },
-    {
-      "title": "미래에셋증권 제10회 AI페스티벌",
-      "org": "미래에셋증권",
-      "deadline": "2026-07-20",
-      "url": "https://linkareer.com/activity/331328",
+      "title": "NHN 게임 X AI 해커톤",
+      "org": "NHN",
+      "deadline": "2026-08-10",
+      "url": "https://linkareer.com/activity/334248",
       "source": "linkareer"
     }
   ]

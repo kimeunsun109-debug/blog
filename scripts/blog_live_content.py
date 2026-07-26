@@ -213,6 +213,21 @@ def fetch_open_ai_contests(min_items: int = 5) -> list[dict]:
                 seen.add(key)
                 items.append(it)
 
+    # 마감 지난 항목 제외（YYYY-MM-DD 형식만 엄격 필터）
+    today = date.today()
+    fresh: list[dict] = []
+    for it in items:
+        dl = str(it.get("deadline", "")).strip()
+        m = re.fullmatch(r"(\d{4})-(\d{2})-(\d{2})", dl)
+        if m:
+            try:
+                if date(int(m.group(1)), int(m.group(2)), int(m.group(3))) < today:
+                    continue
+            except Exception:
+                pass
+        fresh.append(it)
+    items = fresh or items
+
     if items:
         _save_cache(items[:15])
     return items[:15]

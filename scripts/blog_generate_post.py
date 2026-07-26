@@ -36,6 +36,7 @@ from blog_post_quality import infer_image_mode, validate_quality
 from blog_live_content import inject_dynamic_blocks
 from blog_posts_templates_1_4 import POSTS_DB_1_4
 from blog_posts_templates_7_14 import POSTS_DB_7_14
+from blog_posts_templates_20_21 import POSTS_DB_20_21
 from blog_seo_engine import build_seo_bundle, update_site_artifacts, wrap_post_html
 from blog_search_collector import (
     collect_search_results,
@@ -388,6 +389,7 @@ AI는 편하지만, <b>데이터는 내가 관리</b>해야 해요. 약관이 �
 }
 POSTS_DB.update(POSTS_DB_1_4)
 POSTS_DB.update(POSTS_DB_7_14)
+POSTS_DB.update(POSTS_DB_20_21)
 
 
 def load_used() -> set[int]:

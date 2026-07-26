@@ -33,12 +33,20 @@ def infer_requirements(raw_title: str) -> IdeaRequirements:
     req = IdeaRequirements(hints=hints)
 
     if re.search(r"공모전|챌린지|해커톤", title) and re.search(
-        r"뭐가|있지|정리|목록|응모\s*할", title
+        r"뭐가|있지|정리|목록|응모\s*할|팩트", title
     ):
         req.post_type = "current_list"
         req.must_sections = ["현재 응모 가능", "공모전 목록"]
         req.must_keywords = ["마감"]
         req.dynamic_blocks = ["ai_contests"]
+        req.min_list_items = 5
+
+    elif re.search(r"체험단", title) and re.search(
+        r"정리|목록|신청|모집|마감", title
+    ):
+        req.post_type = "current_list"
+        req.must_sections = ["체험단", "마감"]
+        req.must_keywords = ["마감", "체험단"]
         req.min_list_items = 5
 
     elif re.search(r"후기|써\s*봤|사용해\s*보", title):

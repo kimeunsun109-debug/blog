@@ -30,6 +30,13 @@ powershell -ExecutionPolicy Bypass -File scripts\install_blog_daily_task.ps1
 4. **IT 이웃** — 댓글 + 공감(하트) (`visit-it-all`)
 5. **이웃신청** — 10명 (`apply --limit 10`)
 
+## 답글 추가 스케줄（하루 3회）
+- Windows 작업 스케줄러: `SuN_Blog_Reply_12` / `SuN_Blog_Reply_18` / `SuN_Blog_Reply_21`
+- 실행: `scripts/run_blog_reply.bat` → `reply-commenters --limit 15`
+- 시각: 매일 **12:00 / 18:00 / 21:00**
+- 로그: `logs/reply_schedule.log`
+- 재등록: `powershell -ExecutionPolicy Bypass -File scripts\install_blog_reply_tasks.ps1`
+
 ## 말투·이미지 (2026-07 업데이트)
 - 친근 대화체 + ㅋㅋ/헐/대박 등 사람 말투
 - 중요문장 = 굵게+파란색 (「」 기호 안 씀)
