@@ -30,7 +30,7 @@ def parse_idea_title(raw: str) -> tuple[str, list[str]]:
 def infer_requirements(raw_title: str) -> IdeaRequirements:
     title, hints = parse_idea_title(raw_title)
     t = title.lower()
-    req = IdeaRequirements(hints=hints)
+    req = IdeaRequirements(hints=list(hints))
 
     if re.search(r"공모전|챌린지|해커톤", title) and re.search(
         r"뭐가|있지|정리|목록|응모\s*할|팩트", title
@@ -88,7 +88,6 @@ def infer_requirements(raw_title: str) -> IdeaRequirements:
             req.require_cons = True
             if "단점" not in req.must_sections:
                 req.must_sections.append("단점")
-        req.hints.append(hint)
 
     return req
 

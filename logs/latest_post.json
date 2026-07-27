@@ -1,10 +1,11 @@
 {
-  "date": "2026-07-26",
+  "date": "2026-07-27",
   "mode": "dual",
   "posts": [
     {
-      "type": "idea",
-      "html": "C:\\Users\\user\\OneDrive\\Desktop\\blog\\posts\\2026-07-26_20_AI공모전_마감_링크정리_임시저장용.html",
+      "type": "contest",
+      "idea_id": 20,
+      "html": "/workspace/posts/2026-07-27_20_AI공모전_마감_링크정리_임시저장용.html",
       "images": [
         "blog_contest_01_hero.png",
         "blog_contest_02_list.png",
@@ -12,11 +13,36 @@
         "blog_contest_04_tip.png",
         "blog_contest_05_compare.png",
         "blog_contest_06_closing.png"
-      ]
+      ],
+      "seo": {
+        "seo_title": "요즘 응모할 만한 AI 공모전 정리 — 마감·링크 팩트체크",
+        "meta_description": "안녕하세요~가전덕후 SuN 입니다 😊 요즘 AI 공모전 뭐 있지? 검색하다 보면 마감 지난 글이 너무 많아요. 헐… 오늘은 지금 응모 가능한 AI 관련 공모전 만 골라서, 마감일·공식 링크 까지 팩트체크한 버전으로 정리해볼게요. (일정·상금·자격은 바뀔 수 있으니, 클릭 전에...",
+        "slug": "ai공모전_마감_링크정리",
+        "focus_keyword": "AI공모전",
+        "lsi_keywords": [
+          "AI공모전",
+          "공모전",
+          "대외활동",
+          "링커리어",
+          "위비티",
+          "가전덕후",
+          "실사용",
+          "비교"
+        ],
+        "long_tail_keywords": [
+          "AI공모전 왜 필요할까",
+          "AI공모전 장단점 정리",
+          "AI공모전 구매 전 체크리스트",
+          "AI공모전 실제 사용 후기"
+        ],
+        "faq_count": 3,
+        "reading_time_min": 7
+      }
     },
     {
-      "type": "idea",
-      "html": "C:\\Users\\user\\OneDrive\\Desktop\\blog\\posts\\2026-07-26_21_IT가전_체험단_마감정리_임시저장용.html",
+      "type": "experience",
+      "idea_id": 21,
+      "html": "/workspace/posts/2026-07-27_21_IT가전_체험단_마감정리_임시저장용.html",
       "images": [
         "blog_exp_01_hero.png",
         "blog_exp_02_list.png",
@@ -24,10 +50,35 @@
         "blog_exp_04_tip.png",
         "blog_exp_05_review.png",
         "blog_exp_06_closing.png"
-      ]
+      ],
+      "seo": {
+        "seo_title": "지금 신청 가능한 IT·가전 체험단 — 마감·링크 정리（다나와）",
+        "meta_description": "안녕하세요~가전덕후 SuN 입니다 😊 맛집 체험단만 있는 줄 알았는데, IT·PC·모니터 체험단 도 은근히 돌아가더라고요. 오늘은 다나와 체험단 기준으로, 2026-07-26에 직접 확인한 모집 중 목록을 마감일·링크랑 같이 정리해볼게요. (상태는 실시간으로 바뀌니, 신청 직전...",
+        "slug": "it가전_체험단_마감정리",
+        "focus_keyword": "체험단",
+        "lsi_keywords": [
+          "체험단",
+          "다나와체험단",
+          "모니터체험단",
+          "RAM체험단",
+          "IT체험단",
+          "가전덕후",
+          "실사용",
+          "비교"
+        ],
+        "long_tail_keywords": [
+          "체험단 왜 필요할까",
+          "체험단 장단점 정리",
+          "체험단 구매 전 체크리스트",
+          "체험단 실제 사용 후기"
+        ],
+        "faq_count": 3,
+        "reading_time_min": 5
+      }
     }
   ],
-  "html": "C:\\Users\\user\\OneDrive\\Desktop\\blog\\posts\\2026-07-26_21_IT가전_체험단_마감정리_임시저장용.html",
+  "idea_id": 21,
+  "html": "/workspace/posts/2026-07-27_21_IT가전_체험단_마감정리_임시저장용.html",
   "images": [
     "blog_exp_01_hero.png",
     "blog_exp_02_list.png",
@@ -35,5 +86,31 @@
     "blog_exp_04_tip.png",
     "blog_exp_05_review.png",
     "blog_exp_06_closing.png"
-  ]
+  ],
+  "seo": {
+    "seo_title": "지금 신청 가능한 IT·가전 체험단 — 마감·링크 정리（다나와）",
+    "meta_description": "안녕하세요~가전덕후 SuN 입니다 😊 맛집 체험단만 있는 줄 알았는데, IT·PC·모니터 체험단 도 은근히 돌아가더라고요. 오늘은 다나와 체험단 기준으로, 2026-07-26에 직접 확인한 모집 중 목록을 마감일·링크랑 같이 정리해볼게요. (상태는 실시간으로 바뀌니, 신청 직전...",
+    "slug": "it가전_체험단_마감정리",
+    "focus_keyword": "체험단",
+    "lsi_keywords": [
+      "체험단",
+      "다나와체험단",
+      "모니터체험단",
+      "RAM체험단",
+      "IT체험단",
+      "가전덕후",
+      "실사용",
+      "비교"
+    ],
+    "long_tail_keywords": [
+      "체험단 왜 필요할까",
+      "체험단 장단점 정리",
+      "체험단 구매 전 체크리스트",
+      "체험단 실제 사용 후기"
+    ],
+    "faq_count": 3,
+    "reading_time_min": 5
+  },
+  "search_analysis": null,
+  "keyword": null
 }
