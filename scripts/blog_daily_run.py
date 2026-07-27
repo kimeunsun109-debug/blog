@@ -103,7 +103,7 @@ def load_latest_post() -> tuple[Path | None, list[str]]:
 
 
 def load_posts_for_draft() -> list[dict]:
-    """오늘 생성된 글 목록 (dual이면 트렌드+아이디어 2편)."""
+    """오늘 생성된 글 목록 (dual이면 공모전+체험단 2편)."""
     meta = LOGS / "latest_post.json"
     out: list[dict] = []
     if meta.exists():
