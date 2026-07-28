@@ -57,7 +57,8 @@ powershell -ExecutionPolicy Bypass -File scripts\install_blog_daily_task.ps1
 ## Chrome
 - 네이버 자동화: 포트 9222, 프로필 `%LOCALAPPDATA%\naver-blog-chrome-debug`
 - AI 이미지: 포트 9223, 프로필 `%LOCALAPPDATA%\ai-image-chrome-debug`
-
+- 이미지 퀄리티 이상하면: `scripts\start_chrome_for_ai_images.bat`로 로그인 후 `scripts\regen_draft_images.bat`
+- `.env` 의 `BLOG_IMAGE_PROVIDER=web` 유지 (저품질 폴백 사용 금지)
 ## 주의
 - 글 **발행은 하지 않음** (`BLOG_POST_MODE=draft` 유지)
 - 네이버 에디터 **임시저장 자동 실행** — `posts/` HTML + `images/` 를 에디터에 넣고 저장

@@ -130,6 +130,8 @@ def save_used(used: set[int]) -> None:
 
 
 def make_images_for_spec(spec: dict, *, force: bool = False) -> list[str]:
+    from blog_image import is_acceptable_blog_image
+
     img_names: list[str] = []
     default_mode = spec.get("image_mode")
     title = spec.get("title", "")
@@ -148,10 +150,12 @@ def make_images_for_spec(spec: dict, *, force: bool = False) -> list[str]:
             explicit = default_mode
         mode = infer_image_mode(title=title, prompt=prompt, explicit=explicit)
         path = IMAGES / fname
-        if (not force) and path.exists() and path.stat().st_size > 20000:
+        if (not force) and is_acceptable_blog_image(path):
             print(f"[이미지] 재사용: {fname} ({mode})")
             img_names.append(fname)
             continue
+        if path.exists() and not force:
+            print(f"[이미지] 저품질/미달 파일 재생성: {fname} ({path.stat().st_size} bytes)")
         print(f"[이미지] 모드={mode} → {fname}")
         ok = create_blog_image(prompt, path, style=style, shot=shot, image_mode=mode)
         if not ok:

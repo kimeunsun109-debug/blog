@@ -28,13 +28,15 @@ HUMAN_VOICE_PATTERNS = [
     r"대박",
 ]
 
-# 아이폰으로 찍은 듯한 리얼 스냅 (흔한 AI 스튜디오컷 금지)
+# 아이폰으로 찍은 듯한 리얼 스냅 (흔한 AI 스튜디오컷·저품질 폴백 금지)
 IPHONE_REAL_SUFFIX = (
     "authentic candid photo as if shot on iPhone 15 Pro by a regular person, "
     "slightly imperfect framing, mild phone-camera noise, natural mixed lighting, "
     "real lived-in Korean apartment, everyday mess allowed, spontaneous snapshot vibe, "
+    "sharp subject focus, natural skin and materials, high detail, "
     "NOT studio lighting, NOT stock photo, NOT CGI, NOT plastic skin, NOT oversaturated HDR, "
-    "NOT perfect symmetry, no text, no watermark, no logo, no UI overlay, 16:9 landscape"
+    "NOT perfect symmetry, NOT illustration, NOT 3D render, NOT low-res AI artifact, "
+    "no text, no watermark, no logo, no UI overlay, 16:9 landscape"
 )
 
 # 추상·미래·개념 글용 — 맥락 있는 곰돌이 캐릭터
