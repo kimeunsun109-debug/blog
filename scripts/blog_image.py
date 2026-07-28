@@ -35,6 +35,37 @@ GEMINI_API_KEY = (
     or os.getenv("GOOGLE_AI_API_KEY", "").strip()
 )
 IMAGE_PROVIDER = os.getenv("BLOG_IMAGE_PROVIDER", "web").strip().lower()
+
+# 저품질 폴백 제공자는 블로그에 쓰지 않음 → Gemini/ChatGPT 웹(또는 API) 강제
+_BAD_PROVIDERS = {"pollinations", "polli", "sana", "freeimage"}
+if IMAGE_PROVIDER in _BAD_PROVIDERS:
+    print(f"[이미지] 경고: BLOG_IMAGE_PROVIDER={IMAGE_PROVIDER} 는 품질이 낮아 web(Gemini/ChatGPT)로 전환합니다")
+    IMAGE_PROVIDER = "web"
+ALLOW_LOW_QUALITY_FALLBACK = os.getenv("BLOG_IMAGE_ALLOW_LOW_QUALITY", "").strip().lower() in (
+    "1", "true", "yes",
+)
+MIN_IMAGE_BYTES = int(os.getenv("BLOG_IMAGE_MIN_BYTES", "120000"))
+
+
+def is_acceptable_blog_image(path: Path, *, min_bytes: int | None = None) -> bool:
+    """저품질(폴백·미리보기) 이미지는 재사용하지 않음."""
+    min_b = MIN_IMAGE_BYTES if min_bytes is None else min_bytes
+    try:
+        if not path.exists() or path.stat().st_size < min_b:
+            return False
+        head = path.read_bytes()[:256]
+        # sana / pollinations EXIF manufacturer 흔적
+        if b"sana" in head.lower():
+            return False
+        # 너무 작은 해상도 JPEG는 보통 저품질 폴백
+        if head[:3] == b"\xff\xd8\xff":
+            # SOF0/SOF2에서 크기 추정은 생략 — 용량으로 충분
+            pass
+        return True
+    except Exception:
+        return False
+
+
 GEMINI_MODEL = os.getenv(
     "BLOG_IMAGE_GEMINI_MODEL", "gemini-2.5-flash-image"
 ).strip()
@@ -263,14 +294,20 @@ def _via_web(prompt: str, path: Path) -> bool:
 
 
 def _provider_chain() -> list:
+    """Gemini/ChatGPT 웹 또는 공식 API만. 저품질 폴백은 명시적 허용 시에만."""
     web = _via_web
     gemini_api = _via_gemini
     openai_api = _via_openai
     pexels = _via_pexels
-    polli = _via_pollinations
 
     if IMAGE_PROVIDER in ("web", "browser", "gemini_web", "chatgpt_web"):
-        return [web]
+        # 웹 실패 시 API 키가 있으면 보조
+        chain = [web]
+        if GEMINI_API_KEY:
+            chain.append(gemini_api)
+        if OPENAI_API_KEY:
+            chain.append(openai_api)
+        return chain
     if IMAGE_PROVIDER in ("gemini_api", "google_ai"):
         return [gemini_api, openai_api, web]
     if IMAGE_PROVIDER in ("openai_api", "dalle"):
@@ -278,21 +315,30 @@ def _provider_chain() -> list:
     if IMAGE_PROVIDER == "pexels":
         return [pexels, web]
     if IMAGE_PROVIDER == "pollinations":
-        return [polli, web]
-    # auto: 웹 계정 있으면 웹 우선, 없으면 API
-    chain = []
-    if HAS_WEB_CREDS or IMAGE_PROVIDER == "auto":
-        chain.append(web)
+        if ALLOW_LOW_QUALITY_FALLBACK:
+            return [_via_pollinations, web]
+        print("[이미지] pollinations 요청이지만 차단됨 — web으로 전환")
+        return [web, gemini_api, openai_api]
+
+    # auto / 기타: 웹 → Gemini API → OpenAI API
+    chain = [web]
     if GEMINI_API_KEY:
         chain.append(gemini_api)
     if OPENAI_API_KEY:
         chain.append(openai_api)
-    if PEXELS_API_KEY:
-        chain.append(pexels)
-    if not chain:
-        print("[이미지] 웹 계정(GEMINI_ID/OPENAI_ID) 또는 API 키가 없습니다.")
-        chain.append(polli)
-    return chain
+    if not HAS_WEB_CREDS and not GEMINI_API_KEY and not OPENAI_API_KEY:
+        print("[이미지] GEMINI/ChatGPT 웹 계정 또는 API 키가 필요합니다. (.env 의 GEMINI_ID/OPENAI_ID 또는 *_API_KEY)")
+        if ALLOW_LOW_QUALITY_FALLBACK:
+            chain.append(_via_pollinations)
+    # 중복 제거
+    seen = set()
+    out = []
+    for fn in chain:
+        if fn not in seen:
+            seen.add(fn)
+            out.append(fn)
+    return out
+
 
 
 def create_blog_image(
@@ -330,14 +376,14 @@ def create_blog_image(
 
     for fn in _provider_chain():
         if fn(full_prompt, path):
-            if path.exists() and path.stat().st_size > 20000:
+            if path.exists() and path.stat().st_size >= MIN_IMAGE_BYTES:
                 print(f"[이미지] 완료: {path.name}")
                 return True
             print(f"[이미지] 파일이 너무 작음 — 다음 제공자 시도: {path.name}")
         time.sleep(1)
 
-    if IMAGE_PROVIDER in ("web", "browser", "gemini_web", "chatgpt_web", "auto"):
-        print(f"[이미지] 웹 생성 실패 — 일러스트 폴백 생략: {path.name}")
-        return False
-
-    return _via_pil_illustration(full_prompt, path)
+    print(f"[이미지] Gemini/ChatGPT 생성 실패 — 저품질 폴백 생략: {path.name}")
+    print("[이미지] 확인: scripts/start_chrome_for_ai_images.bat 실행 후 Gemini/ChatGPT 로그인, .env 의 BLOG_IMAGE_PROVIDER=web")
+    if ALLOW_LOW_QUALITY_FALLBACK:
+        return _via_pil_illustration(full_prompt, path)
+    return False
