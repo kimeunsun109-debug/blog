@@ -1,0 +1,47 @@
+SuN 블로그 글 작성 — 모델 고정 (Sonnet)
+=====================================
+
+## 왜 필요한가
+같은 아이디어라도 **작성 모델이 바뀌면 말투·밀도·퀄리티가 완전히 달라집니다.**
+그래서 블로그 **본문·템플릿 작성은 Claude Sonnet으로 고정**합니다.
+
+## 권장 모델
+- **Claude 4.6 Sonnet (Thinking)** ← 글 쓸 때 이것만
+- Cursor UI / Automation 모델 목록에서 Sonnet이 보이면 Thinking 버전 우선
+
+(말씀하신 「sonnet5」에 해당하는 실사용 고정값은 위 Sonnet입니다.
+ Cursor에 별도 「Sonnet 5」 슬롯이 있으면 그 Sonnet을 고르세요.)
+
+## 어디에 고정하나
+
+### 1) Cursor Automation (스케줄·트리거로 글 쓰기)
+1. https://cursor.com/automations 열기
+2. 해당 Automation 편집
+3. **Model** 을 `Claude 4.6 Sonnet (Thinking)` 으로 선택 후 저장
+4. 프롬프트에 예: 「블로그 본문은 data/글작성_필수규칙.txt 준수. 모델은 Sonnet만.」
+
+### 2) Cursor Cloud Agent (에이전트에 「글 써줘」)
+1. https://cursor.com/agents 에서 새 에이전트 만들 때
+2. **모델 드롭다운에서 Sonnet을 직접 선택** (기본값이 Composer/다른 모델이면 반드시 변경)
+3. 참고: Cloud Agent 「기본 모델」설정이 새 실행에 안 먹는 경우가 있어, **매번 확인**하는 게 안전합니다.
+
+### 3) 이 저장소 규칙 (이미 추가됨)
+- `.cursor/rules/blog-writing-sonnet.mdc` — 에이전트에게 Sonnet 고정 지시
+- `data/blog_writer_model.json` — 권장 모델 ID 목록
+- `AGENTS.md` — Cloud Agent 안내
+
+## 일일 자동 스크립트와의 관계
+`blog_generate_post.py --dual` 은 **이미 저장된 템플릿을 HTML로 렌더**합니다.
+→ 스케줄러가 돌 때 LLM 모델을 고르지 않습니다.
+
+**새 글을 AI로 쓰는 작업**(아이디어→템플릿/본문)만 Sonnet으로 하세요.
+템플릿이 한번 Sonnet 퀄리티로 들어가면, 이후 dual 렌더는 그 퀄리티를 유지합니다.
+
+## 하지 말 것
+- Composer / GPT / Gemini / Auto 로 블로그 본문·템플릿 작성
+- 이미지용 Gemini/ChatGPT 와 본문 작성 모델을 혼동하기 (이미지는 웹 이미지 생성기, 본문은 Sonnet)
+
+## 체크리스트 (글 쓰기 전)
+- [ ] Agent/Automation 모델 = Claude Sonnet (Thinking)
+- [ ] `글작성_필수규칙.txt` / `블로그_품질_가이드.md` 읽음
+- [ ] 이미지 생성은 별도 (`BLOG_IMAGE_PROVIDER=web`)

@@ -1,0 +1,17 @@
+---
+description: SuN 블로그 본문·템플릿 작성은 Claude Sonnet 고정
+alwaysApply: true
+---
+
+# 블로그 글 작성 — 모델 고정
+
+이 저장소에서 **네이버 블로그 본문 / POSTS_DB 템플릿 / 아이디어 글을 새로 쓰거나 크게 고칠 때**:
+
+1. **반드시 Claude Sonnet 계열**을 사용한다.
+   - 권장: **Claude 4.6 Sonnet (Thinking)** (`claude-4.6-sonnet-thinking` / `claude-4.6-sonnet-high-thinking`)
+   - Composer / GPT / Gemini / Auto 로 본문을 쓰지 않는다.
+2. 일일 스크립트 `blog_generate_post.py --dual` 은 템플릿 렌더만 한다. **새 글을 AI로 쓸 때는** Cursor Agent·Automation 모델 선택기에서 Sonnet을 고른 뒤 진행한다.
+3. 말투·품질은 `data/글작성_필수규칙.txt`, `data/블로그_품질_가이드.md` 를 따른다.
+4. 이미지 생성은 Gemini/ChatGPT 웹(`BLOG_IMAGE_PROVIDER=web`) — 본문 작성 모델과 별개.
+
+상세: `data/글작성_모델설정.txt`
