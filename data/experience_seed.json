@@ -1,7 +1,14 @@
 {
-  "note": "다나와 체험단 등 직접 확인한 모집. 마감·링크는 작성일 기준 재확인.",
+  "note": "다나와 체험단 — 이전 글(Apacer·WIZMAX·뷰피니티·MSI 보드)과 겹치지 않는 신규 진행중만. 마감·링크는 작성일 기준 재확인.",
   "checked_at": "2026-07-29",
   "source": "https://event.danawa.com/experience/lists",
+  "excluded_already_posted": [
+    "Apacer DDR5-6000 CL38 NOX",
+    "마이크로닉스 WIZMAX 샤인",
+    "삼성전자 뷰피니티 S7 LS32H710",
+    "MSI MPG X870E",
+    "MSI MAG Z890"
+  ],
   "items": [
     {
       "title": "MSI MPG A1000GS II 80PLUS골드 풀모듈러 ATX3.1 파워 체험단",
@@ -9,6 +16,7 @@
       "deadline": "2026-08-05",
       "announce": "2026-08-06",
       "period": "2026.07.29~2026.08.05",
+      "review_period": "2026.08.07~2026.08.19",
       "url": "https://event.danawa.com/experience/lists",
       "category": "컴퓨터",
       "status": "진행중"
@@ -19,6 +27,7 @@
       "deadline": "2026-08-05",
       "announce": "2026-08-06",
       "period": "2026.07.29~2026.08.05",
+      "review_period": "2026.08.07~2026.08.19",
       "url": "https://event.danawa.com/experience/lists",
       "category": "컴퓨터",
       "status": "진행중"
@@ -29,28 +38,9 @@
       "deadline": "2026-08-04",
       "announce": "2026-08-05",
       "period": "2026.07.29~2026.08.04",
+      "review_period": "2026.08.06~2026.08.20",
       "url": "https://event.danawa.com/experience/lists",
       "category": "모바일",
-      "status": "진행중"
-    },
-    {
-      "title": "Apacer DDR5-6000 CL38 NOX 패키지 (32GB(16Gx2)) RAM 체험단",
-      "org": "서린씨앤아이",
-      "deadline": "2026-07-31",
-      "announce": "2026-08-05",
-      "period": "2026.07.24~2026.07.31",
-      "url": "https://event.danawa.com/experience/lists",
-      "category": "컴퓨터",
-      "status": "진행중"
-    },
-    {
-      "title": "마이크로닉스 WIZMAX 샤인 케이스 체험단",
-      "org": "한미마이크로닉스",
-      "deadline": "2026-08-04",
-      "announce": "2026-08-06",
-      "period": "2026.07.21~2026.08.04",
-      "url": "https://event.danawa.com/experience/lists",
-      "category": "컴퓨터",
       "status": "진행중"
     }
   ]

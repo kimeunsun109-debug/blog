@@ -147,154 +147,167 @@ AI 공모전은 「많이」보다 <b>마감·자격·제출형식</b>이 맞는
 """,
     },
     21: {
-        "title": "지금 신청 가능한 IT·가전 체험단 — 마감·링크 정리（다나와）",
-        "slug": "IT가전_체험단_마감정리",
+        "title": "오늘 새로 열린 IT 체험단 3종 — MSI 파워·젠하이저 헤드폰（다나와）",
+        "slug": "MSI파워_젠하이저_체험단_신규",
         "image_mode": "iphone_real",
         "images": [
             {
                 "file": "blog_exp_01_hero.png",
-                "alt": "체험단 모니터",
-                "prompt": "Samsung monitor box and unboxing on wooden desk Korean apartment, candid iPhone photo soft daylight",
+                "alt": "파워·헤드폰 체험",
+                "prompt": "PC power supply box and studio headphones on wooden desk Korean apartment, candid iPhone photo soft daylight",
                 "shot": "hero",
             },
             {
                 "file": "blog_exp_02_list.png",
-                "alt": "체험단 목록",
-                "prompt": "person browsing laptop event page for product experience campaign, coffee mug phone photo",
+                "alt": "신규 체험단 목록",
+                "prompt": "person scrolling new product experience campaign list on laptop, coffee mug phone photo",
                 "shot": "use",
             },
             {
                 "file": "blog_exp_03_pc.png",
-                "alt": "PC 부품",
-                "prompt": "RAM sticks motherboard cooler parts on anti-static mat, messy desk candid phone snap",
+                "alt": "파워서플라이",
+                "prompt": "modular ATX power supply unit cables on anti-static mat, messy PC build desk candid phone snap",
                 "shot": "detail",
             },
             {
                 "file": "blog_exp_04_tip.png",
-                "alt": "신청 팁",
-                "prompt": "hands filling online form on smartphone for product reviewer campaign, sofa evening lamp",
+                "alt": "헤드폰 체험",
+                "prompt": "person trying over-ear headphones at home desk with laptop playlist, sofa evening lamp",
                 "shot": "lifestyle",
             },
             {
                 "file": "blog_exp_05_review.png",
                 "alt": "사용기 작성",
-                "prompt": "laptop showing blog draft review with product on desk, notebook checklist lived-in home",
+                "prompt": "laptop showing blog draft review with headphones and PSU box on desk, notebook checklist",
                 "shot": "compare",
             },
             {
                 "file": "blog_exp_06_closing.png",
-                "alt": "당첨 후",
-                "prompt": "person smiling holding new monitor packaging at home entrance, warm night phone photo",
+                "alt": "신청 후",
+                "prompt": "person smiling checking phone notification about event winner at home entrance, warm night phone photo",
                 "shot": "closing",
             },
         ],
-        "tags": "#체험단 #다나와체험단 #파워서플라이체험단 #헤드폰체험단 #RAM체험단 #IT체험단 #가전덕후 #SuN #리뷰어모집",
+        "tags": "#체험단 #다나와체험단 #MSI파워체험단 #젠하이저체험단 #헤드폰체험단 #파워서플라이 #IT체험단 #가전덕후 #SuN #리뷰어모집",
         "must_include": {"must_keywords": ["마감", "체험단"], "min_list_items": 5},
         "html": """
 <p style="{body}">
 안녕하세요~가전덕후 SuN 입니다 😊<br><br>
-맛집 체험단만 있는 줄 알았는데, <b style="color:#2B6DE5;">IT·PC·헤드폰 체험단</b>도 은근히 돌아가더라고요.<br>
-오늘은 <a href="https://event.danawa.com/experience/lists" target="_blank" rel="noopener">다나와 체험단</a> 기준으로, <b>2026-07-29에 직접 확인한</b> <b>진행중</b> 목록만 마감일·링크랑 같이 정리해볼게요.<br>
-(상태는 실시간으로 바뀌니, 신청 직전 목록 페이지를 다시 열어보세요!)
+지난번에 RAM·케이스·모니터·메인보드 체험단은 이미 정리했잖아요.<br>
+오늘은 <b style="color:#2B6DE5;">7월 29일부터 새로 접수 열린</b> 건만 골라봤어요.<br>
+<a href="https://event.danawa.com/experience/lists" target="_blank" rel="noopener">다나와 체험단</a> 기준, <b>MSI 1000W 파워 2종 + 젠하이저 HD 480 PRO</b> 입니다.<br>
+（이미 다룬 Apacer·WIZMAX·뷰피니티·MSI 보드는 이번 글에서 뺐어요!）
 </p>
 
 <p style="text-align:center; margin:24px 0;">
-<img src="blog_exp_01_hero.png" alt="체험단 모니터" style="max-width:100%; border-radius:12px;" />
+<img src="blog_exp_01_hero.png" alt="파워·헤드폰" style="max-width:100%; border-radius:12px;" />
 </p>
 
-<p style="{sub}">📋 지금 모집 중 — IT 체험단（사실확인）</p>
+<p style="{sub}">📋 오늘 신규 오픈 — 3건（사실확인）</p>
 <div style="{box}">
 출처: <a href="https://event.danawa.com/experience/lists" target="_blank" rel="noopener">event.danawa.com/experience/lists</a>（확인일 2026-07-29）<br><br>
 <b>1. MSI MPG A1000GS II 80PLUS골드 풀모듈러 ATX3.1 파워 체험단</b>（MSI）<br>
-📅 응모: 2026.07.29~08.05 / 발표: 2026.08.06 / 사용기: 08.07~08.19<br><br>
+📅 응모: 2026.07.29~08.05 / 발표: 08.06 / 사용기: 08.07~08.19<br>
+키워드: MPG 라인, ATX3.1, 풀모듈러, 1000W<br><br>
 <b>2. MSI MAG A1000GLS 80PLUS골드 풀모듈러 ATX3.1 파워 체험단</b>（MSI）<br>
-📅 응모: 2026.07.29~08.05 / 발표: 2026.08.06 / 사용기: 08.07~08.19<br><br>
+📅 응모: 2026.07.29~08.05 / 발표: 08.06 / 사용기: 08.07~08.19<br>
+키워드: MAG 라인, 같은 등급·용량대 / GS II와 스펙·가격대 비교 포인트<br><br>
 <b>3. 젠하이저 HD 480 PRO 헤드폰 체험단</b>（젠하이저）<br>
-📅 응모: 2026.07.29~08.04 / 발표: 2026.08.05 / 사용기: 08.06~08.20<br><br>
-<b>4. Apacer DDR5-6000 CL38 NOX 패키지（32GB） RAM 체험단</b>（서린씨앤아이）<br>
-📅 응모: ~2026.07.31 / 발표: 2026.08.05 / 사용기: 08.06~08.14<br><br>
-<b>5. 마이크로닉스 WIZMAX 샤인 케이스 체험단</b>（한미마이크로닉스）<br>
-📅 응모: ~2026.08.04 / 발표: 2026.08.06 / 사용기: 08.07~08.23<br><br>
-<span style="color:#8A8580; font-size:14pt;">※ 삼성 뷰피니티 모니터·MSI 메인보드 체험단은 응모가 끝났거나 사용기 단계예요. 오늘 글에는 진행중만 넣었습니다!</span>
+📅 응모: 2026.07.29~08.04 / 발표: 08.05 / 사용기: 08.06~08.20<br>
+키워드: 프로 모니터형, 유선, 믹싱·편집·장시간 청취<br><br>
+<span style="color:#8A8580; font-size:14pt;">※ 마감이 가장 빠른 건 젠하이저（~8/4）예요. 파워 2종은 ~8/5.</span>
 </div>
 
 <p style="text-align:center; margin:24px 0;">
-<img src="blog_exp_02_list.png" alt="체험단 목록" style="max-width:100%; border-radius:12px;" />
+<img src="blog_exp_02_list.png" alt="신규 목록" style="max-width:100%; border-radius:12px;" />
+</p>
+
+<p style="{sub}">🔌 MSI 파워 2종, 뭐가 달라 보일까?</p>
+<p style="{body}">
+이름만 보면 GS II / GLS로 갈려요. 체험단 상세·스펙표를 꼭 열어보고 신청하세요.<br>
+제가 신청 전에 체크하는 리스트:<br>
+• <b>케이블 구성</b> — 12VHPWR / PCIe 개수, 길이<br>
+• <b>소음·팬 모드</b> — 제로팬 여부, 부하 구간<br>
+• <b>보증·보호회로</b> — OVP/OCP 등 표기<br>
+• <b>케이스 호환</b> — 깊이 mm, 모듈러 여유<br>
+• <b>내 GPU 소비전력</b> — 1000W가 과한가, 딱인가<br><br>
+두 개 다 넣어도 되지만, 사용기 일정이 같으면… 솔직히 체력 싸움입니다 ㅋㅋ
+</p>
+
+<p style="text-align:center; margin:24px 0;">
+<img src="blog_exp_03_pc.png" alt="파워" style="max-width:100%; border-radius:12px;" />
+</p>
+
+<p style="{sub}">🎧 젠하이저 HD 480 PRO — 이런 분께</p>
+<p style="{body}">
+• 유선 모니터 헤드폰 후기를 쓰고 싶은 분<br>
+• 음악·영상 편집, 팟캐스트, 게임 보이스 구분 경험이 있는 분<br>
+• 블루투스 노캔 후기만 많아서, 프로 유선 쪽이 비어 있는 블로그<br><br>
+<b>마감이 8/4</b>라서 파워보다 하루 빨라요. 일정 먼저 보고 신청 추천!
+</p>
+
+<p style="text-align:center; margin:24px 0;">
+<img src="blog_exp_04_tip.png" alt="헤드폰" style="max-width:100%; border-radius:12px;" />
 </p>
 
 <p style="{sub}">🧾 신청 전에 꼭 볼 것</p>
 <p style="{body}">
-1️⃣ <b>사용기 작성 기간</b> — 당첨되면 기간 안에 후기 올려야 함<br>
+1️⃣ <b>사용기 작성 기간</b> — 파워는 08.07~08.19, 헤드폰은 08.06~08.20<br>
 2️⃣ <b>필수 키워드·사진 수</b> — 가이드 안 지키면 다음 선정에 불리<br>
 3️⃣ <b>반납/제공 조건</b> — 제품마다 다름（제공형 vs 반납형）<br>
-4️⃣ <b>중복 응모</b> — 같은 시기 여러 개 넣어도 되는지만 체크<br><br>
+4️⃣ <b>조립·측정 환경</b> — 파워는 PC를 열어볼 수 있는지<br>
+5️⃣ <b>청취 환경</b> — 헤드폰은 조용한 시간대·음원 리스트<br><br>
 저는 헐 파워다 하고 바로 눌렀다가… 사용기 일정이 여행이랑 겹쳐서 포기한 적 있음 ㅋㅋ 반성.
-</p>
-
-<p style="text-align:center; margin:24px 0;">
-<img src="blog_exp_03_pc.png" alt="PC 부품" style="max-width:100%; border-radius:12px;" />
 </p>
 
 <p style="{sub}">✅ SuN 추천 순서（오늘 기준）</p>
 <p style="{body}">
-• <b>마감 임박</b> — Apacer RAM（~7/31） → 관심 있으면 이번 주 안에<br>
-• <b>이번 주~다음 주</b> — 젠하이저 헤드폰（~8/4）, 마이크로닉스 케이스（~8/4）<br>
-• <b>여유</b> — MSI 파워 2종（~8/5） — 오늘(7/29)부터 접수 시작!<br><br>
+• <b>1순위</b> — 젠하이저 HD 480 PRO（마감 ~8/4, 하루 더 촉박）<br>
+• <b>2순위</b> — MSI 파워 중 내 조립에 맞는 한 모델（GS II or GLS）<br>
+• <b>욕심</b> — 파워 둘 다 + 헤드폰… 사용기 3편 각오될 때만!<br><br>
 와.. 좋은데?? 싶어도, 사용기 쓸 시간이 없으면 신청이 민폐예요. 흠...
 </p>
 
 <p style="text-align:center; margin:24px 0;">
-<img src="blog_exp_04_tip.png" alt="신청 팁" style="max-width:100%; border-radius:12px;" />
+<img src="blog_exp_05_review.png" alt="사용기" style="max-width:100%; border-radius:12px;" />
 </p>
 
 <p style="{sub}">⚖️ 체험단 장점 / 단점</p>
 <p style="{body}">
-<b>장점</b> — 신제품 실사용, 리뷰 소재, 커뮤니티 활동<br>
+<b>장점</b> — 신제품 실사용, 리뷰 소재, 커뮤니티 활동, 고가 주변기기 경험<br>
 <b>단점</b> — 선정 경쟁, 마감 압박, 가이드 제약,（반납형이면）아쉬움<br><br>
 공모전이 아이디어·영상이라면, 체험단은 <b>손에 만져보는 후기</b> 쪽이 강점이에요.
 </p>
 
-<p style="text-align:center; margin:24px 0;">
-<img src="blog_exp_05_review.png" alt="사용기 작성" style="max-width:100%; border-radius:12px;" />
-</p>
-
 <p style="{sub}">❓ 자주 묻는 질문</p>
 <p style="{body}">
-<b>Q. 신청 링크가 다 같은 목록 페이지예요?</b><br>
-A. 다나와는 목록에서 각 체험단을 눌러 상세·응모로 들어가요. 위 URL이 허브예요.<br><br>
-<b>Q. 가전만 있나요?</b><br>
-A. 지금은 PC·주변기기·헤드폰 비중이 커요. 가전은 시즌마다 들쭉날쭉!<br><br>
-<b>Q. 마감일 지나도 진행중으로 보이면?</b><br>
-A. 캐시/표기 지연일 수 있어요. 상세 페이지 상태가 진짜예요.
+<b>Q. 왜 RAM·케이스는 안 넣었어요?</b><br>
+A. 이미 이전 체험단 글에서 다뤘어요. 오늘은 <b>신규 오픈 3건</b>만!<br><br>
+<b>Q. 신청 링크는요?</b><br>
+A. <a href="https://event.danawa.com/experience/lists" target="_blank" rel="noopener">다나와 체험단 목록</a>에서 각 항목을 눌러 상세·응모로 들어가요.<br><br>
+<b>Q. GS II랑 GLS 둘 다 넣어도 돼요?</b><br>
+A. 보통 가능하지만, 당첨·사용기 일정이 겹치면 힘듭니다. 상세 규정 확인!
 </p>
 
 <p style="text-align:center; margin:24px 0;">
-<img src="blog_exp_06_closing.png" alt="당첨 후" style="max-width:100%; border-radius:12px;" />
+<img src="blog_exp_06_closing.png" alt="신청 후" style="max-width:100%; border-radius:12px;" />
 </p>
 
 <p style="{sub}">🧠 선정 확률 올려보는 SuN 메모</p>
 <p style="{body}">
-• 블로그에 <b>비슷한 카테고리 후기</b>가 있으면 선정에 도움이 되는 편<br>
-• 신청 문구는 복붙 말고, 왜 이 제품인지 두세 줄만 구체적으로<br>
-• 당첨 후 일정표에 <b>사용기 마감</b>을 먼저 넣고 여행·야근이랑 겹치는지 보기<br>
-• PC 부품은 조립 환경·정전기·보증 스티커도 사진에 남기기<br>
-• 헤드폰은 음원·사용 환경(집/스튜디오)을 미리 메모해 두면 사용기 쓰기 편해요<br><br>
+• 파워: 현재 시스템 구성（CPU/GPU/와트）을 신청 문구에 한 줄<br>
+• 헤드폰: 어떤 음원·작업에 쓸지 구체적으로<br>
+• 블로그에 <b>비슷한 카테고리 후기</b>가 있으면 가산점 느낌<br>
+• 당첨 후 일정표에 <b>사용기 마감</b>을 먼저 넣기<br>
+• 복붙 멘트가 제일 티 나요… 두세 줄만 내 말로!<br><br>
 예전에 모니터 체험 넣고 잊었다가… 발표 문자에 심장 떨어질 뻔함 ㅋㅋ 알람 필수!
-</p>
-
-<p style="{sub}">🔗 다른 플랫폼은?</p>
-<p style="{body}">
-맛집·뷰티는 디너의여왕·리뷰노트 쪽이 많고, <b>IT·가전 실물</b>은 다나와 체험단 비중이 커요.<br>
-브랜드 공식 서포터즈·카페 모집도 가끔 뜨니까, 브랜드명 + 체험단 검색을 병행하면 좋아요.<br>
-다만 오늘 글 기준으로는 <b>링크·마감을 내가 직접 연 페이지</b>만 적었어요. 루머성 모집글은 뺐습니다.
 </p>
 
 <p style="{sub}">💡 SuN의 솔직 한줄평</p>
 <p style="{body}">
-체험단은 공짜 쇼핑이 아니라 <b>기한 있는 숙제형 리뷰</b>에 가까워요.<br>
-오늘 정리한 5건은 다나와에서 상태·마감을 다시 보고 고르세요.<br>
-특히 Apacer RAM은 이번 주 마감이고, MSI 파워·젠하이저는 오늘부터 접수니까 일정표부터!<br><br>
-파워 vs 헤드폰 vs RAM 뭐 넣을지 고민되면 댓글 주세요~ 👋
+오늘은 겹치는 제품 빼고, <b>방금 열린 파워·헤드폰 체험단</b>만 골랐어요.<br>
+젠하이저 마감이 하루 빠르니 일정부터 보고, 파워는 내 PC 와트에 맞는 쪽을!<br>
+여러분은 GS II / GLS / 헤드폰 중 어디 넣으실래요? 댓글로 진영 갈라요~ 👋
 </p>
 
 <p style="{tags}">{tagline}</p>
