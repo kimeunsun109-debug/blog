@@ -1,5 +1,22 @@
 {
-  "used": [],
-  "updated": null,
-  "history": []
+  "used": [
+    "exp_deadline_today",
+    "exp_deadline_0730"
+  ],
+  "updated": "2026-07-30",
+  "history": [
+    {
+      "date": "2026-07-30",
+      "topic_ids": [
+        "exp_deadline_0730"
+      ],
+      "topics": [
+        {
+          "id": "exp_deadline_0730",
+          "type": "experience",
+          "title": "다나와 체험단 오늘 정리 — Apacer RAM 내일 마감·젠하이저·MSI 파워"
+        }
+      ]
+    }
+  ]
 }
