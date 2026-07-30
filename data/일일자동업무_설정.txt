@@ -21,12 +21,15 @@ powershell -ExecutionPolicy Bypass -File scripts\install_blog_daily_task.ps1
 
 ## 일일 업무 순서 (매일 07:00 자동)
 1. **오늘 글 2편 생성** — `blog_generate_post.py --dual`
-   - (A) AI 공모전 (#20) — 마감·링크 팩트체크
-   - (B) IT·가전 체험단 (#21) — 다나와 등
+   - `data/daily_topic_pool.json`에서 **공모전 / 체험단 / 정책** 중 서로 다른 각도 2개 선정
+   - 매일 제목·훅·목록이 달라짐（최근 사용 주제 반복 방지: `used_daily_topics.json`）
    → `posts/`, `images/` 폴더 저장
 2. **네이버 임시저장** — `naver_blog_automation.py --mode draft` (제목·본문·이미지 6장)
    - `.env` 의 `BLOG_POST_MODE=draft` 일 때만 실행 (발행 안 함)
+   - **오늘 생성된 글만** 임시저장（생성 실패 시 과거 글 재임시저장 안 함）
+   - 본문 실패 시 에디터 재오픈 1회 + daily에서 저장 1회 재시도
 3. **답글** — 내 글 댓글 이웃에게 답글 + 이웃 최신글 방문 (`reply-commenters`)
+   - Playwright `evaluate` 인자는 1개만 허용 — `[nick, msg]`로 전달（기존 TypeError 수정）
 4. **IT 이웃** — 댓글 + 공감(하트) (`visit-it-all`)
 5. **이웃신청** — 10명 (`apply --limit 10`)
 
@@ -62,8 +65,9 @@ powershell -ExecutionPolicy Bypass -File scripts\install_blog_daily_task.ps1
 ## 주의
 - 글 **발행은 하지 않음** (`BLOG_POST_MODE=draft` 유지)
 - 네이버 에디터 **임시저장 자동 실행** — `posts/` HTML + `images/` 를 에디터에 넣고 저장
-- 같은 날 `--dual` 재실행 시 공모전(#20)+체험단(#21) 둘 다 있으면 스킵
+- 같은 날 `--dual` 재실행 시 오늘 선정된 주제 2편이 이미 있으면 스킵
 - 이웃신청·IT댓글·내 글 답글 스케줄은 변동 없음
+- 주제 풀 수정: `data/daily_topic_pool.json` / 정책 시드: `data/policy_seed.json` / 체험단 시드: `data/experience_seed.json`
 
 ## 주간 정리 (매주 일요일 08:00 자동)
 - Windows 작업 스케줄러: `SuN_Blog_Weekly_Cleanup`

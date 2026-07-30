@@ -37,6 +37,8 @@ from blog_live_content import inject_dynamic_blocks
 from blog_posts_templates_1_5 import POSTS_DB_1_5
 from blog_posts_templates_7_14 import POSTS_DB_7_14
 from blog_posts_templates_20_21 import POSTS_DB_20_21
+from blog_posts_templates_22_policy import POSTS_DB_22
+from blog_daily_topics import commit_daily_topics, pick_daily_topics
 from blog_seo_engine import build_seo_bundle, update_site_artifacts, wrap_post_html
 from blog_search_collector import (
     collect_search_results,
@@ -64,7 +66,7 @@ POSTS_DB: dict[int, dict] = {}
 POSTS_DB.update(POSTS_DB_1_5)
 POSTS_DB.update(POSTS_DB_7_14)
 POSTS_DB.update(POSTS_DB_20_21)
-
+POSTS_DB.update(POSTS_DB_22)
 
 def load_used() -> set[int]:
     if not USED.exists():
@@ -107,15 +109,15 @@ def pick_idea_id() -> int:
     used = load_used()
     ideas = parse_ideas_file()
     for iid, title in ideas:
-        if iid in (20, 21):
-            continue  # 공모전·체험단은 --dual 전용 (매일 갱신)
+        if iid in (20, 21, 22):
+            continue  # 공모전·체험단·정책은 --dual 전용
         if iid in used:
             continue
         if iid in POSTS_DB:
             return iid
         print(f"[경고] 아이디어 {iid} ({title}) — 본문 템플릿 없음, 다음으로")
     for iid, title in ideas:
-        if iid in (20, 21):
+        if iid in (20, 21, 22):
             continue
         if iid not in used:
             raise SystemExit(f"아이디어 {iid} ({title}) 본문이 없습니다. POSTS_DB에 추가 필요.")
@@ -172,13 +174,33 @@ def get_idea_raw_title(idea_id: int) -> str:
     return ""
 
 
-def render_post(idea_id: int, *, post_date: str | None = None) -> tuple[Path, list[str], dict]:
-    spec = POSTS_DB[idea_id]
-    raw_title = get_idea_raw_title(idea_id) or spec.get("title", "")
+def render_post(
+    idea_id: int,
+    *,
+    post_date: str | None = None,
+    topic: dict | None = None,
+) -> tuple[Path, list[str], dict]:
+    base = POSTS_DB[idea_id]
+    spec = dict(base)
+    # 주제 로테이션: 제목·슬러그·훅을 매일 다르게 (이미지 파일명은 템플릿과 동일 유지)
+    if topic:
+        if topic.get("title"):
+            spec["title"] = topic["title"]
+        if topic.get("slug"):
+            spec["slug"] = topic["slug"]
+
+    raw_title = (topic or {}).get("title") or get_idea_raw_title(idea_id) or spec.get("title", "")
     clean_title, _ = parse_idea_title(raw_title)
 
     req = infer_requirements(raw_title)
     req = merge_requirements(req, spec.get("must_include"))
+    # 정책/체험단 동적 블록 보강
+    if idea_id == 22 and "policy_issues" not in req.dynamic_blocks:
+        req.dynamic_blocks.append("policy_issues")
+    if idea_id == 21 and "experience_list" not in req.dynamic_blocks:
+        req.dynamic_blocks.append("experience_list")
+    if idea_id == 20 and "ai_contests" not in req.dynamic_blocks:
+        req.dynamic_blocks.append("ai_contests")
 
     today = post_date or date.today().isoformat()
     out_html = POSTS / f"{today}_{idea_id:02d}_{spec['slug']}_임시저장용.html"
@@ -191,7 +213,12 @@ def render_post(idea_id: int, *, post_date: str | None = None) -> tuple[Path, li
         tags=TAGS,
         tagline=spec["tags"],
     )
-    body_html = inject_dynamic_blocks(body_html, req.dynamic_blocks)
+    body_html = inject_dynamic_blocks(
+        body_html,
+        req.dynamic_blocks,
+        angle=(topic or {}).get("angle"),
+        topic_hook=(topic or {}).get("hook", ""),
+    )
     # 「중요문장」 → 굵은 파란색 (기계적 기호 제거)
     body_html = apply_emphasis_quotes(body_html)
 
@@ -452,7 +479,7 @@ def main() -> int:
     post_date = args.prepare_date.strip() or date.today().isoformat()
     today = date.today().isoformat()
 
-    def _run_render(idea_id: int):
+    def _run_render(idea_id: int, topic: dict | None = None):
         global create_blog_image
         if args.skip_images:
             print("[안내] --skip-images: 이미지 파일은 나중에 --regen-images 로 만들 수 있습니다.")
@@ -465,55 +492,63 @@ def main() -> int:
 
             create_blog_image = _noop_create
             try:
-                return render_post(idea_id, post_date=post_date)
+                return render_post(idea_id, post_date=post_date, topic=topic)
             finally:
                 create_blog_image = _orig_create
-        return render_post(idea_id, post_date=post_date)
+        return render_post(idea_id, post_date=post_date, topic=topic)
 
-    # --- 하루 2편: 공모전(20) + 체험단(21) ---
+    # --- 하루 2편: 공모전/체험단/정책 로테이션 (매일 다른 각도) ---
     if args.dual:
+        topics = pick_daily_topics(2)
         if not args.force:
             today_posts = sorted(POSTS.glob(f"{today}_*_임시저장용.html"))
-            has_contest = any("_20_" in p.name for p in today_posts)
-            has_exp = any("_21_" in p.name for p in today_posts)
-            if has_contest and has_exp:
-                print(f"[글] 오늘 공모전·체험단 이미 있음 — 스킵 ({len(today_posts)}개)")
+            # 오늘 이미 로테이션 2편이 있으면 스킵
+            wanted_slugs = {t.get("slug", "") for t in topics}
+            have = {
+                p.name
+                for p in today_posts
+                if any(s and s in p.name for s in wanted_slugs)
+                or any(f"_{t['idea_id']:02d}_" in p.name for t in topics)
+            }
+            if len(today_posts) >= 2 and len(have) >= 2:
+                print(f"[글] 오늘 dual 이미 있음 — 스킵 ({len(today_posts)}개)")
                 return 0
 
-        print("[dual] 1/2 AI 공모전…")
-        c_html, c_imgs, c_seo = _run_render(20)
-        print("[dual] 2/2 IT·가전 체험단…")
-        e_html, e_imgs, e_seo = _run_render(21)
-        # 20/21은 매일 마감·목록 갱신 — used_ideas에 넣지 않음
+        posts_meta = []
+        for i, topic in enumerate(topics, 1):
+            idea_id = int(topic["idea_id"])
+            print(f"[dual] {i}/2 {topic.get('type')} ({topic.get('id')}) — {topic.get('title', '')[:40]}")
+            html, imgs, seo = _run_render(idea_id, topic=topic)
+            posts_meta.append(
+                {
+                    "type": topic.get("type", "post"),
+                    "topic_id": topic.get("id"),
+                    "angle": topic.get("angle"),
+                    "idea_id": idea_id,
+                    "title": topic.get("title") or POSTS_DB[idea_id].get("title"),
+                    "html": str(html),
+                    "images": imgs,
+                    "seo": seo,
+                }
+            )
 
+        commit_daily_topics(topics)
         payload = {
             "date": post_date,
             "mode": "dual",
-            "posts": [
-                {
-                    "type": "contest",
-                    "idea_id": 20,
-                    "html": str(c_html),
-                    "images": c_imgs,
-                    "seo": c_seo,
-                },
-                {
-                    "type": "experience",
-                    "idea_id": 21,
-                    "html": str(e_html),
-                    "images": e_imgs,
-                    "seo": e_seo,
-                },
-            ],
-            "idea_id": 21,
-            "html": str(e_html),
-            "images": e_imgs,
-            "seo": e_seo,
+            "posts": posts_meta,
+            "idea_id": posts_meta[-1]["idea_id"],
+            "html": posts_meta[-1]["html"],
+            "images": posts_meta[-1]["images"],
+            "seo": posts_meta[-1]["seo"],
             "search_analysis": analysis_file or None,
             "keyword": args.keyword.strip() or None,
         }
         _write_latest_meta(payload)
-        print("[완료] 하루 2편 — 공모전(#20) + 체험단(#21)")
+        print(
+            "[완료] 하루 2편 — "
+            + " + ".join(f"{p['type']}({p.get('topic_id')})" for p in posts_meta)
+        )
         return 0
 
     # --- (구) 트렌드 + 아이디어 ---
@@ -552,7 +587,7 @@ def main() -> int:
                 POSTS_DB[idea_id]["html"], kw, search_docs, search_lsi
             )
         i_html, i_imgs, i_seo = _run_render(idea_id)
-        if idea_id not in (20, 21):
+        if idea_id not in (20, 21, 22):
             used = load_used()
             used.add(idea_id)
             save_used(used)
@@ -636,7 +671,7 @@ def main() -> int:
     html_path, images, seo_report = _run_render(idea_id)
 
     if not args.idea_id or args.force:
-        if idea_id not in (20, 21):
+        if idea_id not in (20, 21, 22):
             used = load_used()
             used.add(idea_id)
             save_used(used)

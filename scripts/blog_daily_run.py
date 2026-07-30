@@ -103,12 +103,15 @@ def load_latest_post() -> tuple[Path | None, list[str]]:
 
 
 def load_posts_for_draft() -> list[dict]:
-    """오늘 생성된 글 목록 (dual이면 공모전+체험단 2편)."""
+    """오늘 생성된 글만 임시저장 대상 (과거 글 재임시저장 방지)."""
+    today = date.today().isoformat()
     meta = LOGS / "latest_post.json"
     out: list[dict] = []
     if meta.exists():
         try:
             data = json.loads(meta.read_text(encoding="utf-8"))
+            if data.get("date") != today:
+                return out
             if data.get("mode") == "dual":
                 for p in data.get("posts", []):
                     html = Path(p.get("html", ""))
@@ -133,9 +136,10 @@ def load_posts_for_draft() -> list[dict]:
         except Exception:
             pass
     if not out:
-        html, imgs = load_latest_post()
-        if html:
-            out.append({"type": "fallback", "html": html, "images": imgs})
+        # latest_post 메타가 없으면 posts/ 오늘자만
+        today_posts = sorted(POSTS.glob(f"{today}_*_임시저장용.html")) if POSTS.exists() else []
+        for html in today_posts:
+            out.append({"type": "today_file", "html": html, "images": []})
     return out
 
 
@@ -149,7 +153,7 @@ def save_drafts_to_naver(py: str, auto: Path, fh) -> int:
         return 0
     posts = load_posts_for_draft()
     if not posts:
-        log("임시저장할 글이 없음", fh)
+        log("임시저장할 오늘 글이 없음 (생성 실패·과거 글 재사용 방지)", fh)
         return 0
 
     failed = 0
@@ -165,6 +169,10 @@ def save_drafts_to_naver(py: str, auto: Path, fh) -> int:
             fh,
         )
         code = run_step(cmd, fh)
+        if code != 0:
+            # 1회 재시도 (에디터 팝업·세션 흔들림)
+            log(f"임시저장 재시도 — {html.name}", fh)
+            code = run_step(cmd, fh)
         if code != 0:
             failed += 1
             log(f"경고: 임시저장 실패 — {html.name} (종료코드 {code})", fh)
@@ -186,23 +194,30 @@ def main() -> int:
         log("=== SuN 블로그 일일 업무 시작 ===", fh)
         ensure_chrome(fh)
 
-        # 1) 오늘 글 2편: 데이터랩 트렌드 + 원하는 글(아이디어)
+        # 1) 오늘 글 2편: 공모전/체험단/정책 로테이션
         code = run_step([py, str(gen), "--dual"], fh)
-        if code != 0:
-            log(f"경고: 글 생성 종료코드 {code}", fh)
+        gen_ok = code == 0
+        if not gen_ok:
+            log(f"경고: 글 생성 종료코드 {code} — 오늘 글 없으면 임시저장 건너뜀", fh)
 
         html, imgs = load_latest_post()
         # dual이면 posts 목록도 로그
         meta = LOGS / "latest_post.json"
+        today = date.today().isoformat()
         if meta.exists():
             try:
                 data = json.loads(meta.read_text(encoding="utf-8"))
-                if data.get("mode") == "dual":
+                if data.get("date") == today and data.get("mode") == "dual":
                     for p in data.get("posts", []):
                         log(
                             f"오늘 글({p.get('type')}): {Path(p.get('html','')).name}",
                             fh,
                         )
+                elif data.get("date") == today and html:
+                    log(f"오늘 글: {html.name}", fh)
+                elif data.get("date") != today:
+                    log(f"경고: latest_post.json 날짜가 오늘이 아님 ({data.get('date')})", fh)
+                    html, imgs = None, []
                 elif html:
                     log(f"오늘 글: {html.name}", fh)
             except Exception:
@@ -213,11 +228,15 @@ def main() -> int:
         else:
             log("오늘 글 없음", fh)
 
-        # 2) 네이버 에디터 임시저장 (제목·본문·이미지)
+        # 2) 네이버 에디터 임시저장 (제목·본문·이미지) — 오늘 생성분만
         save_drafts_to_naver(py, auto, fh)
 
-        # 3) 내 글 댓글 이웃 → 답글 + 이웃글 방문
-        run_step([py, str(auto), "--mode", "reply-commenters", "--limit", "15"], fh)
+        # 3) 내 글 댓글 이웃 → 답글 + 이웃글 방문 (임시저장 실패와 무관하게 실행)
+        reply_code = run_step(
+            [py, str(auto), "--mode", "reply-commenters", "--limit", "15"], fh
+        )
+        if reply_code != 0:
+            log(f"경고: 답글 종료코드 {reply_code}", fh)
 
         # 4) IT 이웃 글 댓글 + 하트
         run_step([py, str(auto), "--mode", "visit-it-all"], fh)
@@ -225,7 +244,7 @@ def main() -> int:
         # 5) 이웃신청 10명
         run_step([py, str(auto), "--mode", "apply", "--limit", "10"], fh)
 
-        if html:
+        if html and gen_ok:
             log(
                 f"로컬 저장: {html.name}"
                 + (f" + 이미지 {len(imgs)}장" if imgs else ""),

@@ -537,36 +537,60 @@ def collect_commenters_on_post(page: Page, log_no: str) -> list[dict]:
 
 
 def reply_on_my_post(page: Page, log_no: str, nick: str, text: str) -> bool:
+    """내 글 댓글에 답글. Playwright evaluate는 인자 1개만 받음 → [nick, msg]로 전달."""
     from naver_comment import mobile_comment_url
 
     url = mobile_comment_url(MY_BLOG_ID, log_no)
     page.goto(url, wait_until="domcontentloaded", timeout=25000)
-    page.wait_for_timeout(2000)
+    page.wait_for_timeout(2500)
+    # NOTE: page.evaluate(expression, arg) — arg는 하나만. nick/text를 따로 넘기면 TypeError로
+    # 답글 스케줄 전체가 즉시 중단됐음 (logs/naver_reply_log.jsonl 미생성 원인).
     ok = page.evaluate(
-        """(nick, msg) => {
-        const boxes = [...document.querySelectorAll('.u_cbox_comment, .u_cbox_comment_box')];
+        """([nick, msg]) => {
+        const boxes = [...document.querySelectorAll('.u_cbox_comment, .u_cbox_comment_box, .u_cbox_area')];
+        const want = (nick || '').trim();
         for (const box of boxes) {
-          const n = (box.querySelector('.u_cbox_nick a, .u_cbox_nick')?.innerText || '').trim();
-          if (n !== nick) continue;
-          const replyBtn = box.querySelector('.u_cbox_btn_reply, button.u_cbox_btn_reply, a.u_cbox_btn_reply');
+          const nickEl = box.querySelector('.u_cbox_nick a, .u_cbox_nick, .u_cbox_name');
+          const n = (nickEl?.innerText || '').trim();
+          if (!n || n !== want) continue;
+          const replyBtn = box.querySelector(
+            '.u_cbox_btn_reply, button.u_cbox_btn_reply, a.u_cbox_btn_reply, [data-action="reply"]'
+          );
           if (replyBtn) replyBtn.click();
-          const el = document.querySelector('#naverComment__write_textarea, .u_cbox_text[contenteditable="true"]');
-          if (!el) return false;
-          el.focus();
-          el.textContent = msg;
-          el.dispatchEvent(new Event('input', { bubbles: true }));
-          const btn = document.querySelector('.u_cbox_btn_upload, button.u_cbox_btn_upload');
-          if (!btn) return false;
-          btn.click();
           return true;
         }
         return false;
     }""",
-        nick,
+        [nick, text],
+    )
+    if not ok:
+        return False
+    page.wait_for_timeout(800)
+    filled = page.evaluate(
+        """(msg) => {
+        const el = document.querySelector(
+          '#naverComment__write_textarea, .u_cbox_text[contenteditable="true"], textarea.u_cbox_text'
+        );
+        if (!el) return false;
+        el.focus();
+        if (el.tagName === 'TEXTAREA' || el.tagName === 'INPUT') {
+          el.value = msg;
+        } else {
+          el.textContent = msg;
+        }
+        el.dispatchEvent(new Event('input', { bubbles: true }));
+        el.dispatchEvent(new Event('change', { bubbles: true }));
+        const btn = document.querySelector(
+          '.u_cbox_btn_upload, button.u_cbox_btn_upload, [data-action="upload"]'
+        );
+        if (!btn || btn.disabled) return false;
+        btn.click();
+        return true;
+    }""",
         text,
     )
-    page.wait_for_timeout(1500)
-    return bool(ok)
+    page.wait_for_timeout(1800)
+    return bool(filled)
 
 
 def run_reply_commenters(page: Page, max_commenters: int = 15) -> None:
@@ -574,15 +598,30 @@ def run_reply_commenters(page: Page, max_commenters: int = 15) -> None:
     ensure_login(page)
     comments = load_comments()
     replied = load_replied_today()
-    posts = collect_my_recent_post_urls(page, limit=5)
+    posts = collect_my_recent_post_urls(page, limit=8)
     print(f"[답글] 내 최근글 {len(posts)}건 스캔")
+    if not posts:
+        print("[답글] 발행된 최근글을 못 찾음 — PostList 확인 필요")
+        _append_jsonl(REPLY_LOG, {
+            "date": date.today().isoformat(),
+            "status": "no_posts",
+            "replied": False,
+        })
+        return
+
     targets: list[dict] = []
     seen: set[str] = set()
     for post in posts:
         log_no = post.get("log_no", "")
         if not log_no:
             continue
-        for row in collect_commenters_on_post(page, log_no):
+        try:
+            rows = collect_commenters_on_post(page, log_no)
+        except Exception as exc:
+            print(f"[답글] 댓글 수집 실패 logNo={log_no}: {exc}")
+            continue
+        print(f"[답글] {log_no} 댓글작성자 {len(rows)}명")
+        for row in rows:
             bid = row.get("blog_id", "")
             if not bid or bid in seen or bid in replied or bid in SKIP_BLOG_IDS:
                 continue
@@ -598,29 +637,45 @@ def run_reply_commenters(page: Page, max_commenters: int = 15) -> None:
         if len(targets) >= max_commenters:
             break
 
-    print(f"[답글] 대상 {len(targets)}명")
+    print(f"[답글] 대상 {len(targets)}명 (오늘 이미 답글 {len(replied)}명 제외)")
+    if not targets:
+        _append_jsonl(REPLY_LOG, {
+            "date": date.today().isoformat(),
+            "status": "no_targets",
+            "scanned_posts": len(posts),
+            "replied": False,
+        })
+        return
+
     done = 0
     for t in targets:
         bid = t["blog_id"]
         nick = t["nick"]
         reply_text = random.choice(REPLY_MESSAGES)
         print(f"[답글] {bid} ({nick})")
-        replied_ok = reply_on_my_post(page, t["log_no"], nick, reply_text)
-        print(f"  내글 답글: {'성공' if replied_ok else '실패'}")
-
-        neighbor_post = get_latest_post(page, bid)
+        replied_ok = False
         visited_ok = liked = commented = False
-        if neighbor_post:
-            page.goto(neighbor_post["url"], wait_until="domcontentloaded", timeout=25000)
-            page.wait_for_timeout(3000)
-            body = read_post_snippet(page)
-            comment = pick_comment(neighbor_post.get("title", ""), body, comments)
-            liked = like_post(page)
-            commented = write_comment(
-                page, comment, post_url=neighbor_post["url"], title=neighbor_post.get("title", "")
-            )
-            visited_ok = liked or commented
-            print(f"  이웃글 방문: like={liked} comment={commented}")
+        neighbor_post = None
+        err = ""
+        try:
+            replied_ok = reply_on_my_post(page, t["log_no"], nick, reply_text)
+            print(f"  내글 답글: {'성공' if replied_ok else '실패'}")
+
+            neighbor_post = get_latest_post(page, bid)
+            if neighbor_post:
+                page.goto(neighbor_post["url"], wait_until="domcontentloaded", timeout=25000)
+                page.wait_for_timeout(3000)
+                body = read_post_snippet(page)
+                comment = pick_comment(neighbor_post.get("title", ""), body, comments)
+                liked = like_post(page)
+                commented = write_comment(
+                    page, comment, post_url=neighbor_post["url"], title=neighbor_post.get("title", "")
+                )
+                visited_ok = liked or commented
+                print(f"  이웃글 방문: like={liked} comment={commented}")
+        except Exception as exc:
+            err = str(exc)[:200]
+            print(f"  오류: {err}")
 
         _append_jsonl(REPLY_LOG, {
             "date": date.today().isoformat(),
@@ -633,10 +688,14 @@ def run_reply_commenters(page: Page, max_commenters: int = 15) -> None:
             "liked": liked,
             "commented": commented,
             "neighbor_url": neighbor_post["url"] if neighbor_post else "",
+            "error": err,
         })
         if replied_ok or visited_ok:
             done += 1
-            update_buddy_exchange(bid, visited_me=True)
+            try:
+                update_buddy_exchange(bid, visited_me=True)
+            except Exception:
+                pass
         time.sleep(random.uniform(2, 4))
     print(f"[답글 완료] {done}/{len(targets)}명 처리")
 
@@ -960,8 +1019,39 @@ def open_write_editor(page: Page) -> None:
                 return
         except Exception:
             pass
-    page.goto(f"https://blog.naver.com/{MY_BLOG_ID}?Redirect=Write&", wait_until="domcontentloaded", timeout=30000)
-    page.wait_for_timeout(6000)
+    for url in (
+        f"https://blog.naver.com/{MY_BLOG_ID}?Redirect=Write&",
+        WRITE_URL,
+    ):
+        page.goto(url, wait_until="domcontentloaded", timeout=30000)
+        page.wait_for_timeout(5000)
+        if "nidlogin" in page.url:
+            if not login_with_saved_credentials(page):
+                raise RuntimeError("글쓰기 세션 없음 — Chrome(9222)에서 네이버 로그인 후 글쓰기 화면을 연 뒤 재시도")
+            page.goto(url, wait_until="domcontentloaded", timeout=30000)
+            page.wait_for_timeout(5000)
+        if "nidlogin" in page.url:
+            continue
+        try:
+            page.wait_for_function(
+                """() => {
+                    const sel = '.se-component, .se-title-text, .se-section-documentTitle';
+                    if (document.querySelector(sel)) return true;
+                    const f = document.querySelector('#mainFrame');
+                    if (f && f.contentDocument && f.contentDocument.querySelector(sel)) return true;
+                    return false;
+                }""",
+                timeout=20000,
+            )
+            return
+        except Exception:
+            page.wait_for_timeout(3000)
+            try:
+                fr = _write_frame(page)
+                if fr.locator(".se-section-documentTitle, .se-text-paragraph, .se-component").count():
+                    return
+            except Exception:
+                pass
     if "nidlogin" in page.url:
         raise RuntimeError("글쓰기 세션 없음 — Chrome(9222)에서 네이버 로그인 후 글쓰기 화면을 연 뒤 재시도")
 
@@ -1201,6 +1291,7 @@ def _click_body_paragraph(fr) -> bool:
         ".se-component.se-text .se-text-paragraph",
         "p.se-text-paragraph",
         ".se-section-text [contenteditable='true']",
+        ".se-component-content [contenteditable='true']",
     ):
         loc = fr.locator(sel)
         n = loc.count()
@@ -1219,13 +1310,68 @@ def _click_body_paragraph(fr) -> bool:
     return False
 
 
+def _try_insert_text_component(fr, page: Page) -> bool:
+    """본문 단락이 없으면 텍스트 컴포넌트/본문 영역을 만들어 클릭."""
+    for sel in (
+        "button.se-text-toolbar-button",
+        "button[data-name='text']",
+        "button[data-type='text']",
+        "li.se-toolbar-item-text button",
+        "button.se-document-toolbar-button",
+    ):
+        btn = fr.locator(sel)
+        if not btn.count():
+            continue
+        try:
+            btn.first.click(timeout=3000)
+            page.wait_for_timeout(600)
+            if _click_body_paragraph(fr):
+                return True
+        except Exception:
+            continue
+    # 빈 문서 — 본문 플레이스홀더 클릭
+    for sel in (
+        ".se-placeholder",
+        ".se-section-text",
+        ".se-content",
+        "[contenteditable='true']",
+    ):
+        loc = fr.locator(sel)
+        if not loc.count():
+            continue
+        try:
+            loc.first.click(timeout=3000)
+            page.wait_for_timeout(400)
+            if _click_body_paragraph(fr):
+                return True
+            # contenteditable 직접 포커스
+            return True
+        except Exception:
+            continue
+    return False
+
+
+def _ensure_body_ready(fr, page: Page, attempts: int = 6) -> bool:
+    for i in range(attempts):
+        if _click_body_paragraph(fr):
+            return True
+        if i == 0:
+            _dismiss_editor_popups(fr)
+            page.wait_for_timeout(800)
+        if _try_insert_text_component(fr, page):
+            if _click_body_paragraph(fr):
+                return True
+        page.wait_for_timeout(900)
+    return _click_body_paragraph(fr)
+
+
 def _set_editor_body(fr, page: Page, content: str) -> dict:
     """본문 입력: insertText / 클립보드 붙여넣기 / 타이핑 후 스니펫 검증."""
     text = content[:8000]
     if not text.strip():
         return {"ok": False, "error": "empty_content"}
 
-    if not _click_body_paragraph(fr):
+    if not _ensure_body_ready(fr, page):
         return {"ok": False, "error": "body_paragraph_not_found"}
     page.wait_for_timeout(300)
 
@@ -1384,6 +1530,20 @@ def run_save_draft(page: Page, html_path: Path, image_names: list[str] | None = 
         f"[임시저장] 본문 입력: ok={body_result.get('ok')} via={body_result.get('via')} "
         f"len={body_result.get('length')} preview={str(body_result.get('preview') or '')[:60]}"
     )
+    # 본문 실패 시 에디터 재오픈 후 1회 재시도 (오전 7시 body_paragraph_not_found 대응)
+    if not body_result.get("ok"):
+        print("[임시저장] 본문 실패 — 에디터 재오픈 후 재시도")
+        open_write_editor(page)
+        page.wait_for_timeout(2500)
+        fr = _write_frame(page)
+        _dismiss_editor_popups(fr)
+        page.wait_for_timeout(1000)
+        fr = _write_frame(page)
+        body_result = _set_editor_body(fr, page, plain)
+        print(
+            f"[임시저장] 본문 재시도: ok={body_result.get('ok')} via={body_result.get('via')} "
+            f"len={body_result.get('length')}"
+        )
     page.wait_for_timeout(400)
 
     # 2) 제목

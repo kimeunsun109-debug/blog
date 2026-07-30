@@ -33,7 +33,7 @@ def infer_requirements(raw_title: str) -> IdeaRequirements:
     req = IdeaRequirements(hints=list(hints))
 
     if re.search(r"공모전|챌린지|해커톤", title) and re.search(
-        r"뭐가|있지|정리|목록|응모\s*할|팩트", title
+        r"뭐가|있지|정리|목록|응모\s*할|팩트|추려|모음|초보", title
     ):
         req.post_type = "current_list"
         req.must_sections = ["현재 응모 가능", "공모전 목록"]
@@ -42,12 +42,20 @@ def infer_requirements(raw_title: str) -> IdeaRequirements:
         req.min_list_items = 5
 
     elif re.search(r"체험단", title) and re.search(
-        r"정리|목록|신청|모집|마감", title
+        r"정리|목록|신청|모집|마감|확률|팁|체크", title
     ):
         req.post_type = "current_list"
         req.must_sections = ["체험단", "마감"]
         req.must_keywords = ["마감", "체험단"]
-        req.min_list_items = 5
+        req.dynamic_blocks = ["experience_list"]
+        req.min_list_items = 3
+
+    elif re.search(r"정책|지원금|바우처|제도|워라밸|육아", title):
+        req.post_type = "current_list"
+        req.must_sections = ["신청", "자격"]
+        req.must_keywords = ["신청", "자격"]
+        req.dynamic_blocks = ["policy_issues"]
+        req.min_list_items = 3
 
     elif re.search(r"후기|써\s*봤|사용해\s*보", title):
         req.post_type = "review"
@@ -137,15 +145,26 @@ def validate_post_html(html: str, req: IdeaRequirements, idea_title: str) -> lis
         errors.append("해결방법/단계별 안내 누락")
 
     if req.post_type == "current_list":
-        # 공모전명 + 마감 패턴 (동적 블록 마커 또는 리스트 항목)
+        # 공모전/체험단/정책 목록 — <b>항목</b> 개수로 충분성 판단
         named = len(re.findall(r"<b>[^<]{4,}</b>", html))
-        deadline = len(re.findall(r"마감|D-\d+|~\d{4}", plain))
         if named < req.min_list_items:
+            label = "목록"
+            if "policy_issues" in req.dynamic_blocks:
+                label = "정책·지원"
+            elif "experience_list" in req.dynamic_blocks:
+                label = "체험단"
+            elif "ai_contests" in req.dynamic_blocks:
+                label = "공모전"
             errors.append(
-                f"현재 응모 가능 공모전 목록 부족 (최소 {req.min_list_items}건, 현재 {named}건)"
+                f"{label} 목록 부족 (최소 {req.min_list_items}건, 현재 {named}건)"
             )
-        if deadline < min(3, req.min_list_items):
-            errors.append("공모전별 마감일 정보 누락")
+        if "policy_issues" in req.dynamic_blocks:
+            if not re.search(r"신청|자격|기간|바우처|지원", plain):
+                errors.append("정책 신청/자격 정보 누락")
+        else:
+            deadline = len(re.findall(r"마감|D-\d+|~\d{4}", plain))
+            if deadline < min(3, req.min_list_items):
+                errors.append("항목별 마감일 정보 누락")
 
     for hint in req.hints:
         # 장점/단점 힌트의 핵심 단어가 본문에 반영됐는지

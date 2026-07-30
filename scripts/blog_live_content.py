@@ -15,6 +15,8 @@ DATA = ROOT / "data"
 LOGS = ROOT / "logs"
 CACHE = LOGS / "live_contests_cache.json"
 SEED = DATA / "contest_seed.json"
+EXP_SEED = DATA / "experience_seed.json"
+POLICY_SEED = DATA / "policy_seed.json"
 
 BOX = (
     "background:#F5F3F0; border-radius:10px; padding:20px 24px; margin:20px 0; "
@@ -261,19 +263,173 @@ def format_contests_section(items: list[dict]) -> str:
     return "\n".join(lines)
 
 
-def inject_dynamic_blocks(html: str, dynamic_blocks: list[str]) -> str:
+def _filter_open_items(items: list[dict]) -> list[dict]:
+    today = date.today()
+    fresh: list[dict] = []
+    for it in items:
+        dl = str(it.get("deadline", "")).strip()
+        m = re.fullmatch(r"(\d{4})-(\d{2})-(\d{2})", dl)
+        if m:
+            try:
+                if date(int(m.group(1)), int(m.group(2)), int(m.group(3))) < today:
+                    continue
+            except Exception:
+                pass
+        fresh.append(it)
+    return fresh or items
+
+
+def load_experience_items(angle: str | None = None) -> list[dict]:
+    if not EXP_SEED.exists():
+        return []
+    try:
+        data = json.loads(EXP_SEED.read_text(encoding="utf-8"))
+    except Exception:
+        return []
+    items = list(data.get("items", []))
+    excluded = [str(x).lower() for x in data.get("excluded_already_posted", [])]
+    if excluded:
+        filtered = []
+        for it in items:
+            title = (it.get("title") or "").lower()
+            if any(x in title for x in excluded):
+                continue
+            filtered.append(it)
+        items = filtered or items
+    items = _filter_open_items(items)
+    if angle == "audio":
+        prefer = [it for it in items if re.search(r"헤드폰|이어폰|스피커|오디오|젠하이저", it.get("title", ""), re.I)]
+        items = prefer or items
+    elif angle == "monitor":
+        prefer = [it for it in items if re.search(r"모니터|디스플레이|뷰피니티", it.get("title", ""), re.I)]
+        items = prefer or items
+    elif angle in ("pc_new", "howto"):
+        prefer = [it for it in items if re.search(r"파워|RAM|보드|케이스|쿨러|SSD|GPU|CPU", it.get("title", ""), re.I)]
+        items = prefer or items
+    return items
+
+
+def format_experience_section(items: list[dict]) -> str:
+    today = date.today().isoformat()
+    src = "https://event.danawa.com/experience/lists"
+    if not items:
+        return f"""
+<p style="{SUB}">📋 지금 모집 중 — IT 체험단</p>
+<p style="{BODY}">시드 목록이 비었거나 마감됐습니다. <a href="{src}" target="_blank" rel="noopener">다나와 체험단</a>에서 진행중만 다시 확인해 주세요.</p>
+"""
+    lines = [
+        f'<p style="{SUB}">📋 지금 모집 중 — IT 체험단（{today} 사실확인）</p>',
+        f'<div style="{BOX}">',
+        f'출처: <a href="{src}" target="_blank" rel="noopener">{src}</a><br><br>',
+    ]
+    for i, it in enumerate(items, 1):
+        title = it.get("title", "제목 없음")
+        org = it.get("org", "")
+        deadline = it.get("deadline", "마감일 공고 확인")
+        announce = it.get("announce", "")
+        org_bit = f"（{org}）" if org else ""
+        ann = f" / 발표: {announce}" if announce else ""
+        lines.append(f"<b>{i}. {title}</b>{org_bit}<br>📅 응모 마감: {deadline}{ann}<br><br>")
+    lines.append(
+        "<span style='color:#8A8580; font-size:14pt;'>※ 상세·응모는 다나와 목록에서 해당 건을 눌러 확인!</span>"
+    )
+    lines.append("</div>")
+    return "\n".join(lines)
+
+
+def load_policy_items(angle: str | None = None) -> list[dict]:
+    if not POLICY_SEED.exists():
+        return []
+    try:
+        data = json.loads(POLICY_SEED.read_text(encoding="utf-8"))
+    except Exception:
+        return []
+    items = list(data.get("items", []))
+    if angle:
+        prefer = [it for it in items if it.get("angle") == angle]
+        # 각도 맞는 것 + 나머지로 최소 3개 보장
+        rest = [it for it in items if it not in prefer]
+        items = prefer + rest
+    return items[:6]
+
+
+def format_policy_section(items: list[dict]) -> str:
+    today = date.today().isoformat()
+    if not items:
+        return f"""
+<p style="{SUB}">📋 알아두면 좋은 정책·지원 ({today})</p>
+<p style="{BODY}">policy_seed.json을 확인해 주세요.</p>
+"""
+    lines = [
+        f'<p style="{SUB}">📋 오늘 골라본 정책·지원 이슈 ({today})</p>',
+        f'<p style="{BODY}">가전덕후 시선으로 <b>신청 창구·자격</b>만 빠르게 정리했어요.</p>',
+        f'<div style="{BOX}">',
+    ]
+    for i, it in enumerate(items, 1):
+        title = it.get("title", "")
+        org = it.get("org", "")
+        period = it.get("period", "")
+        url = it.get("url", "")
+        why = it.get("why", "")
+        action = it.get("action", "")
+        link = f'<a href="{url}" target="_blank" rel="noopener">{title}</a>' if url else title
+        org_bit = f" <span style='color:#8A8580;'>({org})</span>" if org else ""
+        lines.append(f"<b>{i}. {link}</b>{org_bit}<br>")
+        if period:
+            lines.append(f"📅 기간/방식: {period}<br>")
+        if why:
+            lines.append(f"💡 {why}<br>")
+        if action:
+            lines.append(f"✅ 할 일: {action}<br>")
+        lines.append("<br>")
+    lines.append(
+        "<span style='color:#8A8580; font-size:14pt;'>※ 예산 소진·지자체 조건은 공식 페이지가 최종!</span>"
+    )
+    lines.append("</div>")
+    return "\n".join(lines)
+
+
+def inject_dynamic_blocks(
+    html: str,
+    dynamic_blocks: list[str],
+    *,
+    angle: str | None = None,
+    topic_hook: str = "",
+) -> str:
     out = html
+    hook = topic_hook.strip() or "오늘도 검색하다 마감 지난 글에 속지 않게, 다시 팩트체크했어요."
+    # .format() 이후 {{topic_hook}} → {topic_hook}
+    out = out.replace("{{topic_hook}}", hook).replace("{topic_hook}", hook)
+
     if "ai_contests" in dynamic_blocks:
         section = format_contests_section(fetch_open_ai_contests())
-        if "{dynamic_ai_contests}" in out:
-            out = out.replace("{dynamic_ai_contests}", section)
+        if "{{dynamic_ai_contests}}" in out or "{dynamic_ai_contests}" in out:
+            out = out.replace("{{dynamic_ai_contests}}", section).replace(
+                "{dynamic_ai_contests}", section
+            )
         else:
-            # 소개 직후 첫 이미지 앞에 삽입
             marker = '<p style="text-align:center; margin:24px 0;">'
             if marker in out:
                 out = out.replace(marker, section + "\n\n" + marker, 1)
             else:
                 out = section + out
     else:
-        out = out.replace("{dynamic_ai_contests}", "")
+        out = out.replace("{{dynamic_ai_contests}}", "").replace("{dynamic_ai_contests}", "")
+
+    if "experience_list" in dynamic_blocks:
+        section = format_experience_section(load_experience_items(angle))
+        out = out.replace("{{dynamic_experience_list}}", section).replace(
+            "{dynamic_experience_list}", section
+        )
+    else:
+        out = out.replace("{{dynamic_experience_list}}", "").replace("{dynamic_experience_list}", "")
+
+    if "policy_issues" in dynamic_blocks:
+        section = format_policy_section(load_policy_items(angle))
+        out = out.replace("{{dynamic_policy_issues}}", section).replace(
+            "{dynamic_policy_issues}", section
+        )
+    else:
+        out = out.replace("{{dynamic_policy_issues}}", "").replace("{dynamic_policy_issues}", "")
+
     return out
