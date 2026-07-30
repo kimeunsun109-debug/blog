@@ -1,0 +1,23 @@
+{
+  "purpose": "SuN 블로그 본문·템플릿 작성 시 Cursor Agent / Automation 모델 고정",
+  "required_family": "claude-sonnet",
+  "preferred_model_ids": [
+    "claude-4.6-sonnet-thinking",
+    "claude-4.6-sonnet-high-thinking",
+    "claude-4.6-sonnet"
+  ],
+  "preferred_display_name": "Claude 4.6 Sonnet (Thinking)",
+  "forbidden_for_blog_body": [
+    "composer",
+    "auto",
+    "gpt",
+    "gemini",
+    "codex"
+  ],
+  "notes": [
+    "일일 dual(blog_generate_post.py)은 템플릿 렌더라 LLM 모델과 무관",
+    "Cursor Automation / Cloud Agent 생성 시 모델 드롭다운에서 Sonnet을 직접 선택",
+    "Cloud Agent 기본 모델 설정이 UI에서 무시되는 알려진 이슈가 있으므로 매 실행마다 확인"
+  ],
+  "updated": "2026-07-28"
+}
