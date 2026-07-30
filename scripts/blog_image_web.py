@@ -802,13 +802,13 @@ def create_image_via_web(prompt: str, path: Path) -> bool:
     elif WEB_PROVIDER in ("chatgpt", "openai", "gpt"):
         order = ["chatgpt"]
     else:
-        # auto: ChatGPT 로그인된 경우가 많아 우선
-        if OPENAI_ID and OPENAI_PW:
-            order.append("chatgpt")
+        # auto: Gemini → ChatGPT (둘 다 가능하면 Gemini 우선)
         if GEMINI_ID and GEMINI_PW:
             order.append("gemini")
+        if OPENAI_ID and OPENAI_PW:
+            order.append("chatgpt")
         if not order:
-            order = ["chatgpt", "gemini"]
+            order = ["gemini", "chatgpt"]
 
     for name in order:
         print(f"[이미지웹] 시도: {name}")
