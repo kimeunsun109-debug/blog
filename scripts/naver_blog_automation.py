@@ -29,6 +29,7 @@ if hasattr(sys.stdout, "reconfigure"):
 import openpyxl
 from playwright.sync_api import Page, TimeoutError as PWTimeout, sync_playwright
 
+from comment_picker import pick_comment
 from naver_comment import CommentWriter, write_neighbor_comment
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -146,33 +147,6 @@ def load_comments() -> list[dict]:
         else:
             rows.append({"situation": situation, "text": text, "hints": hints})
     return rows
-
-
-def pick_comment(title: str, body_snippet: str, pool: list[dict]) -> str:
-    blob = f"{title} {body_snippet}"
-    scored: list[tuple[int, dict]] = []
-    for item in pool:
-        if item["situation"] == "랜덤":
-            continue
-        score = 0
-        for hint in re.split(r"[,，]", item.get("hints", "")):
-            hint = hint.strip()
-            if hint and hint in blob:
-                score += 2
-        if item["situation"].startswith("마무리") and score == 0:
-            score = 1
-        scored.append((score, item))
-    scored.sort(key=lambda x: x[0], reverse=True)
-    top = scored[0][0] if scored else 0
-    candidates = [it for sc, it in scored if sc == top] or pool
-    non_q = [c for c in candidates if c["situation"] != "질문형"]
-    if non_q and random.random() > 0.2:
-        candidates = non_q
-    if top == 0 and random.random() < 0.15:
-        randoms = [c for c in pool if c["situation"] == "랜덤"]
-        if randoms:
-            return random.choice(randoms)["text"]
-    return random.choice(candidates)["text"]
 
 
 def get_cdp_page(browser) -> Page:
