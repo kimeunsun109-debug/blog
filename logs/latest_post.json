@@ -1,11 +1,11 @@
 {
-  "date": "2026-07-27",
+  "date": "2026-08-02",
   "mode": "dual",
   "posts": [
     {
       "type": "contest",
       "idea_id": 20,
-      "html": "/workspace/posts/2026-07-27_20_AI공모전_마감_링크정리_임시저장용.html",
+      "html": "/workspace/posts/2026-08-02_20_AI공모전_마감_링크정리_임시저장용.html",
       "images": [
         "blog_contest_01_hero.png",
         "blog_contest_02_list.png",
@@ -36,13 +36,13 @@
           "AI공모전 실제 사용 후기"
         ],
         "faq_count": 3,
-        "reading_time_min": 7
+        "reading_time_min": 6
       }
     },
     {
       "type": "experience",
       "idea_id": 21,
-      "html": "/workspace/posts/2026-07-27_21_IT가전_체험단_마감정리_임시저장용.html",
+      "html": "/workspace/posts/2026-08-02_21_IT가전_체험단_마감정리_임시저장용.html",
       "images": [
         "blog_exp_01_hero.png",
         "blog_exp_02_list.png",
@@ -78,7 +78,7 @@
     }
   ],
   "idea_id": 21,
-  "html": "/workspace/posts/2026-07-27_21_IT가전_체험단_마감정리_임시저장용.html",
+  "html": "/workspace/posts/2026-08-02_21_IT가전_체험단_마감정리_임시저장용.html",
   "images": [
     "blog_exp_01_hero.png",
     "blog_exp_02_list.png",
